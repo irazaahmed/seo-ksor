@@ -240,6 +240,7 @@ export default async function Page(props: PageProps<"/docs/[[...slug]]">) {
             badge={badge}
             replaces={replaces}
             markdownUrl={twin}
+            url={page.url}
             // Only when there is no view strip to carry it — with a summary,
             // the number belongs to the view the reader picked, not to the
             // document as a whole.

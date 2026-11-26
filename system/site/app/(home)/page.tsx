@@ -4,6 +4,7 @@ import type { ReactElement } from "react";
 import { FooterMark } from "@/components/footer-mark";
 import { HomeCover } from "@/components/home-cover";
 import { LandingConnect } from "@/components/landing-connect";
+import { LandingRoutes } from "@/components/landing-routes";
 import { LandingTopics } from "@/components/landing-topics";
 import { appDescription, appName, appPurpose, appTitle, mcpEndpoint, siteUrl } from "@/lib/shared";
 import { baseOpenGraph, baseTwitter } from "@/lib/seo";
@@ -122,6 +123,7 @@ export default function HomePage(): ReactElement {
         lead={lead}
         behind={behind}
       />
+      <LandingRoutes entries={entries} />
       <LandingTopics entries={entries} />
       <LandingConnect mcpUrl={mcpEndpoint()} />
       <footer className="border-t border-fd-border bg-fd-muted/10">

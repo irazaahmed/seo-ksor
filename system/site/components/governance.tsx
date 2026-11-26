@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { DocumentActions } from "@/components/document-actions";
+import { LessonNotes } from "@/components/lesson-notes";
 import { Clock, ShieldCheck } from "lucide-react";
 import type { ReactElement } from "react";
 
@@ -189,6 +190,7 @@ export function GovernanceMeta({
   replaces = [],
   markdownUrl,
   minutes,
+  url,
 }: {
   governance: DocumentGovernance;
   /** Why the machine surfaces decline this page, or null. */
@@ -197,6 +199,8 @@ export function GovernanceMeta({
   replaces?: readonly Successor[];
   /** The document's markdown twin, offered beside its governance — only where one exists. */
   markdownUrl?: string;
+  /** The document's own route — the key a reader's private notes are kept under. */
+  url?: string;
   /**
    * How long the document takes to read, when this row is the only place for
    * it — a document with a summary shows it on that view's own strip instead,
@@ -252,6 +256,7 @@ export function GovernanceMeta({
         tier={trust.tier}
         markdownUrl={markdownUrl}
         minutes={minutes}
+        url={url}
       />
       <dl className="hidden flex-wrap items-baseline gap-x-8 gap-y-2.5 sm:flex">
         {state === null && alsoBadge === null ? null : (
@@ -282,8 +287,9 @@ export function GovernanceMeta({
         </Fact>
         {/* Actions ride tier ONE: a reader who wants the bytes wants them
           immediately, and this is the row with room. */}
-        {markdownUrl === undefined && minutes === undefined ? null : (
-          <div className="ms-auto flex items-center gap-x-6">
+        {markdownUrl === undefined && minutes === undefined && url === undefined ? null : (
+          <div className="ms-auto flex items-center gap-x-4">
+            {url === undefined ? null : <LessonNotes slug={url} />}
             {markdownUrl === undefined ? null : <DocumentActions href={markdownUrl} />}
             {minutes === undefined ? null : (
               <div className="flex items-center gap-2 text-sm text-fd-muted-foreground">
@@ -380,6 +386,7 @@ function CompactGovernance({
   tier,
   markdownUrl,
   minutes,
+  url,
 }: {
   governance: DocumentGovernance;
   state: string | null;
@@ -387,6 +394,7 @@ function CompactGovernance({
   tier: string;
   markdownUrl?: string;
   minutes?: number;
+  url?: string;
 }): ReactElement {
   const { owner, approval, effectiveFrom, status } = governance;
   const who = owner ?? approval?.by ?? null;
@@ -426,9 +434,10 @@ function CompactGovernance({
           </span>
         </>
       )}
-      {markdownUrl === undefined ? null : (
-        <span className="ms-auto">
-          <DocumentActions href={markdownUrl} compact />
+      {markdownUrl === undefined && url === undefined ? null : (
+        <span className="ms-auto flex items-center gap-2">
+          {url === undefined ? null : <LessonNotes slug={url} compact />}
+          {markdownUrl === undefined ? null : <DocumentActions href={markdownUrl} compact />}
         </span>
       )}
     </div>
