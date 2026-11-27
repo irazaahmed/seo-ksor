@@ -1,20 +1,30 @@
 ---
 type: Document
-title: Connect Claude, ChatGPT or Muse AI to this record
-description: Step-by-step setup for adding AskSEO as a custom MCP connector in Claude, ChatGPT and Muse AI, so each one answers grounded in this record instead of guessing.
+title: Connect Claude, ChatGPT, Gemini or Muse AI to this record
+description: Step-by-step setup for adding AskSEO as a custom MCP connector in Claude, ChatGPT, Gemini and Muse AI, so each one answers grounded in this record instead of guessing.
 status: stable
 order: 1.5
 added: 2026-09-17T11:56:10Z
-generated: { by: human:ahmedraza, at: 2026-10-12T10:50:00Z }
+generated: { by: human:ahmedraza, at: 2026-11-27T10:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-10-12T10:50:00Z }
+  approval: { by: human:ahmedraza, at: 2026-11-27T10:00:00Z }
+sources:
+  - id: gemini-connect-support
+    title: "Connect & manage custom apps for Gemini Apps"
+    resource: "https://support.google.com/gemini/answer/17209137"
+  - id: gemini-spark-rollout
+    title: "Gemini Spark App Connections Arrive Before Enterprise Controls"
+    resource: "https://www.techrepublic.com/article/news-gemini-spark-app-integrations/"
+  - id: gemini-cli-mcp-docs
+    title: "MCP servers with the Gemini CLI"
+    resource: "https://google-gemini.github.io/gemini-cli/docs/tools/mcp-server.html"
 verified: [{ by: human:ahmedraza, at: 2026-10-12T10:50:00Z }]
 ---
 
-This record is served live over MCP. Connecting Claude, ChatGPT or Muse AI to it means each
-one answers SEO questions strictly from what this record actually covers (niche
+This record is served live over MCP. Connecting Claude, ChatGPT, Gemini or Muse AI to it
+means each one answers SEO questions strictly from what this record actually covers (niche
 research, keyword research, on-page and technical SEO, off-page, local SEO, APK
 sites, WordPress), citing the source document, or saying plainly when something
 isn't covered yet, instead of guessing from general training data.
@@ -120,6 +130,59 @@ me plainly when the record does not cover a question instead of guessing.
 
 The link works only for a few minutes, so paste it soon after you click
 **Allow**. If it has expired, ask Muse AI for a new sign-in link.
+
+## Connect Gemini
+
+Google's Gemini app added its own custom MCP connector in 2026, under
+**Settings → Connected Apps → Custom apps for Spark**.[^gemini-connect-support]
+
+1. Open **gemini.google.com** on a computer, click **Settings** (the gear
+   icon), then **Connected Apps** (click **Personal Intelligence** first if
+   you don't see it straight away).
+2. Under **Custom apps**, click **Add a custom app**.
+3. Paste the **MCP Server URL** above, then click **Next**.
+4. Gemini opens AskSEO's sign-in page in your browser. Sign in (or create an
+   account), then click **Allow**. You are sent back to Gemini, and the
+   connection works on the Gemini mobile app too from this point on.
+5. Ask it something the same way: *"Use AskSEO and explain what a nano niche
+   is."*
+
+> [!NOTE]
+> Custom apps need all of the following, per Google's own help page: a
+> **personal** Google account (not a work or school one), being 18 or over and
+> **in the US**, the **History** ("Keep Activity") setting turned on, and the
+> Gemini interface set to **English**.[^gemini-connect-support] Early coverage
+> of the rollout also ties custom apps to Google's paid AI Pro and AI Ultra
+> plans rather than the free tier[^gemini-spark-rollout] — Google's own page
+> does not confirm that detail, so check your own Settings rather than
+> assuming either way.
+
+### Gemini CLI, for a terminal instead of the app
+
+Gemini CLI (Google's terminal coding agent) connects the same way any MCP
+client does, with none of the app's account or region restrictions above. Add
+this to `~/.gemini/settings.json`:
+
+```json
+{
+  "mcpServers": {
+    "askseo": {
+      "httpUrl": "https://askseo.cybrumsolutions.dev/mcp",
+      "oauth": { "enabled": true }
+    }
+  }
+}
+```
+
+Then run `gemini`, and inside it `/mcp auth askseo` to sign in through the
+browser.[^gemini-cli-mcp-docs]
+
+[^gemini-connect-support]: Google, "Connect & manage custom apps for Gemini
+    Apps," Gemini Apps Help, checked 2026-11-27.
+[^gemini-spark-rollout]: TechRepublic, "Gemini Spark App Connections Arrive
+    Before Enterprise Controls," checked 2026-11-27.
+[^gemini-cli-mcp-docs]: Google, "MCP servers with the Gemini CLI," Gemini CLI
+    docs, checked 2026-11-27.
 
 ## Connected before sign-in was required?
 

@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:35db0c19c6f1f7d9c432107cfe800d7c47dd105e5d27ddcd4129add3ed2cb552",
+  "build_id": "sha256:80beaa55cdb0ebb3c20a98ff5123200d45b5e9bf6c871f5f9161d33621ae6b3b",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "082261b66be727cfddcdcc075d7ca99adf74972f",
+  "source_commit": "817dfab24bd713aed67bb5f3d9ea8cb194cf7521",
   "dirty": true,
-  "as_of": "2026-11-17T16:00:02.137Z",
+  "as_of": "2026-11-27T04:38:16.649Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -104,7 +104,7 @@
     },
     {
       "path": "connect-claude-and-chatgpt.md",
-      "sha256": "ec41c185c63b379096687fdacb0ee292ab71e51d5dc3e09c8f70ca6ea4e8153f",
+      "sha256": "56192ba44276c4765c05a3f5b3779736b48e6bb23081a0e79312e264bc411f25",
       "status": "stable",
       "audience": [
         "public"
@@ -1442,7 +1442,7 @@
     },
     {
       "path": "index.md",
-      "sha256": "ef4f41fa554b5d66b4d9ece52669a07dd4badae330a6655a5b991004bbe90b42"
+      "sha256": "eaeb3bbd16bcd3cde616a6f8a86d46cd497547bc269624f05ecad54212a536f3"
     },
     {
       "path": "keyword-research-and-content-planning/content-coverage/index.md",
@@ -1556,7 +1556,7 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "b17a64d84a88df36051e046de9591f0043511bf8abc8e1ea04b106284652afd9",
+      "sha256": "0387083638eec2ad816e7591497eee8bd3a3560b2be416372a040839a0588d92",
       "files": 200
     }
   ]
