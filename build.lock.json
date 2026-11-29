@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:fb07da5da08e54a0cdf87282e8fb13bfd9fbddbe524a436f999cb019a1175f90",
+  "build_id": "sha256:529aa77d3d92e39e4512debf8ff15b2944b9a8eeb052c98655cb1f7df91cd957",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "d6ac568104399e528c748fa0536caa7d2dfaef68",
-  "dirty": true,
-  "as_of": "2026-11-29T19:03:57.988Z",
+  "source_commit": "9f5bccb443ce1a814eb45c5ddd87cb919c791932",
+  "dirty": false,
+  "as_of": "2026-11-29T19:06:20.168Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -203,7 +203,7 @@
     },
     {
       "path": "infographics.md",
-      "sha256": "99ed540b8201eba8a8d5542d906e4056359796b41e427153004487e9348b0542",
+      "sha256": "906f4d3263b9f26adc687b9dab1dba709afdf9e937e3801d31869eff373737a0",
       "status": "stable",
       "audience": [
         "public"
@@ -1594,7 +1594,7 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "3675d2f6e690f2960958eeb4daa911ef07a4e1665cff52e8640415eb07bc4f5f",
+      "sha256": "b111d34ccfe18364e87f130b24ab01d5a45a3638fc4178d1763efb75f6ec3189",
       "files": 206
     }
   ]
