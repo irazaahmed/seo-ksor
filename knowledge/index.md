@@ -12,6 +12,7 @@ okf_version: "0.2"
 * [Niche research](niche-research/)
 * [Keyword research and content planning](keyword-research-and-content-planning/)
 * [Content writing](content-writing/)
+* [Site launch](site-launch/)
 * [Wordpress](wordpress/)
 * [On page and technical seo](on-page-and-technical-seo/)
 * [Apk websites](apk-websites/)

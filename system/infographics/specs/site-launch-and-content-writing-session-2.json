@@ -1,0 +1,38 @@
+[
+{"out":"knowledge/site-launch/hosting-domain-and-deployment-part-1-infographic.webp","kicker":"SEO · Hosting and domain · Sir Tanveer Nandla","title":"Hosting and Domain, Sorted","subtitle":"Free hosting from the course, and a domain built to last",
+"sections":[
+{"type":"cards","heading":"What the course gives you","cols":4,"items":[
+{"icon":"server","title":"Free hosting","text":"1 year, free and unlimited, from iSkills."},
+{"icon":"rocket","title":"Hostinger","text":"Futuristic: AI agents, MCP, optimized speed."},
+{"icon":"shield","title":"Offshore hosting","text":"Free too: for MOD APK sites Hostinger used to suspend."},
+{"icon":"layout-template","title":"WordPress templates","text":"Free and fully designed: replace and move ahead."}]},
+{"type":"note","text":"Claim the Hostinger offer with a new account, in a new browser, through the links given in class."},
+{"type":"compare","heading":"The domain extension and name","columns":[{"title":"Choose","icon":"check","tone":"sage","items":[".com, or a country one such as .de or .pk","No country one available? Take .com","English or Roman letters, never IDN"]},{"title":"Avoid","icon":"x","tone":"terra","items":["Dashes in the name","Numbers in the name"]}]},
+{"type":"table","heading":"Three kinds of domain","columns":["Kind","What it is","Class example"],"rows":[["EMD","Exact Match Domain: exactly the keyword","psl2027.com"],["PMD","Partial Match Domain: keyword plus more","thepsl2027.com"],["Branded","Matches no keyword",""]],"highlight":[1]},
+{"type":"note","text":"The class examples include a number though the rule says none; check with the teacher whether a year is an exception. Find cheap domains by asking ChatGPT or any AI."},
+{"type":"callout","icon":"timer","quote":"Running for the long term? A PMD is the best option.","text":"Partial Match Domain, e.g. thepsl2027.com"}]},
+
+{"out":"knowledge/site-launch/hosting-domain-and-deployment-part-2-infographic.webp","kicker":"SEO · Deployment and content · Sir Tanveer Nandla","title":"Deploy with Claude, Write for ChatGPT","subtitle":"Site deployment through MCP, and four content writing pro tips",
+"sections":[
+{"type":"flow","heading":"Site deployment","items":[{"icon":"code","title":"Open your tool","text":"Cursor, Claude or Antigravity"},{"icon":"plug","title":"Connect via MCP","text":"Claude to Hostinger"},{"icon":"upload","title":"Deploy","text":"Through that connection"},{"icon":"flask-conical","title":"Staging first","text":"Check it there"},{"icon":"globe","title":"Go live","text":"Once it is final"}]},
+{"type":"cards","heading":"Four pro tips for content writing","cols":2,"items":[
+{"icon":"file-text","title":"A real summary","text":"Rank in ChatGPT: summarise a 1,000-word article in 50 words. A result, never a hook or a sales pitch."},
+{"icon":"bar-chart-3","title":"Stats, facts, figures","text":"The content should carry them."},
+{"icon":"refresh-cw","title":"Freshness","text":"AI serves what it learned into memory; your content must be latest. Every niche has its freshness."},
+{"icon":"brain","title":"NLP and entities","text":"Analyse your content in Google's Natural Language AI, via Try the API."}]},
+{"type":"compare","heading":"The summary mistake","columns":[{"title":"Wrong","icon":"x","tone":"terra","items":["A hook","A sales pitch"]},{"title":"Right","icon":"check","tone":"sage","items":["The result","A real summary of the article"]}]},
+{"type":"callout","icon":"flask-conical","quote":"Deploy to staging, check, then make it live.","text":"The same staging-first rule as Class 3."}]},
+
+{"out":"knowledge/content-writing/writing-fundamentals/content-writing-session-2-expand-and-summarize-infographic.webp","kicker":"Content Writing · Session 2 · Ammar Ashfaq","title":"Expand the Structure, Summarize the Content","subtitle":"Competitors by intent, every heading collected, each one distilled",
+"sections":[
+{"type":"cards","heading":"Step 1: choose competitors by intent","cols":3,"items":[
+{"icon":"search","title":"Search the main keyword","text":"In the SERP of the country you work in."},
+{"icon":"filter","title":"Not everyone","text":"Look them over carefully before selecting."},
+{"icon":"crosshair","title":"Same niche, intent fulfilled","text":"Competitors are picked on the basis of intent."}]},
+{"type":"flow","heading":"Step 2: expand the structure","items":[{"icon":"list","title":"Collect every heading","text":"Ahrefs extension helps"},{"icon":"git-fork","title":"Build the hierarchy","text":"Parents and children"},{"icon":"check-circle","title":"Nothing missed","text":"From any competitor"}]},
+{"type":"split","ratio":[1,1],"parts":[
+{"type":"compare","heading":"One H1, always the title","columns":[{"title":"The H1 rule","icon":"heading-1","tone":"blue","items":["The title is the H1","One H1 in the whole article","Need a bigger heading? Size it with CSS, keep it H2"]}]},
+{"type":"chips","heading":"An article's HTML elements","items":["Headings","Paragraphs","Pictures","Videos","Tables","Lists","Internal links","External links","Bold","Italics","Buttons"]}]},
+{"type":"steps","heading":"Step 3: summarize the content","cols":2,"items":[{"title":"Read every competitor's content","text":"Under that heading"},{"title":"Write summary points","text":"Point-wise, in your own words"},{"title":"Research the heading","text":"Collect related content in your words"},{"title":"Have AI write it","text":"From everything you collected"}]},
+{"type":"callout","icon":"scroll-text","quote":"Miss nothing important, and say it all briefly.","text":"That is what a good summary keeps."}]}
+]

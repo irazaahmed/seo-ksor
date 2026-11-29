@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "build_id": "sha256:80beaa55cdb0ebb3c20a98ff5123200d45b5e9bf6c871f5f9161d33621ae6b3b",
+  "build_id": "sha256:fb07da5da08e54a0cdf87282e8fb13bfd9fbddbe524a436f999cb019a1175f90",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
@@ -8,8 +8,8 @@
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
   "source_commit": "d6ac568104399e528c748fa0536caa7d2dfaef68",
-  "dirty": false,
-  "as_of": "2026-11-27T04:41:53.681Z",
+  "dirty": true,
+  "as_of": "2026-11-29T19:03:57.988Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -160,6 +160,17 @@
     {
       "path": "content-writing/writing-fundamentals/content-writing-session-1-intent-intro-and-structure.md",
       "sha256": "1d1109fb1d084c20140b897444074a1a6d0e54b2e49b298382c3f2dd3e72e9e2",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "content-writing/writing-fundamentals/content-writing-session-2-expand-and-summarize.md",
+      "sha256": "129b17843591abf8d4937652a44086e98f65b61f8ff1170c77d9de1bad708ac4",
       "status": "stable",
       "audience": [
         "public"
@@ -1126,6 +1137,17 @@
       ]
     },
     {
+      "path": "site-launch/hosting-domain-and-deployment.md",
+      "sha256": "fd9dff509784a5787c03c6048fe8b59b879ec4ba8bb22b5929ee42af7d4d0e59",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
       "path": "why-seo-matters.md",
       "sha256": "b8e62cf737d1f1eead58eea1e79b6ff89ec28037814a4bf9afde5e86ae2b13e4",
       "status": "stable",
@@ -1217,6 +1239,10 @@
     {
       "path": "content-writing/writing-fundamentals/content-writing-session-1-intent-intro-and-structure-part-3-infographic.webp",
       "sha256": "323900d0d6fda1997cf18b7fc0c137e5cafaecf65b51628dbbd4cd433b802bff"
+    },
+    {
+      "path": "content-writing/writing-fundamentals/content-writing-session-2-expand-and-summarize-infographic.webp",
+      "sha256": "7ebc6f46604f86920b732b9016b8f7bbaff236acc903fe44395c3d3916a66636"
     },
     {
       "path": "keyword-research-and-content-planning/content-coverage/content-coverage-competitors-and-keyword-grouping-infographic.webp",
@@ -1417,6 +1443,14 @@
     {
       "path": "quick-skills/etsy/ranking-and-growth/etsy-ranking-funnel-and-pro-tips-infographic.webp",
       "sha256": "3865370e2ce50375895977df1a630ac1dbcec55937aec555bbeb233041da8d3b"
+    },
+    {
+      "path": "site-launch/hosting-domain-and-deployment-part-1-infographic.webp",
+      "sha256": "ffd6928514dd2b237bf7f022d0ab1a214a3bb8dca0b5837585da20e6358286fb"
+    },
+    {
+      "path": "site-launch/hosting-domain-and-deployment-part-2-infographic.webp",
+      "sha256": "00bf6e6f2b688a7578b86ca35a03142e54b738e3d30036f815a2db07e06c50c1"
     }
   ],
   "indexes": [
@@ -1438,11 +1472,11 @@
     },
     {
       "path": "content-writing/writing-fundamentals/index.md",
-      "sha256": "bd88f7159e61a46d44c2e4ad221397adc597f89b564e1b2b6e5f8e6bd696e6fa"
+      "sha256": "8744f02b312bea6cc3f85c06f41a061a53dfe7aca00883c6d42431deabd75751"
     },
     {
       "path": "index.md",
-      "sha256": "eaeb3bbd16bcd3cde616a6f8a86d46cd497547bc269624f05ecad54212a536f3"
+      "sha256": "d9582585eab4df59a862690ab9b1f1e146fcb0f30ba5ada115b7fb093271e36e"
     },
     {
       "path": "keyword-research-and-content-planning/content-coverage/index.md",
@@ -1549,6 +1583,10 @@
       "sha256": "9339159185baedeedd38681f1111eafdab6236dd553d11faf8005e118c0e42b7"
     },
     {
+      "path": "site-launch/index.md",
+      "sha256": "9b0b38e5f2a3a706af1ef36c92c50f85a2fa56c549dbc980348153674f80e3e2"
+    },
+    {
       "path": "wordpress/index.md",
       "sha256": "f7838f935a6e3aa2f75de8c962041f062e05400115ee7b4c49ac9fa7f7858091"
     }
@@ -1556,8 +1594,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "0387083638eec2ad816e7591497eee8bd3a3560b2be416372a040839a0588d92",
-      "files": 200
+      "sha256": "3675d2f6e690f2960958eeb4daa911ef07a4e1665cff52e8640415eb07bc4f5f",
+      "files": 206
     }
   ]
 }
