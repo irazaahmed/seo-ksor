@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "build_id": "sha256:529aa77d3d92e39e4512debf8ff15b2944b9a8eeb052c98655cb1f7df91cd957",
+  "build_id": "sha256:d11a989259b97f558b8887aa66ddb4f2867a5c3d9f57c67e673ca4918925a180",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
@@ -8,8 +8,8 @@
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
   "source_commit": "9f5bccb443ce1a814eb45c5ddd87cb919c791932",
-  "dirty": false,
-  "as_of": "2026-11-29T19:06:20.168Z",
+  "dirty": true,
+  "as_of": "2026-11-30T18:57:50.563Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -180,6 +180,17 @@
       ]
     },
     {
+      "path": "content-writing/writing-fundamentals/content-writing-session-3-ranking-signals-and-keyword-placement.md",
+      "sha256": "21092472cfbbbddc03fedf52b906d23f01f4fa02d3bde6988f0098795223dd0b",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
       "path": "content-writing/writing-fundamentals/seo-content-writing-guide.md",
       "sha256": "05a3f9d4e178cf7e51b14bb49e99c84600383e475d05396ebab702d1803e69bd",
       "status": "stable",
@@ -203,7 +214,7 @@
     },
     {
       "path": "infographics.md",
-      "sha256": "906f4d3263b9f26adc687b9dab1dba709afdf9e937e3801d31869eff373737a0",
+      "sha256": "783a623656463c51721614caa76c6dae796bf9958a30c05707296bb17e766c6c",
       "status": "stable",
       "audience": [
         "public"
@@ -1245,6 +1256,14 @@
       "sha256": "7ebc6f46604f86920b732b9016b8f7bbaff236acc903fe44395c3d3916a66636"
     },
     {
+      "path": "content-writing/writing-fundamentals/content-writing-session-3-ranking-signals-and-keyword-placement-part-1-infographic.webp",
+      "sha256": "a60aaaa87fc6e21dccdef74820a51eca9f0a73e839a3947bc9ed577284645240"
+    },
+    {
+      "path": "content-writing/writing-fundamentals/content-writing-session-3-ranking-signals-and-keyword-placement-part-2-infographic.webp",
+      "sha256": "c1aff5497103df95423d402878c01849b8fd20af0012c5f093776921224355a0"
+    },
+    {
       "path": "keyword-research-and-content-planning/content-coverage/content-coverage-competitors-and-keyword-grouping-infographic.webp",
       "sha256": "ac488f7aa9b2af58154a02c54ccedeb32cde43bdb9fab434357aae74e29a06cf"
     },
@@ -1472,7 +1491,7 @@
     },
     {
       "path": "content-writing/writing-fundamentals/index.md",
-      "sha256": "8744f02b312bea6cc3f85c06f41a061a53dfe7aca00883c6d42431deabd75751"
+      "sha256": "646f11dad884356b3706f96f683b477896c1c0cd28237f73bdbc0285466b720e"
     },
     {
       "path": "index.md",
@@ -1594,8 +1613,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "b111d34ccfe18364e87f130b24ab01d5a45a3638fc4178d1763efb75f6ec3189",
-      "files": 206
+      "sha256": "c187bffb687e994d40865ac6843da428c08ca4b1d20b7b97f0bad0f809f5a3ae",
+      "files": 209
     }
   ]
 }

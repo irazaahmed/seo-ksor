@@ -5,11 +5,11 @@ description: Every class infographic in the record on one page, grouped by modul
 status: stable
 order: 0.6
 added: 2026-10-18T18:10:29Z
-generated: { by: human:ahmedraza, at: 2026-11-29T19:05:21Z }
+generated: { by: human:ahmedraza, at: 2026-11-30T18:57:46Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-11-29T19:05:21Z }
+  approval: { by: human:ahmedraza, at: 2026-11-30T18:57:46Z }
 ---
 
 *Every class infographic in this record, gathered in one place by module
@@ -123,6 +123,12 @@ chapter's title to read the full lesson behind it.*
 ### [Content Writing, Session 2: choosing competitors, expanding the structure and summarizing the content](content-writing/writing-fundamentals/content-writing-session-2-expand-and-summarize.md)
 
 ![Infographic: Content Writing, Session 2: choosing competitors, expanding the structure and summarizing the content](content-writing/writing-fundamentals/content-writing-session-2-expand-and-summarize-infographic.webp)
+
+### [Content Writing, Session 3: crawling, meta tags, ranking signals, word count and keyword placement](content-writing/writing-fundamentals/content-writing-session-3-ranking-signals-and-keyword-placement.md)
+
+![Infographic: Content Writing, Session 3, Part 1: crawling, meta tags and ranking signals](content-writing/writing-fundamentals/content-writing-session-3-ranking-signals-and-keyword-placement-part-1-infographic.webp)
+
+![Infographic: Content Writing, Session 3, Part 2: word count, related keywords, keyword density and the six places for the main keyword](content-writing/writing-fundamentals/content-writing-session-3-ranking-signals-and-keyword-placement-part-2-infographic.webp)
 
 ## Site launch
 

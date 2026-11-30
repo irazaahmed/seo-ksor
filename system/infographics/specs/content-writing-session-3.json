@@ -1,0 +1,28 @@
+[
+{"out":"knowledge/content-writing/writing-fundamentals/content-writing-session-3-ranking-signals-and-keyword-placement-part-1-infographic.webp","kicker":"Content Writing · Session 3 · Part 1 · Ammar Ashfaq","title":"How Google Reads and Ranks a Page","subtitle":"Crawl, index, then score every signal together",
+"sections":[
+{"type":"flow","heading":"From crawl to index","items":[{"icon":"bug","title":"Crawl","text":"Google's bot reads the page"},{"icon":"scale","title":"Decide","text":"Index it or not?"},{"icon":"database","title":"Index","text":"Added after looking it over"},{"icon":"search","title":"Check it","text":"site: before the page URL"}]},
+{"type":"compare","columns":[{"title":"Good structure","icon":"check","tone":"sage","items":["The spider crawls it well","Indexed in the right place","The sum of competitors, better than all of them"]},{"title":"Poor structure","icon":"x","tone":"terra","items":["Not indexed","Or put in the wrong index"]}]},
+{"type":"cards","heading":"Meta tags in the <head> are suggestions","cols":2,"items":[
+{"icon":"heading","title":"Meta title","text":"The SERP title we suggest; Google can change it."},
+{"icon":"text","title":"Meta description","text":"The description we suggest, in the same way."}]},
+{"type":"cards","heading":"Ranking signals named in class","cols":4,"items":[
+{"icon":"zap","title":"Speed","text":"Faster, stronger."},
+{"icon":"link","title":"Backlinks","text":"Home page: powerful. Above the fold: very. Other pages: less."},
+{"icon":"file-text","title":"Content","text":"On-page signal."},
+{"icon":"layers","title":"Topical authority","text":"Comes from content coverage."},
+{"icon":"calendar","title":"Age","text":"A ranking signal."},
+{"icon":"lock","title":"HTTPS","text":"A weak signal."},
+{"icon":"user-check","title":"YMYL author info","text":"Powerful in the meta data."},
+{"icon":"landmark","title":"Authority","text":"Why government sites often top the SERP."}]},
+{"type":"callout","icon":"sigma","quote":"Google scores the signals together, not one by one.","text":"The class calls the combined score PageRank (PR). Beat competitors at every step."}]},
+
+{"out":"knowledge/content-writing/writing-fundamentals/content-writing-session-3-ranking-signals-and-keyword-placement-part-2-infographic.webp","kicker":"Content Writing · Session 3 · Part 2 · Ammar Ashfaq","title":"Word Count, Density and Keyword Placement","subtitle":"Prominent, never stuffed",
+"sections":[
+{"type":"compare","heading":"How many words? Look at the top 10","columns":[{"title":"More than","icon":"arrow-up","tone":"blue","items":["The lowest word count in the top 10"]},{"title":"Less than, but close to","icon":"arrow-down","tone":"sage","items":["The highest word count in the top 10"]}]},
+{"type":"callout","icon":"heading","quote":"In good content, the paragraph tells you its heading.","text":"Read it alone, and you can guess the heading above it."},
+{"type":"steps","heading":"Related keywords: unique words, once each","cols":2,"items":[{"title":"Write the whole article first","text":"On the main keyword"},{"title":"Break the main keyword apart","text":"Read it word by word"},{"title":"Separate the unique words","text":"From the related keywords"},{"title":"Each unique word, once","text":"Not the whole phrase, just the word"}]},
+{"type":"stats","heading":"Keyword density: under 0.5%, but close to it","items":[{"value":"1,500","label":"words in the article"},{"value":"7.5","label":"is 0.5% of it"},{"value":"Under 7","label":"main keyword uses, headings included","tone":"sage"}]},
+{"type":"table","heading":"The six places for the main keyword, once each","columns":["#","Where"],"rows":[["1","The H1"],["2","One other heading"],["3","The first 200 words, in a paragraph"],["4","An image's alt text (optional)"],["5","The meta title"],["6","The end: last paragraph or last 100 words"]]},
+{"type":"note","text":"An earlier lesson gives 0.5% to 0.8% density and related terms 1 to 2 times; this session says under 0.5% and once. Both are recorded."}]}
+]
