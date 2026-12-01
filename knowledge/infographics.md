@@ -5,11 +5,11 @@ description: Every class infographic in the record on one page, grouped by modul
 status: stable
 order: 0.6
 added: 2026-10-18T18:10:29Z
-generated: { by: human:ahmedraza, at: 2026-11-30T18:57:46Z }
+generated: { by: human:ahmedraza, at: 2026-12-01T19:17:14Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-11-30T18:57:46Z }
+  approval: { by: human:ahmedraza, at: 2026-12-01T19:17:14Z }
 ---
 
 *Every class infographic in this record, gathered in one place by module
@@ -129,6 +129,12 @@ chapter's title to read the full lesson behind it.*
 ![Infographic: Content Writing, Session 3, Part 1: crawling, meta tags and ranking signals](content-writing/writing-fundamentals/content-writing-session-3-ranking-signals-and-keyword-placement-part-1-infographic.webp)
 
 ![Infographic: Content Writing, Session 3, Part 2: word count, related keywords, keyword density and the six places for the main keyword](content-writing/writing-fundamentals/content-writing-session-3-ranking-signals-and-keyword-placement-part-2-infographic.webp)
+
+### [Content Writing, Session 4: meta title and description, internal links, FAQs, other languages and writing with an AI skill](content-writing/writing-fundamentals/content-writing-session-4-meta-links-faqs-and-ai.md)
+
+![Infographic: Content Writing, Session 4, Part 1: meta title and description, internal links and FAQs](content-writing/writing-fundamentals/content-writing-session-4-meta-links-faqs-and-ai-part-1-infographic.webp)
+
+![Infographic: Content Writing, Session 4, Part 2: writing for another language, and building articles with an AI skill](content-writing/writing-fundamentals/content-writing-session-4-meta-links-faqs-and-ai-part-2-infographic.webp)
 
 ## Site launch
 

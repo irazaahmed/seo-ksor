@@ -1,0 +1,19 @@
+[
+{"out":"knowledge/content-writing/writing-fundamentals/content-writing-session-4-meta-links-faqs-and-ai-part-1-infographic.webp","kicker":"Content Writing · Session 4 · Part 1 · Ammar Ashfaq","title":"Meta Tags, Internal Links and FAQs","subtitle":"What shows in the SERP, what holds the site together, what answers the reader",
+"sections":[
+{"type":"stats","heading":"Length is measured in pixels, not characters (an \"o\" is wider than an \"i\")","items":[{"value":"500 to 550 px","label":"meta title, around 50 to 55 characters"},{"value":"Under 1,000 px","label":"meta description, 140 to 150 characters"}]},
+{"type":"compare","columns":[{"title":"Meta title","icon":"heading","tone":"blue","items":["Intent fully clear, in keyword form","No synonyms: no two same-meaning keywords","Unique keywords, complete and meaningful","Catchy and clickable"]},{"title":"Meta description","icon":"text","tone":"sage","items":["The summary of the whole article","Any AI tool can write it","A same-meaning word may repeat"]}]},
+{"type":"note","text":"Google often rewrites both, building the description from your content. Write them optimized anyway."},
+{"type":"split","ratio":[1,1],"parts":[
+{"type":"compare","heading":"Links","columns":[{"title":"Internal links","icon":"link","tone":"gold","items":["Always beneficial: both pages gain authority","Only to related pages","Not in the first 200 words, unless necessary","No orphan page left without a link","Avoid external links"]}]},
+{"type":"compare","heading":"FAQs","columns":[{"title":"Per article","icon":"circle-help","tone":"plum","items":["Copy questions from the SERP as they are","No two similar questions","Write 1 to 2 paragraph answers yourself","Maximum 4 to 5 questions","Never repeat one in another article","Stay within the article's boundary"]}]}]},
+{"type":"callout","icon":"mouse-pointer-click","quote":"Optimize the meta title and description, so visitors come from Google.","text":"Even when Google changes them."}]},
+
+{"out":"knowledge/content-writing/writing-fundamentals/content-writing-session-4-meta-links-faqs-and-ai-part-2-infographic.webp","kicker":"Content Writing · Session 4 · Part 2 · Ammar Ashfaq","title":"Other Languages, and Writing with an AI Skill","subtitle":"Search what people really type; teach the AI what you learned",
+"sections":[
+{"type":"compare","heading":"Writing for another language","columns":[{"title":"One option","icon":"languages","tone":"blue","items":["Translate the keywords into English","Write the whole article in English","Translate the finished article"]},{"title":"The catch","icon":"triangle-alert","tone":"terra","items":["The translation is correct","But people search with a different word"]}]},
+{"type":"flow","heading":"The fix","items":[{"icon":"languages","title":"Translate keywords","text":"Main and related, into the target language"},{"icon":"sheet","title":"Separate sheet","text":"Note them down"},{"icon":"search","title":"Search again","text":"In the target language"},{"icon":"replace","title":"Swap the main keyword","text":"For what people actually search"}]},
+{"type":"callout","icon":"ban","quote":"An article is not made with AI in one prompt.","text":"Teach the AI everything you learned manually, as a skill."},
+{"type":"flow","heading":"Using Sir Ammar's skill (a zip file)","items":[{"icon":"file-archive","title":"Give the zip","text":"To Claude or ChatGPT"},{"icon":"wrench","title":"Modify it","text":"Make your updated version"},{"icon":"brain","title":"Save it","text":"In Claude's memory, as a project"},{"icon":"user-pen","title":"Humanize","text":"Read and improve the AI output"}]},
+{"type":"callout","icon":"message-circle","quote":"Need the skill? WhatsApp Ahmed Raza: wa.me/923130221118","text":"The zip file is shared on request, not published in the record."}]}
+]

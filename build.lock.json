@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:d11a989259b97f558b8887aa66ddb4f2867a5c3d9f57c67e673ca4918925a180",
+  "build_id": "sha256:bd4e5beee09b48258a3a4008ef5e886ae89a0376fddc858a5b21d950f5afd2a2",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "9f5bccb443ce1a814eb45c5ddd87cb919c791932",
+  "source_commit": "ef28d8cd84a812fa107152e84d86523dbb7fa862",
   "dirty": true,
-  "as_of": "2026-11-30T18:57:50.563Z",
+  "as_of": "2026-12-01T19:17:19.309Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -191,6 +191,17 @@
       ]
     },
     {
+      "path": "content-writing/writing-fundamentals/content-writing-session-4-meta-links-faqs-and-ai.md",
+      "sha256": "f12a666034d831844ffa8e12864497d29a729dab556dcdeb6091c06bceb78e08",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
       "path": "content-writing/writing-fundamentals/seo-content-writing-guide.md",
       "sha256": "05a3f9d4e178cf7e51b14bb49e99c84600383e475d05396ebab702d1803e69bd",
       "status": "stable",
@@ -214,7 +225,7 @@
     },
     {
       "path": "infographics.md",
-      "sha256": "783a623656463c51721614caa76c6dae796bf9958a30c05707296bb17e766c6c",
+      "sha256": "8836705c568758f5020469d84325eb77cf018beea4a5976bf7414ffda917a130",
       "status": "stable",
       "audience": [
         "public"
@@ -1264,6 +1275,14 @@
       "sha256": "c1aff5497103df95423d402878c01849b8fd20af0012c5f093776921224355a0"
     },
     {
+      "path": "content-writing/writing-fundamentals/content-writing-session-4-meta-links-faqs-and-ai-part-1-infographic.webp",
+      "sha256": "bd7d32e322330c29bf5e079a3ae664d2627c8b70738a6b3a6440afe47c71e515"
+    },
+    {
+      "path": "content-writing/writing-fundamentals/content-writing-session-4-meta-links-faqs-and-ai-part-2-infographic.webp",
+      "sha256": "c1dd3b2dd82284d1d2ba24e318e3dc1c7c7f5b996e1cbc134eb3c1be66fe070b"
+    },
+    {
       "path": "keyword-research-and-content-planning/content-coverage/content-coverage-competitors-and-keyword-grouping-infographic.webp",
       "sha256": "ac488f7aa9b2af58154a02c54ccedeb32cde43bdb9fab434357aae74e29a06cf"
     },
@@ -1491,7 +1510,7 @@
     },
     {
       "path": "content-writing/writing-fundamentals/index.md",
-      "sha256": "646f11dad884356b3706f96f683b477896c1c0cd28237f73bdbc0285466b720e"
+      "sha256": "9aacee5a81db53d2a7ed3634a6fb61ee917516f6fe40383c09e037ba56320986"
     },
     {
       "path": "index.md",
@@ -1613,8 +1632,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "c187bffb687e994d40865ac6843da428c08ca4b1d20b7b97f0bad0f809f5a3ae",
-      "files": 209
+      "sha256": "b21bc4134825f1e0b1c4d1df74a4f04dcbc47d28a5f602b3d7c081c8028dd11e",
+      "files": 212
     }
   ]
 }
