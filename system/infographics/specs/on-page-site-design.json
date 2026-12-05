@@ -1,0 +1,30 @@
+[
+{"out":"knowledge/on-page-and-technical-seo/on-page-seo/site-design-with-ai-prompts-part-1-infographic.webp","kicker":"On Page SEO · Part 1 · Sir Tanveer Nandla","title":"Four Ranking Factors, and a Better Prompt","subtitle":"Site design holds on-site SEO and technical SEO",
+"sections":[
+{"type":"cards","heading":"What ranks a site","cols":4,"items":[
+{"icon":"target","title":"Niche","text":"Already selected: low competition, profitable.","foot":"Done"},
+{"icon":"file-text","title":"Content quality","text":"Write the home page and main pillar pages yourself.","foot":"Done"},
+{"icon":"layout-dashboard","title":"Site design","text":"UI and UX, with on-site and technical SEO inside it.","foot":"This class"},
+{"icon":"link","title":"Backlinks","text":"Off-page SEO.","foot":"Later"}]},
+{"type":"note","text":"Step 1: ask ChatGPT or Claude to improve your website prompt first. Tell it everything, section by section."},
+{"type":"cards","heading":"What to tell the AI","cols":3,"items":[
+{"icon":"gem","title":"$1M startup look","text":"The overall design standard."},
+{"icon":"panel-top","title":"Header","text":"Eye-catching; logo left, social and static page links, WhatsApp icon."},
+{"icon":"image","title":"Hero section","text":"Premium, niche clear, optimized background images."},
+{"icon":"rows-3","title":"Every section","text":"The whole structure, one section at a time."},
+{"icon":"gauge","title":"Speed and code","text":"Full page in 3 seconds; HTML5 and CSS3."},
+{"icon":"list-checks","title":"Checklists","text":"iSkills on-page, technical SEO and AEO, as files."},
+{"icon":"smartphone","title":"Mobile and engaging","text":"Interactive homepage, visitor psychology, mobile friendly."},
+{"icon":"bot","title":"FAQs and AI summary","text":"FAQs, plus a summary at the top for AI agents."},
+{"icon":"panel-bottom","title":"Footer","text":"Multiple columns: internal, social and static page links."}]},
+{"type":"chips","items":["Highly SEO optimized","Light professional animation","No typical AI design or colours","Hostinger shared hosting"]},
+{"type":"callout","icon":"wand-sparkles","quote":"Ask for the best prompt, then give it to Claude to build."}]},
+
+{"out":"knowledge/on-page-and-technical-seo/on-page-seo/site-design-with-ai-prompts-part-2-infographic.webp","kicker":"On Page SEO · Part 2 · Sir Tanveer Nandla","title":"Build It with AI, Without Looking Like AI","subtitle":"Borrow a winner's design psychology, vary every section, launch when ready",
+"sections":[
+{"type":"flow","heading":"The build workflow","items":[{"icon":"message-square","title":"Improve the prompt","text":"With ChatGPT or Claude"},{"icon":"hammer","title":"Claude builds","text":"From that prompt"},{"icon":"mouse-pointer-click","title":"Select a section","text":"Once the design is done"},{"icon":"replace","title":"AI replaces it","text":"With your own content"}]},
+{"type":"flow","heading":"No design idea? Borrow a ranked site's design psychology","items":[{"icon":"search","title":"Find a ranked service site","text":"On a good keyword"},{"icon":"link","title":"Give its link","text":"To ChatGPT or Claude"},{"icon":"brain","title":"Study the psychology","text":"And write a prompt"},{"icon":"hammer","title":"Claude builds it"}]},
+{"type":"compare","heading":"Design rules","columns":[{"title":"Do","icon":"check","tone":"sage","items":["Make every section different, with its own idea","Infographics here, tables there, lists elsewhere"]},{"title":"Avoid","icon":"x","tone":"terra","items":["Any pattern that hints at AI","Typical AI design and colour schemes"]}]},
+{"type":"timeline","heading":"When to make the site live","items":[{"label":"1","icon":"target","title":"Niche research","text":"Complete"},{"label":"2","icon":"layout-dashboard","title":"Site design","text":"Done"},{"label":"3","icon":"file-stack","title":"10+ articles","text":"Live"}]},
+{"type":"callout","icon":"rocket","quote":"Niche done, design done, at least 10 articles live.","text":"Then the site goes live."}]}
+]

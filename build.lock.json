@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:bd4e5beee09b48258a3a4008ef5e886ae89a0376fddc858a5b21d950f5afd2a2",
+  "build_id": "sha256:5c11af79e44b41c7a8baaa62cb2f12c74e85efb862687a8f261baee712595a62",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "ef28d8cd84a812fa107152e84d86523dbb7fa862",
+  "source_commit": "3a20b6a2eecd589bdac999283f2f2858ba458c16",
   "dirty": true,
-  "as_of": "2026-12-01T19:17:19.309Z",
+  "as_of": "2026-12-05T18:39:01.343Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -225,7 +225,7 @@
     },
     {
       "path": "infographics.md",
-      "sha256": "8836705c568758f5020469d84325eb77cf018beea4a5976bf7414ffda917a130",
+      "sha256": "0cd32e30ac6f9db0ab0674169d5acf9edc833e7c7f0993e6d103c7812f940ad6",
       "status": "stable",
       "audience": [
         "public"
@@ -798,6 +798,17 @@
     {
       "path": "on-page-and-technical-seo/on-page-seo/reverse-engineering-on-page-seo.md",
       "sha256": "9a62715e81e23f34dec206794482192aa4644a4a40246266d7b28061d8e1a13a",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "on-page-and-technical-seo/on-page-seo/site-design-with-ai-prompts.md",
+      "sha256": "2d332b1e5daf8bf501dcc60f0c96fe8cc2bf5c2da85146d4b0861ca14d8eb804",
       "status": "stable",
       "audience": [
         "public"
@@ -1383,6 +1394,14 @@
       "sha256": "365b6c5f916f43c2f4f1c33061b077b9f492a6b8e4ad7c744eec4a4ff66e8550"
     },
     {
+      "path": "on-page-and-technical-seo/on-page-seo/site-design-with-ai-prompts-part-1-infographic.webp",
+      "sha256": "aec406879bdd15bab3022fe20b6bf3deb7c880f76a8dc4cf55717f4c6f8bf7c8"
+    },
+    {
+      "path": "on-page-and-technical-seo/on-page-seo/site-design-with-ai-prompts-part-2-infographic.webp",
+      "sha256": "784300229170df4a2304dc501719aa8a7a9d4e039d59ae85e29c39863e01ee53"
+    },
+    {
       "path": "quick-skills/etsy/getting-started/etsy-account-creation-infographic.webp",
       "sha256": "e89ff0bf207ff24991ad85e458295749243f1346a2353f7d517b3118459dc48f"
     },
@@ -1582,7 +1601,7 @@
     },
     {
       "path": "on-page-and-technical-seo/on-page-seo/index.md",
-      "sha256": "c61a230d85e9e576de0a1618cf0f9c15867d70948c0447d0db314699e1e1b89c"
+      "sha256": "f494410d9bcfc9379c37b7ccb7c901f7b156b97dc1159c20347fb99643636ef6"
     },
     {
       "path": "on-page-and-technical-seo/technical-seo/index.md",
@@ -1632,8 +1651,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "b21bc4134825f1e0b1c4d1df74a4f04dcbc47d28a5f602b3d7c081c8028dd11e",
-      "files": 212
+      "sha256": "86feb2a0cd2cbabee22592ef6122c87bce8ca0349a940a6d5224bde0d789e605",
+      "files": 215
     }
   ]
 }

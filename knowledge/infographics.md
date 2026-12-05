@@ -5,11 +5,11 @@ description: Every class infographic in the record on one page, grouped by modul
 status: stable
 order: 0.6
 added: 2026-10-18T18:10:29Z
-generated: { by: human:ahmedraza, at: 2026-12-01T19:17:14Z }
+generated: { by: human:ahmedraza, at: 2026-12-05T18:38:55Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-01T19:17:14Z }
+  approval: { by: human:ahmedraza, at: 2026-12-05T18:38:55Z }
 ---
 
 *Every class infographic in this record, gathered in one place by module
@@ -143,6 +143,14 @@ chapter's title to read the full lesson behind it.*
 ![Infographic: Hosting and domain: the free hosting offer, offshore hosting, and choosing a domain](site-launch/hosting-domain-and-deployment-part-1-infographic.webp)
 
 ![Infographic: Site deployment through Claude and the Hostinger MCP, and four content writing pro tips](site-launch/hosting-domain-and-deployment-part-2-infographic.webp)
+
+## On page and technical seo: On page seo
+
+### [On-page SEO: the four ranking factors, and designing the site with an AI-improved prompt](on-page-and-technical-seo/on-page-seo/site-design-with-ai-prompts.md)
+
+![Infographic: On-page SEO, Part 1: the four ranking factors, and what to tell AI for a better website prompt](on-page-and-technical-seo/on-page-seo/site-design-with-ai-prompts-part-1-infographic.webp)
+
+![Infographic: On-page SEO, Part 2: building the site with AI, a design with no sign of AI, and when to go live](on-page-and-technical-seo/on-page-seo/site-design-with-ai-prompts-part-2-infographic.webp)
 
 ## Quick Skills: Etsy: Getting started
 
