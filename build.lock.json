@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:5c11af79e44b41c7a8baaa62cb2f12c74e85efb862687a8f261baee712595a62",
+  "build_id": "sha256:1bc5b46b6891e127d6350198663d362528aca9293698aaacd05071bd2a4a3141",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "3a20b6a2eecd589bdac999283f2f2858ba458c16",
+  "source_commit": "9126fee2c109df1de59864d3b0b3b61360ec5f2b",
   "dirty": true,
-  "as_of": "2026-12-05T18:39:01.343Z",
+  "as_of": "2026-12-06T15:19:10.766Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -356,8 +356,30 @@
       ]
     },
     {
+      "path": "local-seo/local-seo-basics-pillars-site-structure-and-serp.md",
+      "sha256": "fe0be174261478088e97b217bdfa7d0641feef5363967ae930988d9c8901f00c",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
       "path": "local-seo/local-seo-fundamentals.md",
       "sha256": "5ec4ea00ed54a13bd3b94d7fb3271f567125630e88ddcf5dd44f4a70eba3f34a",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "local-seo/local-seo-keyword-research-and-gap-analysis.md",
+      "sha256": "63b31c9498294f985e3fb08a2c5c53dd44a12e0923fa27a93debfd7de5670818",
       "status": "stable",
       "audience": [
         "public"
@@ -1553,7 +1575,7 @@
     },
     {
       "path": "local-seo/index.md",
-      "sha256": "47aa12938ac02668a41b3c7d4e8b027dcf5024fce6bd10c5d2f5d643913451c1"
+      "sha256": "5df1f31fbff048c4ee45a113bea699270dff6124cb3f82a9102d8a5741aa2e60"
     },
     {
       "path": "local-seo/off-page-growth-and-clients/index.md",
@@ -1651,8 +1673,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "86feb2a0cd2cbabee22592ef6122c87bce8ca0349a940a6d5224bde0d789e605",
-      "files": 215
+      "sha256": "f6903328b8b7281f7b2549c2afbad6e6fab297587cce122e0360f141bb473acc",
+      "files": 217
     }
   ]
 }
