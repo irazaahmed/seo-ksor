@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "NicheSpark: Chrome extension for Google Autocomplete keyword research"
-description: What NicheSpark is, how to install and use it for A to Z, prefix, suffix and template keyword research, how it records and exports results, its privacy model, and its limits.
+title: "NicheSpark: Autocomplete keyword research extension"
+description: "NicheSpark: install this Chrome extension for A-Z, prefix, suffix and template keyword research, with export and privacy notes."
 status: stable
 order: 10.5
 added: 2026-10-12T10:31:44Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: LLMs, tokens, Git and GitHub
-description: The first concepts of the AI Agents module, what an LLM is, what a context window and a token are, and what Git and GitHub do, as taught in Class 1.
+title: "LLMs, Tokens, Git & GitHub Explained for Beginners"
+description: "Understand what an LLM is, what tokens and a context window mean, and how Git and GitHub work for version control, taught in AI Agents Class 1."
 status: stable
 order: 61
 added: 2026-10-04T17:06:26Z

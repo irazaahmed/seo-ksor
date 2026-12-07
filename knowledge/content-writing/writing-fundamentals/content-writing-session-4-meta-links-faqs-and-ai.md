@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Content Writing, Session 4: meta title and description, internal links, FAQs, other languages and writing with an AI skill"
-description: "Ammar Ashfaq's Content Writing Session 4: writing meta titles and descriptions by pixel length, internal linking with no orphan pages, choosing FAQs from the SERP, writing for another language through translated keywords, and building articles with AI through a skill rather than one prompt."
+title: "Content Writing Session 4: Meta Tags, Links and FAQs"
+description: "Content Writing Session 4: writing meta titles and descriptions, internal linking with no orphan pages, and choosing FAQs from the SERP."
 status: stable
 order: 11.999
 added: 2026-12-01T19:16:17Z

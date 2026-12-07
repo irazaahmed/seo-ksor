@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Finding niches, Method 7: a topic search in Ahrefs Content Explorer, then reverse engineering"
-description: Searching a topic "everywhere" in Ahrefs Content Explorer, filtering to Domain Rating 0 to 20, and reverse engineering the best site's organic keywords and its competitors to find goldmine niches.
+title: "Finding niches, Method 7: Ahrefs Content Explorer search"
+description: "Search a topic across Ahrefs Content Explorer, filter to Domain Rating 0-20, and reverse-engineer top sites' keywords to find goldmine niches."
 status: stable
 order: 8.7
 added: 2026-09-26T18:31:22Z

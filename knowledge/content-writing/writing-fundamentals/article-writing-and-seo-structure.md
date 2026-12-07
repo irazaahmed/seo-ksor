@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Article structure: headings, competitor analysis, and keyword prominence"
-description: How to structure an SEO article with HTML headings, build it from competitor heading analysis, and place the main keyword for maximum prominence.
+title: "SEO Article Structure: Headings and Keyword Placement"
+description: "How to structure an SEO article with HTML headings built from competitor heading analysis, placing the main keyword for maximum prominence and ranking."
 status: stable
 order: 12
 added: 2026-09-14T15:05:41Z

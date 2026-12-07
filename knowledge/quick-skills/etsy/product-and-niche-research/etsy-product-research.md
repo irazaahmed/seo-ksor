@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy product research with ChatGPT: make up session"
-description: "Shanawar Aslam's Etsy make up session on finding newer shops with digital sales, studying competitors, planners and trackers, AI-assisted product creation, and Motion Invest research."
+title: "Etsy Product Research with ChatGPT: Find Winners"
+description: "Find Etsy product ideas with ChatGPT: spotting newer shops with digital sales, studying planner and tracker competitors, and AI-assisted creation."
 status: stable
 order: 51.2
 added: 2026-10-22T18:39:29Z

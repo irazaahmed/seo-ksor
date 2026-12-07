@@ -1,7 +1,7 @@
 ---
 type: Document
-title: APK niche research
-description: Selection criteria, budget, monetization, and legal considerations specific to running an APK download site as a niche.
+title: "APK niche research: selection, budget and legal"
+description: "APK niche research: selection criteria, budget, monetization and legal considerations for running an APK download site."
 status: stable
 order: 9
 added: 2026-09-14T15:05:41Z

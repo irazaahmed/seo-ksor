@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Content coverage, Class 2: competitor keywords via Ahrefs, keyword grouping and Google Alerts"
-description: "Sir Tanveer Nandla's Content Coverage Class 2: avoiding thin content and cannibalisation, the fourth content coverage source (competitors via Ahrefs), turning thousands of keywords into article topics, more keyword sources, and Google Alerts."
+title: "Content coverage via Ahrefs: competitor keywords & grouping"
+description: "Find competitor keywords via Ahrefs, group them into article topics, and avoid thin or cannibalized content with Google Alerts tracking."
 status: stable
 order: 11.7
 added: 2026-10-18T17:59:00Z

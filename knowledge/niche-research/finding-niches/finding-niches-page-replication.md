@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Finding niches, Method 6: replicating one strong page from Ahrefs Content Explorer"
-description: Using Ahrefs Content Explorer with a language filter and a low DR filter to find high-traffic pages, then building a dedicated website around one page rather than copying the whole site.
+title: "Finding niches, Method 6: replicate one strong page"
+description: "Use Ahrefs Content Explorer's language and low-DR filters to find one high-traffic page, then build a dedicated site around it."
 status: stable
 order: 8.5
 added: 2026-09-25T19:07:03Z

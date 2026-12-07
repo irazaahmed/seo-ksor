@@ -1,7 +1,7 @@
 ---
 type: Document
-title: Google Search Console and Analytics
-description: Setting up Search Console to track indexing and search performance, and using Analytics to understand user behaviour and traffic sources.
+title: "Google Search Console and Analytics setup guide"
+description: "Set up Google Search Console to track indexing and search performance, and Analytics to understand traffic and user behavior."
 status: stable
 order: 26
 added: 2026-09-14T15:05:41Z

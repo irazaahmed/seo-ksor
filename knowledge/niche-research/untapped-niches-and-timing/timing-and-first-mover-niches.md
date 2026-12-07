@@ -1,7 +1,7 @@
 ---
 type: Document
 title: Seasonality, timing, and first-mover niches
-description: Why a stable niche beats a spiking one, how to use Google Trends to find and validate first-mover opportunities, and a tool for fine-tuning a niche by location once it's chosen.
+description: "Why a stable niche beats a spiking one, how Google Trends validates first-mover opportunities, and a tool to fine-tune a niche by location."
 status: stable
 order: 8.85
 added: 2026-09-20T18:41:06Z

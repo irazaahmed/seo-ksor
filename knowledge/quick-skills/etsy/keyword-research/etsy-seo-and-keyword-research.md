@@ -1,7 +1,7 @@
 ---
 type: Document
-title: Etsy SEO and keyword research
-description: What an Etsy listing is made of, why keyword research is most of Etsy SEO, and why a dedicated tool like RankKW exists for it.
+title: "Etsy SEO and Keyword Research: Where to Start"
+description: "What an Etsy listing is made of, why keyword research drives most of Etsy SEO, and why a dedicated tool like RankKW exists for it."
 status: stable
 order: 52.1
 added: 2026-09-20T09:37:53Z

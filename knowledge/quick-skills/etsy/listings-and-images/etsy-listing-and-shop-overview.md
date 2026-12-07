@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy listing and shop overview: brand identity, listing health and growth habits"
-description: Sir Zafar's Class 14 on Etsy brand identity (banner, logo, shop name), what to do when a listing gets no views, using search terms as your pillars, sharing every listing, and the shop rating and conversion benchmarks.
+title: "Etsy Shop Overview: Brand Identity & Listing Health"
+description: "Etsy brand identity, banner and logo tips, why a listing gets no views, search-term pillars, and the shop rating benchmarks that drive real growth."
 status: stable
 order: 53.3
 added: 2026-10-16T10:28:36Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Print on demand on Etsy with Printify: zero investment, nothing to ship"
-description: "Sir Zafar's Class 18 on print on demand, linking Printify to Etsy, how an order and its money move, choosing a product and provider, and pricing with a 25 to 30% profit."
+title: "Print on Demand on Etsy with Printify: No Stock"
+description: "Start Etsy print on demand with Printify: link your shop, see how orders and money flow, pick a product and provider, and price for 25 to 30% profit."
 status: stable
 order: 54.4
 added: 2026-11-06T18:15:11Z

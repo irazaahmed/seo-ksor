@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "AI Agents, Class 5: the vocabulary of AI fundamentals and product planning"
-description: "Sir Tanveer Nandla's Class 5: the learning map, and the core terms (generative AI, LLM, automation, AI agents, vibe coding, IDE, coding modes, agent instructions, user journey, website vs web application, DBMS, primary key, API)."
+title: "AI Agents Vocabulary: Key AI & Tech Terms Explained"
+description: "Learn core AI agent terms: generative AI, LLM, automation, vibe coding, APIs and DBMS basics, explained simply for beginners planning their first AI product."
 status: stable
 order: 61.5
 added: 2026-10-17T18:53:00Z

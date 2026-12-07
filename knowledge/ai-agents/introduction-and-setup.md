@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "AI Agents, Class 1: what the module is and what to set up"
-description: The introductory class of the AI Agents module, covering who the module is for, why AI now matters alongside SEO, and the tools and accounts to set up before the next class.
+title: "AI Agents Course Intro: What to Set Up First"
+description: "Start the AI Agents module: who it is for, why AI now matters alongside SEO, and the exact tools and accounts to set up before Class 1 begins."
 status: stable
 order: 60
 added: 2026-10-04T17:06:26Z

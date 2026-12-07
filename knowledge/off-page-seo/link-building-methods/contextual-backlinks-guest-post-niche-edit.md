@@ -1,7 +1,7 @@
 ---
 type: Document
 title: "Contextual backlinks: guest posts and niche edits"
-description: Prospecting link targets from competitor backlinks, organizing outreach data, hunting editor emails, and running an outreach campaign for guest posts and niche edits.
+description: "Guest post and niche edit outreach: prospect link targets from competitor backlinks, organize data, and run a campaign that gets replies."
 status: stable
 order: 35.1
 added: 2026-09-14T15:05:41Z

@@ -1,7 +1,7 @@
 ---
 type: Document
 title: "Off-page SEO basics: the 9 link-building precautions"
-description: Sir Khurram Malik's off-page SEO basics, the 9 precautions for safe link building (spam score bands, bad neighborhoods, link farms, OBL, anchor text shares and more), and link velocity, relevance and indexing.
+description: "The 9 link-building precautions for safe off-page SEO: spam score, bad neighborhoods, link farms, OBL and anchor text shares."
 status: stable
 order: 36.5
 added: 2026-10-15T18:48:19Z

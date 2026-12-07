@@ -1,7 +1,7 @@
 ---
 type: Document
-title: Website audit process
-description: Why a site audit is run, the manual-vs-tool-based distinction, and the tools used to crawl a site for technical and on-page issues.
+title: "How to run a website SEO audit, manually or by tool"
+description: "Why you run a website SEO audit, the manual vs. tool-based approaches, and the crawlers used to scan a site for technical and on-page issues."
 status: stable
 order: 25
 added: 2026-09-14T15:05:41Z

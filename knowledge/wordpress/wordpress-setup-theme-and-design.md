@@ -1,7 +1,7 @@
 ---
 type: Document
 title: "WordPress setup: cleanup, theme, plugins, and page design"
-description: Post-installation WordPress setup, removing default content, configuring settings, installing the Kadence theme and plugins, and building header, footer, menu, and page layouts.
+description: "WordPress setup guide: clean defaults, install the Kadence theme and plugins, then build the header, footer, menu and page layouts."
 status: stable
 order: 17
 added: 2026-09-14T15:05:41Z

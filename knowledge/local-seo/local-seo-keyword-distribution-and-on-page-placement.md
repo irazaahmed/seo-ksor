@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Local SEO keyword distribution: avoiding cannibalization, HARPA AI extraction, and on-page keyword placement"
-description: "Sir Khurram Malik's Local SEO keyword distribution class: giving every page (home, services, location) its own separate keywords to avoid keyword cannibalization, extracting competitor keywords with the HARPA AI extension from pages and sitemaps, the primary/secondary/tertiary/related keyword tiers, where each tier goes (SEO title, meta description, H1, H2, H3), how often each repeats in the content, and the keyword density and HARPA AI rank-check limits."
+title: "Local SEO keyword distribution: avoiding cannibalization"
+description: "Local SEO keyword distribution: avoid cannibalization, use HARPA AI to extract keywords, and place primary/secondary/tertiary keywords on-page."
 status: stable
 order: 36.06
 added: 2026-12-07T11:00:00Z

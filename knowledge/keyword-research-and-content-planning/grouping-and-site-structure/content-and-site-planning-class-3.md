@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Content and site planning, Class 3: from an approved niche to launch"
-description: Sir Tanveer Nandla's iSkills SEO Class 3 on keyword grouping, preparing ten articles, staging and hosting, choosing WordPress or a custom site, and launching with a strong user experience.
+title: "Content & site planning: niche to launch (Class 3)"
+description: "Go from an approved niche to launch: group keywords, write ten articles, set up staging and hosting, and pick WordPress or custom."
 status: stable
 order: 11.8
 added: 2026-10-25T23:44:12+05:00

@@ -1,7 +1,7 @@
 ---
 type: Document
 title: "Automating niche research: Ahrefs MCP connected to Claude"
-description: Connecting the Ahrefs MCP server to Claude so that the assistant finds goldmine keywords (DR under 20, AI related) and reverse engineers a site you want to replicate, with a better prompt giving a better answer.
+description: "Connect the Ahrefs MCP server to Claude to auto-find goldmine keywords (DR under 20) and reverse-engineer sites worth replicating."
 status: stable
 order: 8.8
 added: 2026-09-28T06:56:41Z

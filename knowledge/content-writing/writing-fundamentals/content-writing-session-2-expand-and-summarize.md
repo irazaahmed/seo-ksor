@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Content Writing, Session 2: choosing competitors, expanding the structure and summarizing the content"
-description: "Ammar Ashfaq's Content Writing Session 2: picking competitors by intent in your target country's SERP, collecting every heading into one hierarchy, the HTML elements of an article, keeping one H1, and summarizing each heading's content from competitor research."
+title: "Content Writing Session 2: Expand and Summarize"
+description: "Content Writing Session 2: choosing SERP competitors by intent, building a full heading hierarchy, and summarizing each section with one H1."
 status: stable
 order: 11.997
 added: 2026-11-29T19:02:19Z

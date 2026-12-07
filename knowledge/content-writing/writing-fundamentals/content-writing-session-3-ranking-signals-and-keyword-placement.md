@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Content Writing, Session 3: crawling, meta tags, ranking signals, word count and keyword placement"
-description: "Ammar Ashfaq's Content Writing Session 3: how Google crawls and indexes a page, meta tags as suggestions, the ranking signals Google combines into one score, choosing a word count from the top 10, placing related keywords' unique words once, keyword density under 0.5%, and the six places the main keyword goes."
+title: "Content Writing Session 3: Ranking Signals and Keywords"
+description: "Content Writing Session 3: how Google ranks pages, choosing a word count from the top 10, and the six places the main keyword goes."
 status: stable
 order: 11.998
 added: 2026-11-30T18:56:44Z

@@ -1,7 +1,7 @@
 ---
 type: Document
 title: Goldmine niches reference list
-description: A curated list of real niche/sub-niche examples with their DR, monthly traffic, and monetization network, grouped by DR band, for calibrating what a beatable niche actually looks like.
+description: "A curated list of real niche examples with DR, monthly traffic and monetization network, grouped by DR band to calibrate a beatable niche."
 status: stable
 order: 10.7
 added: 2026-09-22T10:29:45Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy listing and sales: improve images, create templates and publish"
-description: "Sir Zafar's Class 15 on reviewing listings that get views but no sales, improving images and copy, making Canva templates, choosing a category and publishing products."
+title: "Etsy Listing Optimization: Fix Views With No Sales"
+description: "Turn Etsy listing views into real sales: improve images and copy, build Canva templates, pick the right category, and publish with a clear checklist."
 status: stable
 order: 53.4
 added: 2026-10-22T18:49:39Z

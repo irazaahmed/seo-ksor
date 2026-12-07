@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Content coverage and grouping, Class 4: from a keyword list to site structure"
-description: "Ammar Ashfaq's SEO Class 4 on topical coverage, three ways to collect keywords, grouping them by search intent, and deciding which groups earn their own post to form the site structure."
+title: "Keyword grouping: from keyword list to site structure"
+description: "Collect keywords three ways, group them by search intent, and decide which groups earn their own post to shape your site structure."
 status: stable
 order: 11.9
 added: 2026-11-01T19:07:00Z

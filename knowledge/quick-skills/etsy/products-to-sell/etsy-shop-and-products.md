@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy shop and products: one shop, five listing images and coloring books"
-description: "Sir Zafar's Class 17 on running one Etsy shop for many product types, the listing video and five listing image prompts, and making a coloring book with ChatGPT."
+title: "Etsy Shop and Products: Listing Images & Coloring Books"
+description: "Run one Etsy shop across product types, use five listing image prompts and a listing video, and create a coloring book with ChatGPT."
 status: stable
 order: 54.2
 added: 2026-10-30T19:02:42Z

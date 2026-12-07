@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy ranking system: the ranking funnel, thumbnails, listing diagnosis and pro tips"
-description: Sir Zakria Afzal's class on the Etsy ranking funnel from impression to review, what makes a good thumbnail and image plan, diagnosing a weak listing, customer service, the 30-listing checkpoint, and selling digital products from your own website.
+title: "Etsy Ranking Funnel: Thumbnails and Listing Fixes"
+description: "The Etsy ranking funnel from impression to review: strong thumbnails, fixing a weak listing, customer service, and the 30-listing checkpoint."
 status: stable
 order: 55.1
 added: 2026-10-13T10:36:14Z

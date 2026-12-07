@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "WordPress installation on Hostinger, and setting up the Kadence theme"
-description: "Sir Abid Rehman Banga's WordPress class: what WordPress is as a standalone CMS, installing WordPress on Hostinger with a temporary domain, activating the Kadence theme and its premium API key, installing Kadence Blocks Pro, and the General vs Design settings every block uses."
+title: "Install WordPress on Hostinger and Set Up Kadence Theme"
+description: "Step-by-step guide to install WordPress on Hostinger, activate the Kadence theme with its premium API key, and add Kadence Blocks Pro."
 status: stable
 order: 17.1
 added: 2026-12-07T10:00:00Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: Website speed optimization plugins
-description: The caching and performance plugins used to speed up a WordPress site beyond the basic technical SEO setup.
+title: "Website speed optimization plugins for WordPress"
+description: "The caching and performance plugins used to speed up a WordPress site, beyond the basic technical SEO setup already covered."
 status: stable
 order: 24
 added: 2026-09-14T15:05:41Z

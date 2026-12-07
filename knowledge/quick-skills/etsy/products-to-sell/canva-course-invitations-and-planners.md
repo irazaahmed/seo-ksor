@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Canva course: design invitation templates and planners for Etsy"
-description: Sir Zakria Afzal's Canva class, from custom-size designs and editing tools to AI-assisted invitations, planners, mockups and delivery of editable templates.
+title: "Canva Templates for Etsy: Invitations and Planners"
+description: "Design editable Etsy invitation and planner templates in Canva, with custom sizes, AI-assisted layouts, mockups and ready-to-deliver files."
 status: stable
 order: 54.3
 added: 2026-10-25T19:57:32+05:00

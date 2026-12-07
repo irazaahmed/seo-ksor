@@ -1,7 +1,7 @@
 ---
 type: Document
 title: "Learn SEO: the complete SEO training path"
-description: The whole AskSEO curriculum as one ordered training path, from SEO basics and niche research through keyword research, content writing, WordPress, on-page, technical, off-page and Local SEO.
+description: "Learn SEO step by step: AskSEO's full course path from niche and keyword research to content writing, WordPress, on-page, technical and local SEO."
 status: stable
 order: 0.5
 added: 2026-10-12T17:45:10Z

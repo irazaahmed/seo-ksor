@@ -1,3 +1,3 @@
 # Site launch
 
-* [Hosting, domain and site deployment, with content writing pro tips](hosting-domain-and-deployment.md) - Sir Tanveer Nandla's SEO class on the free Hostinger and offshore hosting offer, choosing a domain (.com or country TLD, EMD, PMD or branded), deploying a site through Claude and the Hostinger MCP via staging, and four pro tips for content that ranks in ChatGPT.
+* [Hosting, Domain and Site Deployment Guide](hosting-domain-and-deployment.md) - How to choose a domain (.com, EMD, PMD) and hosting, then deploy your site through Claude and the Hostinger MCP via staging.

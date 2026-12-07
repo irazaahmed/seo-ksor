@@ -1,7 +1,7 @@
 ---
 type: Document
 title: Easy-to-rank niche categories
-description: Niche categories that are consistently easier to rank than others (informational, downloadable, and government-related) plus finding them with Ahrefs Content Explorer.
+description: "Niche categories that are consistently easier to rank: informational, downloadable and government-related, found via Ahrefs Content Explorer."
 status: stable
 order: 10
 added: 2026-09-15T12:59:24Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "WordPress SEO basics: permalinks, categories, images, Rank Math"
-description: URL/permalink structure, category taxonomy, image SEO, and the Rank Math plugin as applied inside WordPress.
+title: "WordPress SEO basics: permalinks to Rank Math"
+description: "WordPress SEO basics: permalink and URL structure, category taxonomy, image SEO, and setting up the Rank Math SEO plugin."
 status: stable
 order: 19
 added: 2026-09-14T15:05:41Z

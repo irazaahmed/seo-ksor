@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "On-page SEO: the four ranking factors, and designing the site with an AI-improved prompt"
-description: "Sir Tanveer Nandla's On Page SEO class: the four factors behind a site's ranking, why site design holds on-site and technical SEO, getting ChatGPT or Claude to write a better website prompt section by section, borrowing a ranked site's design psychology, and when a site is ready to go live."
+title: "On-page SEO: 4 ranking factors and AI site design"
+description: "The four ranking factors behind on-page SEO, and how to prompt ChatGPT or Claude to design a site that actually ranks."
 status: stable
 order: 17.9
 added: 2026-12-05T18:37:44Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy manual research methods, and the shop assignment criteria"
-description: The manual ways to find Etsy keywords taught in Classes 12 and 13 (autocomplete, alphabet, category, Google, competitor titles and tags, word frequency, keyword gap and more), and the criteria a shop must meet before you replicate it for the assignment.
+title: "Etsy Manual Keyword Research: 7+ Proven Methods"
+description: "Manual Etsy keyword research methods: autocomplete, alphabet soup, Google, competitor titles and tags, word frequency, and keyword gap analysis."
 status: stable
 order: 52.5
 added: 2026-10-09T18:28:09Z

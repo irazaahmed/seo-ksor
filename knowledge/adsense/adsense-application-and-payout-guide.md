@@ -1,7 +1,7 @@
 ---
 type: Document
 title: "AdSense application and payout guide"
-description: "The AdSense Guide module: using a dedicated email, timing the application against site age and traffic, the country and ID/address/bank requirements, PIN verification, the difference between account approval and website approval, the $100 minimum payout and 21st-of-the-month payment schedule, and recommendations on bank accounts and running multiple AdSense accounts."
+description: "How to apply for Google AdSense correctly, verify your PIN, and get paid: minimum payout, schedule and bank account tips."
 status: stable
 order: 29.5
 added: 2026-12-07T12:00:00Z

@@ -1,7 +1,7 @@
 ---
 type: Document
 title: "Finding niches, Method 5: SaaS and AI tool marketplaces"
-description: "Reverse-engineering profitable SaaS, AI-tool, and app niches from marketplaces built for that stack: Acquire.com, Product Hunt, AppSumo, and the Chrome Web Store."
+description: "Reverse-engineer profitable SaaS, AI-tool and app niches via Acquire.com, Product Hunt, AppSumo and the Chrome Web Store."
 status: stable
 order: 8
 added: 2026-09-15T12:59:24Z

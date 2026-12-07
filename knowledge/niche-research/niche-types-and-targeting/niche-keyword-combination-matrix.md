@@ -1,7 +1,7 @@
 ---
 type: Document
 title: Niche keyword-combination matrix
-description: "Word banks for a chosen niche (tool/app-type words, content-angle modifiers, and APK suffixes) that combine into a large set of content titles, blog topics, or app-store metadata."
+description: "Word banks for a niche (tool/app-type words, content-angle modifiers, APK suffixes) that combine into content titles, blog topics or app-store metadata."
 status: stable
 order: 10.5
 added: 2026-09-22T10:29:45Z

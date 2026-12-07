@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Keyword coverage and grouping, Class 5: keywords in other languages"
-description: "Ammar Ashfaq's SEO Class 5 on choosing a niche's region and language, building a multilingual site, grouping non-English keywords with GOOGLETRANSLATE, and the minimum volume for a post."
+title: "Multilingual keyword research: non-English keyword grouping"
+description: "Choose your niche's region and language, build a multilingual site, and group non-English keywords with GOOGLETRANSLATE and volume checks."
 status: stable
 order: 11.95
 added: 2026-11-05T18:28:04Z

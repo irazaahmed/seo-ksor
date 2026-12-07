@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy pro strategy to grow fast: multiple shops, eHunt, ads and product expansion"
-description: Sir Zakria Afzal's class on diagnosing weak sales, researching products with eHunt, testing Etsy Ads and expanding beyond digital products, with Etsy policy checks for multiple shops and fulfillment.
+title: "Etsy Growth Strategy: eHunt, Ads and Expansion"
+description: "Grow Etsy sales fast: diagnose weak listings, research products with eHunt, test Etsy Ads, and expand with the right policy checks for multiple shops."
 status: stable
 order: 55.2
 added: 2026-10-25T16:28:00+05:00

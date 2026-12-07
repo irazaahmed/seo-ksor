@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Content Writing, Session 1: site structure, intent above the fold, intro writing and article structure"
-description: "Ammar Ashfaq's Content Writing Session 1: one page per group, fulfilling the main keyword's intent above the fold, writing an answer-first intro backed by facts, site identity and page meta for YMYL topics, and building an article's heading structure from the top 10 competitors."
+title: "Content Writing Session 1: Intent, Intro and Structure"
+description: "Content Writing Session 1: one page per keyword group, an answer-first intro, and building article structure from the top competitors."
 status: stable
 order: 11.995
 added: 2026-11-17T15:58:40Z

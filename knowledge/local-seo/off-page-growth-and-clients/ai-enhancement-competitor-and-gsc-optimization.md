@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "AI enhancement: competitor reviews, Search Console data and keyword gap optimization"
-description: Sir Khurram Malik's advanced AI usage notes, a four-stage loop of competitor GMB review analysis, Google Search Console analysis, SEMrush keyword gap and keyword mapping, with the exact prompts for ChatGPT and Claude.
+title: "AI for Local SEO: GMB reviews, GSC data, keyword gaps"
+description: "Use AI (ChatGPT, Claude) to analyze competitor GMB reviews, Google Search Console data, and SEMrush keyword gaps, with exact prompts."
 status: stable
 order: 36.7
 added: 2026-10-15T18:48:19Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: Keeping a new Etsy account from getting suspended
-description: How to prepare an Etsy account before applying for a seller account, connection checks, a browsing-in period, and the "one person, one laptop, one ID" rule.
+title: "How to Keep a New Etsy Account from Getting Suspended"
+description: "Avoid Etsy account suspension: connection checks, a browsing-in period, and the one person, one laptop, one ID rule before you apply as a seller."
 status: stable
 order: 50.1
 added: 2026-09-20T09:37:53Z

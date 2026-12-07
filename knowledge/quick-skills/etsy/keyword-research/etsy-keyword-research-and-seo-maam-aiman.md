@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy keyword research and SEO with Ma'am Aiman: eRank, keyword mix, pricing and product gaps"
-description: "Ma'am Aiman's Etsy class on keyword research from the Etsy search bar and eRank, picking competitors, the evergreen, seasonal and trending mix, average pricing, filling a product gap, replicating with ChatGPT and Canva Magic Layers, and the SEO to thumbnail chain."
+title: "Etsy Keyword Research and SEO: eRank, Pricing, Gaps"
+description: "Etsy keyword research with eRank and the search bar: picking competitors, the evergreen/seasonal/trending mix, pricing, and filling product gaps."
 status: stable
 order: 52.8
 added: 2026-11-16T20:10:44Z

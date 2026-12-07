@@ -1,7 +1,7 @@
 ---
 type: Document
-title: Meta title CTR, table of contents, and internal/external linking
-description: Writing a click-worthy meta title, installing a table-of-contents plugin, and the rules for internal and external linking on a post.
+title: "Meta title CTR and internal/external linking"
+description: "Write a click-worthy meta title, install a table-of-contents plugin, and follow the rules for internal and external linking on a WordPress post."
 status: stable
 order: 20
 added: 2026-09-14T15:05:41Z

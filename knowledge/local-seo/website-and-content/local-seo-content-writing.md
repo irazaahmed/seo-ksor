@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Content writing for Local SEO: AI words, semantic entities, EEAT and questions"
-description: Sir Khurram Malik's Local SEO content writing notes, avoiding AI-sounding words, four ways to extract semantic entities, the YouTube method for EEAT, where to find questions for AEO and GEO, and the four-step content creation process.
+title: "Local SEO content writing: entities, EEAT and AI words"
+description: "Write Local SEO content: avoid AI-sounding words, extract semantic entities, and build EEAT the YouTube way, with AEO/GEO questions."
 status: stable
 order: 36.35
 added: 2026-10-15T18:48:19Z

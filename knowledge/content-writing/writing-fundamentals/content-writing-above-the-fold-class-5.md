@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Starting content writing: the above the fold area and fulfilling search intent"
-description: "Ammar Ashfaq's SEO Class 5 on why content is the backbone of on-page SEO, starting from the main and related keywords, and fulfilling the page's intent in the above the fold area."
+title: "Above the Fold Content: Fulfilling Search Intent"
+description: "Ammar Ashfaq's Class 5: writing above-the-fold content from your main and related keywords so the page fulfils search intent immediately."
 status: stable
 order: 11.99
 added: 2026-11-06T18:14:10Z

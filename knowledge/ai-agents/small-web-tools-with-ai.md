@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "AI Agents, Class 10: small web tools for your niche, built with AI"
-description: "Sir Tanveer Nandla's Class 10: building small niche tools such as calculators and word unscramblers with AI, discussing the stack and hosting with the AI first, and the requirements to give it for an SEO-ready, premium, mobile-friendly tool."
+title: "Build Small Niche Web Tools with AI"
+description: "Build SEO-ready niche tools like calculators and word unscramblers with AI: the stack, hosting, and mobile-friendly, premium-tool requirements."
 status: stable
 order: 63
 added: 2026-11-08T20:03:07Z

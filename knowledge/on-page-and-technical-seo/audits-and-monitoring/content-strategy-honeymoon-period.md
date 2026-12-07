@@ -1,7 +1,7 @@
 ---
 type: Document
 title: "Content strategy: the honeymoon period"
-description: A niche-site launch plan built around the temporary ranking boost new sites get, and how to maximize and extend it.
+description: "Use a new site's Google honeymoon period, its temporary ranking boost, to launch fast with a plan that extends it instead of losing it."
 status: stable
 order: 27
 added: 2026-09-14T15:05:41Z

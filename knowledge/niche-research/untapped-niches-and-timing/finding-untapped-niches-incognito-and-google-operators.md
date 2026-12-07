@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Finding untapped niches: incognito searches and Google search operators"
-description: Sir Ghazanfar Abbas's tested method for reaching niches no tool will show, searching in incognito for keywords you have never heard of, checking traffic at three levels, and mining government portals with inurl and intitle operators.
+title: "Finding untapped niches: incognito search & operators"
+description: "Find niches no tool shows via incognito search for unknown keywords, three-level traffic checks, and government portals mined with inurl/intitle."
 status: stable
 order: 8.9
 added: 2026-10-08T11:54:38Z

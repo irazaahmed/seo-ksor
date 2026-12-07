@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Finding untapped niches: reverse engineering google.com in Ahrefs, and Google Trends"
-description: Sir Athar Bajwa's two methods for untapped niches, putting google.com into Ahrefs Site Explorer and filtering its organic keywords by KD, word count and a "download" phrase, then taking seed words into Google Trends' new Explore.
+title: "Finding untapped niches: Ahrefs and Google Trends"
+description: "Two methods for untapped niches: filter google.com's organic keywords in Ahrefs by KD and word count, then feed seed words into Google Trends Explore."
 status: stable
 order: 8.95
 added: 2026-10-08T15:54:00Z

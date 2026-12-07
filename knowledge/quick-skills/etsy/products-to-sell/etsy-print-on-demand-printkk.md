@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Print on demand with PrintKK: AI keyword research, designs and publishing to Etsy"
-description: "Sir Zafar Ali's print on demand class on finding POD keywords with AI, checking them in eRank or RankKW, design ideas from Pinterest, analysing PrintKK listings, a 25 to 40% margin, 7 to 10 day custom delivery, and publishing from PrintKK to an Etsy draft."
+title: "Print on Demand with PrintKK: Etsy POD Guide"
+description: "Find POD keywords with AI, check them in eRank or RankKW, get Pinterest design ideas, and publish PrintKK products straight to an Etsy draft."
 status: stable
 order: 54.5
 added: 2026-11-16T20:10:44Z

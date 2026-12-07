@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy digital product creation: AI-built planners, Canva templates and listing videos"
-description: "Sir Zafar's Class 16 on building planners with Gemini and Claude, creating social media templates with AI, generating an Etsy listing video and publishing 10 listings."
+title: "Etsy Digital Product Creation: AI Planners & Videos"
+description: "Build Etsy digital products with AI: Gemini and Claude planners, AI social templates, a listing video, and publishing ten listings fast."
 status: stable
 order: 54.1
 added: 2026-10-29T18:39:13Z

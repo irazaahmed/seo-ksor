@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Local SEO keyword research: variations, content and SERP extraction, and keyword gap analysis"
-description: "Sir Khurram Malik's Local SEO keyword research class: building keyword variations around a client's city, pulling keywords from competitor content and SERPs, Semrush's Keyword Overview and Keyword Magic Tool, why local keyword research must stay client-specific, and the Keyword Gap Analysis workflow for finding untapped keywords."
+title: "Local SEO keyword research: variations and gap analysis"
+description: "Local SEO keyword research: build keyword variations, mine competitor SERPs, and run a Semrush Keyword Gap Analysis for untapped keywords."
 status: stable
 order: 36.04
 added: 2026-12-06T10:05:00Z

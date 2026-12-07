@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "AI Agents, Class 11: the right way to build a custom site"
-description: "Sir Faheem Akhtar's Class 11: building custom sites to rank, why static HTML and CSS sites instead of dynamic ones, the build prompt to start with, and building the whole site before adding articles one by one."
+title: "The Right Way to Build a Custom Site with AI"
+description: "Why static HTML and CSS beat dynamic sites for ranking, the exact build prompt to start with, and building the full site before adding articles."
 status: stable
 order: 64
 added: 2026-11-08T20:03:07Z

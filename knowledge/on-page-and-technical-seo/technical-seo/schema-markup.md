@@ -1,7 +1,7 @@
 ---
 type: Document
-title: Schema markup (structured data)
-description: What schema markup is, why it earns rich results, and how to add JSON-LD schema to WordPress with the ACF plugin.
+title: "Schema markup (structured data) for SEO"
+description: "What schema markup is, why it earns rich results in Google search, and how to add JSON-LD schema in WordPress using the ACF plugin."
 status: stable
 order: 22
 added: 2026-09-14T15:05:41Z

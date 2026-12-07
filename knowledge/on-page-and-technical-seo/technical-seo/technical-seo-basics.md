@@ -1,7 +1,7 @@
 ---
 type: Document
 title: "Technical SEO basics: Core Web Vitals and page speed"
-description: What technical SEO covers, Google's three Core Web Vitals, and the plugins and steps used to fix page-speed issues.
+description: "What technical SEO covers, Google's three Core Web Vitals metrics, and the plugins and steps used to fix WordPress page-speed issues."
 status: stable
 order: 21
 added: 2026-09-14T15:05:41Z

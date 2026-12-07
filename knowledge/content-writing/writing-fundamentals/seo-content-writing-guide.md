@@ -1,6 +1,6 @@
 ---
 type: Document
-title: "SEO content writing: HTML formatting, structure, and copywriting"
+title: "SEO Content Writing: Structure, Formatting and Copywriting"
 description: "A complete guide to writing SEO-optimized blog content: HTML tags, blog post structure, competitor SERP research, content density, and emotional copywriting."
 status: stable
 order: 13

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Finding niches, Method 4: backlink mining and UGC intent mismatches"
-description: Mining a giant authority site's newest backlinks to find fresh niche sites worth replicating, and using UGC sites like Reddit and Quora to spot intent mismatches worth building for.
+title: "Finding niches, Method 4: backlink mining & UGC gaps"
+description: "Mine a top authority site's newest backlinks for fresh niches to replicate, and use Reddit/Quora to spot intent-mismatch gaps worth building for."
 status: stable
 order: 7
 added: 2026-09-20T18:41:06Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "RankKW: the Etsy SEO tool and shop criteria"
-description: RankKW versus its competitors, the extension workflow, the criteria a shop needs to meet, and a worked assignment.
+title: "RankKW for Etsy SEO: Workflow and Shop Criteria"
+description: "RankKW compared to its competitors for Etsy SEO: the browser extension workflow and the criteria a shop needs to meet, with a worked assignment."
 status: stable
 order: 52.6
 added: 2026-09-20T09:37:53Z

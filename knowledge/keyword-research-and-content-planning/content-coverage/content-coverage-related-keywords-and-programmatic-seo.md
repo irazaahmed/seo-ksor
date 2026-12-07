@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Content coverage, Class 1: related keywords, Google Autocomplete and programmatic SEO"
-description: The start of the Content Coverage module, turning one niche keyword into the related keywords a whole website is built on, with Google Autocomplete, an LLM prompt, entity combinations and programmatic SEO templates.
+title: "Related keywords & programmatic SEO with Autocomplete"
+description: "Turn one niche keyword into Google Autocomplete-sourced related keywords, entity combinations and programmatic SEO page templates."
 status: stable
 order: 11.5
 added: 2026-10-11T18:20:32Z

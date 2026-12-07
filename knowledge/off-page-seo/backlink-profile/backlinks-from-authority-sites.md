@@ -1,7 +1,7 @@
 ---
 type: Document
 title: Building backlinks from top authority sites
-description: "A strategy for earning backlinks from the internet's highest-authority platforms (YouTube, Instagram, Reddit, GitHub, and similar) by participating genuinely rather than spamming."
+description: "A strategy for earning backlinks from top-authority platforms like YouTube, Instagram, Reddit and GitHub, by participating genuinely rather than spamming."
 status: stable
 order: 32
 added: 2026-09-14T15:05:41Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: SEO glossary and web basics
-description: Core SEO and web-infrastructure terms used throughout this record, niche, keyword, SERP, KD, search intent, and how a search engine and the web itself work.
+title: "SEO Glossary: Niche, Keyword, SERP and KD Explained"
+description: "SEO glossary: plain-English definitions of niche, keyword, SERP, keyword difficulty (KD), search intent and how search engines work."
 status: stable
 order: 1
 added: 2026-09-14T15:05:41Z

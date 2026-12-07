@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Creating an Etsy listing, from final SEO to publish"
-description: Sir Zakria Afzal's Listing Creation class, finalizing the title, description and tags, the order to pick tags in, and each step of building the listing from photos to price, plus shop sections.
+title: "Etsy Listing Creation: From SEO Title to Publish"
+description: "Finalize your Etsy listing's title, description and tags in the right order, and build it step by step from photos and price to shop sections."
 status: stable
 order: 53.2
 added: 2026-10-21T01:33:00Z

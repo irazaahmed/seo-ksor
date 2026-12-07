@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy SEO: the ranking formula, keyword layering, and writing the title, tags and description"
-description: Sir Zakria Afzal's Etsy SEO class, the visibility plus clicks plus sales ranking formula, layering low, mid and high competition keywords, and building the title, 13 tags and description from the top 10 competitors with ChatGPT.
+title: "Etsy SEO: Ranking Formula and Keyword Layering"
+description: "Etsy's SEO ranking formula (visibility, clicks, sales) and how to layer low, mid and high competition keywords into your title, tags and description."
 status: stable
 order: 53.1
 added: 2026-10-09T18:28:09Z

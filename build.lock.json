@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:96a9497368c484b3211b09983e0bcfcd0689b2163f2d456d5c9f53f37b5d4295",
+  "build_id": "sha256:a7581a41ddbb17427992532c815e93f210266b11cd80418e79d64e7fbf0b72c6",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "d49e732137ef59ca951e005a3d7fbb8267537085",
+  "source_commit": "d1701c441c92ddfaf6a5ccb347fc158b88b1ab0a",
   "dirty": true,
-  "as_of": "2026-12-07T17:57:55.423Z",
+  "as_of": "2026-12-07T18:30:43.967Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -27,7 +27,7 @@
   "documents": [
     {
       "path": "adsense/adsense-application-and-payout-guide.md",
-      "sha256": "b31b4305c8496153acb740c76814697c7b5817c93bcf381486694e78a2b6cb36",
+      "sha256": "38ddbfb8df03acf7c391d39a361dfeeb6cce73e377a93b1a155512d41132c16e",
       "status": "stable",
       "audience": [
         "public"
@@ -38,7 +38,7 @@
     },
     {
       "path": "ai-agents/ai-agents-vocabulary.md",
-      "sha256": "0cafecbc231c92e35d61d23ad66facb068118f944bd5c1066069df9e3cfcbe18",
+      "sha256": "b8f6b527ce118a255c74df24dc1fb2bc967f5e1ee7a73532e8f629cd79358e54",
       "status": "stable",
       "audience": [
         "public"
@@ -49,7 +49,7 @@
     },
     {
       "path": "ai-agents/introduction-and-setup.md",
-      "sha256": "77a29e9e5daaf5ee412694713901ba26e5e6bf429428e8f23198ac5e67220c20",
+      "sha256": "21f13cd7b1d59ee1429434436d08c1f1a6cbf7f86ba48d20ac40178f88c99eda",
       "status": "stable",
       "audience": [
         "public"
@@ -60,7 +60,7 @@
     },
     {
       "path": "ai-agents/llms-tokens-git-and-github.md",
-      "sha256": "99ed13cec2727e7763a24b678899bde1e53476485cf2cf8c6fb64b9291d3e496",
+      "sha256": "bcedf19148322986f94797f022af43b3f01879c5969187148e996bd4d24a611a",
       "status": "stable",
       "audience": [
         "public"
@@ -71,7 +71,7 @@
     },
     {
       "path": "ai-agents/right-way-to-build-a-custom-site.md",
-      "sha256": "49487dda32e8ccdffafdc82d75a4b8bb41784d6edb07f605829821d0d6e70fdd",
+      "sha256": "a22a81358026935f3b2beea1e60a9afbf43bc6f153bc805e568f2ae7f593a88e",
       "status": "stable",
       "audience": [
         "public"
@@ -82,7 +82,7 @@
     },
     {
       "path": "ai-agents/small-web-tools-with-ai.md",
-      "sha256": "705f38603d5f7d09507285072f97ed36e8eb58b6147ef7231cc37704a328b831",
+      "sha256": "75ee6a255c5dfec2c9401d622a07e737c5c7bb2ab4f5350999670ac65e8b14c4",
       "status": "stable",
       "audience": [
         "public"
@@ -93,7 +93,7 @@
     },
     {
       "path": "ai-agents/vibe-coding-in-practice.md",
-      "sha256": "1803c264ec7b9afcc1ecb77fec614fa5de7b90a4125dc53d7bec3e3ed15ced20",
+      "sha256": "9026290053bb0b4619ec01c090ab34046f1f8f8fed471965b78e5e9fc9e95f1b",
       "status": "stable",
       "audience": [
         "public"
@@ -104,7 +104,7 @@
     },
     {
       "path": "apk-websites/apk-file-hosting-and-adsense.md",
-      "sha256": "56d62c166b611ae32396ab3e3eae1aac12d26c2ce859e19ef6f69f575a888b0b",
+      "sha256": "f30dcd9e0f31d2fcafd75bf16ba4f433f3de57629c266d6f313de344a1977ce4",
       "status": "stable",
       "audience": [
         "public"
@@ -115,7 +115,7 @@
     },
     {
       "path": "connect-claude-and-chatgpt.md",
-      "sha256": "56192ba44276c4765c05a3f5b3779736b48e6bb23081a0e79312e264bc411f25",
+      "sha256": "b171149ca7fb568062b9b6e25ebe02352e826e6e10d5924501732150edaec315",
       "status": "stable",
       "audience": [
         "public"
@@ -148,7 +148,7 @@
     },
     {
       "path": "content-writing/writing-fundamentals/article-writing-and-seo-structure.md",
-      "sha256": "3023efd3d4c91960cd396fa09db4fe4032e82173954511400d52e3fefd8d1bc6",
+      "sha256": "90556a923c17eb2714a6a234ee8a42a3c67a2dc98e2a53e0123c10e7a4edce6d",
       "status": "stable",
       "audience": [
         "public"
@@ -159,7 +159,7 @@
     },
     {
       "path": "content-writing/writing-fundamentals/content-writing-above-the-fold-class-5.md",
-      "sha256": "cef6238517d50eebc8634e1e15e071dc42ece3763b71e177dab95ec0eb3680fb",
+      "sha256": "da05a121b5039b349355dca3a7e8621e1f4ee2b4f27ce4eedb4cb30367a3c5e3",
       "status": "stable",
       "audience": [
         "public"
@@ -170,7 +170,7 @@
     },
     {
       "path": "content-writing/writing-fundamentals/content-writing-session-1-intent-intro-and-structure.md",
-      "sha256": "1d1109fb1d084c20140b897444074a1a6d0e54b2e49b298382c3f2dd3e72e9e2",
+      "sha256": "63a8edb5d0c8afc74b42d694138fc266f56703cce2c3740f408aaff8bcd22181",
       "status": "stable",
       "audience": [
         "public"
@@ -181,7 +181,7 @@
     },
     {
       "path": "content-writing/writing-fundamentals/content-writing-session-2-expand-and-summarize.md",
-      "sha256": "129b17843591abf8d4937652a44086e98f65b61f8ff1170c77d9de1bad708ac4",
+      "sha256": "87a557dae63eb8a9875dff82af3c9f08f9109c09d3995d2b54474f878cc40d01",
       "status": "stable",
       "audience": [
         "public"
@@ -192,7 +192,7 @@
     },
     {
       "path": "content-writing/writing-fundamentals/content-writing-session-3-ranking-signals-and-keyword-placement.md",
-      "sha256": "21092472cfbbbddc03fedf52b906d23f01f4fa02d3bde6988f0098795223dd0b",
+      "sha256": "b3a01f56319c656b0236d3269ee5e8fc2dc639eb40a463bbea35a502346d670c",
       "status": "stable",
       "audience": [
         "public"
@@ -203,7 +203,7 @@
     },
     {
       "path": "content-writing/writing-fundamentals/content-writing-session-4-meta-links-faqs-and-ai.md",
-      "sha256": "f12a666034d831844ffa8e12864497d29a729dab556dcdeb6091c06bceb78e08",
+      "sha256": "697f1017a5c8140605f509aadb3f90a6644faf03f514444c97536b79e470bf34",
       "status": "stable",
       "audience": [
         "public"
@@ -214,7 +214,7 @@
     },
     {
       "path": "content-writing/writing-fundamentals/seo-content-writing-guide.md",
-      "sha256": "05a3f9d4e178cf7e51b14bb49e99c84600383e475d05396ebab702d1803e69bd",
+      "sha256": "44ebb4d05ad618a7d896cb9c1bcc39eacca93c53276e2da4e0515f5667ffbf8f",
       "status": "stable",
       "audience": [
         "public"
@@ -225,7 +225,7 @@
     },
     {
       "path": "glossary.md",
-      "sha256": "0a7348d1c50128b599def61100dcb6a2fed73ff8af09d656025f8936564c3581",
+      "sha256": "16a1ba1ddf9f7b5bfcd93e7bd645f256c44d68083ba94f40ce57a3de82e50ea7",
       "status": "stable",
       "audience": [
         "public"
@@ -236,7 +236,7 @@
     },
     {
       "path": "infographics.md",
-      "sha256": "0cd32e30ac6f9db0ab0674169d5acf9edc833e7c7f0993e6d103c7812f940ad6",
+      "sha256": "eb8a255afccb619791d228d34af343000f0b58dd551d3fc9f696391a093a4c6b",
       "status": "stable",
       "audience": [
         "public"
@@ -247,7 +247,7 @@
     },
     {
       "path": "keyword-research-and-content-planning/content-coverage/content-coverage-and-planning.md",
-      "sha256": "2ac90186e6d75e5e1c6bab792af7b1e821bb1867aed85ae57dbde78ccced6406",
+      "sha256": "1a44ec3c95a9dcca2bc33708deddbaedd6aecd9a1a3b6c9b25eaff40c9d8a5aa",
       "status": "stable",
       "audience": [
         "public"
@@ -258,7 +258,7 @@
     },
     {
       "path": "keyword-research-and-content-planning/content-coverage/content-coverage-competitors-and-keyword-grouping.md",
-      "sha256": "7cab8d8264412f024c888da5dcfab684dc253c80054d1c73474953ace56f33f2",
+      "sha256": "85200dbf20566c20f4058378ed8089cadd0b97b0372f8f2c5a7eba07835a71da",
       "status": "stable",
       "audience": [
         "public"
@@ -269,7 +269,7 @@
     },
     {
       "path": "keyword-research-and-content-planning/content-coverage/content-coverage-related-keywords-and-programmatic-seo.md",
-      "sha256": "87c0294b4d7dbce455b9097b00d632660fa143833fe308fd6f63182ad67ae738",
+      "sha256": "627416da0a3a3cdc0b0d01cc8920b18fde8c42a129c187dc4e518ebdafd6d62b",
       "status": "stable",
       "audience": [
         "public"
@@ -280,7 +280,7 @@
     },
     {
       "path": "keyword-research-and-content-planning/content-coverage/content-coverage-vs-keyword-coverage.md",
-      "sha256": "fb6a4b3b359e6117e7553457d8b291f727c3d319fbed873bc8be422dfe00003b",
+      "sha256": "3cee49a0bd3ef8ac4d7ebff1a4dd703e3b1a5e8cc8cfe19f4a923499b9ca61ea",
       "status": "stable",
       "audience": [
         "public"
@@ -291,7 +291,7 @@
     },
     {
       "path": "keyword-research-and-content-planning/grouping-and-site-structure/content-and-site-planning-class-3.md",
-      "sha256": "7292f5f1fa13a7d3115ab8478ad3476ebf1cb779eaad85b008a2b53c454c6546",
+      "sha256": "c62cf182bad24b585b4980a681a6b0f1d4b6fd00f403e0580d720169d42a3f82",
       "status": "stable",
       "audience": [
         "public"
@@ -302,7 +302,7 @@
     },
     {
       "path": "keyword-research-and-content-planning/grouping-and-site-structure/content-coverage-and-grouping-class-4.md",
-      "sha256": "700b2df03529be6ef687c08cb411e7919f0406334e02bea62b1d1f3f071d7183",
+      "sha256": "fae9b2242b0ec7044fcea14a4ca5a72d6b3b71f407111e3c11663d8e177cd62c",
       "status": "stable",
       "audience": [
         "public"
@@ -313,7 +313,7 @@
     },
     {
       "path": "keyword-research-and-content-planning/grouping-and-site-structure/keyword-coverage-other-languages-class-5.md",
-      "sha256": "5d520c3c8cdef373176a23837591c2160c35e345fd02c86f58bac56253afdf5a",
+      "sha256": "feec53866c449a66b278c4e5b7dca25f09feec86663632c5fd9e8773cf28ec28",
       "status": "stable",
       "audience": [
         "public"
@@ -324,7 +324,7 @@
     },
     {
       "path": "keyword-research-and-content-planning/keyword-research/keyword-process-overview.md",
-      "sha256": "08217a11f0c15859a89e590ed645ca5eb9d42370a985da2430df3981716d0e75",
+      "sha256": "c4d6f1f53537bd78304cb4e7e7c0aee8cd5b599a9c31bd3c916b4ba453602f4c",
       "status": "stable",
       "audience": [
         "public"
@@ -335,7 +335,7 @@
     },
     {
       "path": "keyword-research-and-content-planning/keyword-research/keyword-research-methods.md",
-      "sha256": "e100aaf34e8e315ccfe4c1842f14e1560c75f1572a2e17a203edd8f60e24590b",
+      "sha256": "c73d20316106290593084e41fc1ddbe5c42d90a966d1dd981ab445c60eaa4b19",
       "status": "stable",
       "audience": [
         "public"
@@ -346,7 +346,7 @@
     },
     {
       "path": "keyword-research-and-content-planning/keyword-research/nichespark-autocomplete-keyword-tool.md",
-      "sha256": "77d0885f4abe974b4bd5c4fe5d945e3dd88a45da74bd495cae6e82400e9a53c4",
+      "sha256": "61cf5c00891482f2d75060fc31340761638c57194bee1cd9f068923874f9d07c",
       "status": "stable",
       "audience": [
         "public"
@@ -357,7 +357,7 @@
     },
     {
       "path": "learn-seo.md",
-      "sha256": "fbe73d9cc893166bfe7c525abd4dabdbd794b5ce64fbef7bef7ff825640ac7a1",
+      "sha256": "28678a2818889bbca221f689975c1094ad5273fede4ea489ca08aafff817757c",
       "status": "stable",
       "audience": [
         "public"
@@ -368,7 +368,7 @@
     },
     {
       "path": "local-seo/local-seo-basics-pillars-site-structure-and-serp.md",
-      "sha256": "fe0be174261478088e97b217bdfa7d0641feef5363967ae930988d9c8901f00c",
+      "sha256": "f50c33c64cf6dba653b7c0e5fad2de19978baf9fd392e39cdd8354dc071bc987",
       "status": "stable",
       "audience": [
         "public"
@@ -390,7 +390,7 @@
     },
     {
       "path": "local-seo/local-seo-keyword-distribution-and-on-page-placement.md",
-      "sha256": "e95e589e13c65ff9caa24833b7be5419338b606956fb2ac3c6b2e83b44ff6f76",
+      "sha256": "654ec5876054418e3f1e14375bb6458175e4b141791305a7eab065bce55dd0d5",
       "status": "stable",
       "audience": [
         "public"
@@ -401,7 +401,7 @@
     },
     {
       "path": "local-seo/local-seo-keyword-research-and-gap-analysis.md",
-      "sha256": "63b31c9498294f985e3fb08a2c5c53dd44a12e0923fa27a93debfd7de5670818",
+      "sha256": "3d5809b014d608faadb7f4bb8c0facc086b6bf0c590209079d9a876571d99213",
       "status": "stable",
       "audience": [
         "public"
@@ -412,7 +412,7 @@
     },
     {
       "path": "local-seo/off-page-growth-and-clients/ai-enhancement-competitor-and-gsc-optimization.md",
-      "sha256": "26bbd6be1b3a62fcddef94e3776542840ef698e16da2d74393bf4baab3fc04fc",
+      "sha256": "9c2a132e962b209c336015dd6a90e14b8871157b5d8229255efa2e3d07d83762",
       "status": "stable",
       "audience": [
         "public"
@@ -423,7 +423,7 @@
     },
     {
       "path": "local-seo/off-page-growth-and-clients/off-page-basics-and-link-building-precautions.md",
-      "sha256": "6f3a1956eab4cfbed9403f8af79db160d745e9b1dbd572378989297ca06a2ec4",
+      "sha256": "73b42ee60b78ad7afcd2de7099859325e345e3bfc973ff3c8810feb2254f35f0",
       "status": "stable",
       "audience": [
         "public"
@@ -434,7 +434,7 @@
     },
     {
       "path": "local-seo/off-page-growth-and-clients/off-page-citations-and-social-signals.md",
-      "sha256": "1e4f9e0e3b641479fa16be1f2a7038d50217edd12f9d04d5dba256e1d8f4ee39",
+      "sha256": "cc7c86a11e09839318d612fad8fd07dec6540ab830349aa9f088fa89fef0a807",
       "status": "stable",
       "audience": [
         "public"
@@ -445,7 +445,7 @@
     },
     {
       "path": "local-seo/off-page-growth-and-clients/sales-psychology-client-hunting.md",
-      "sha256": "4f3cba4d7b80f703e4e8adb4950cebdcaece9ac786da9d6ce5cceac410051e0a",
+      "sha256": "25f1522b671dfd2afc9b717aaf2588acbc4d78ed0db9de89a71428a18a6b2a4d",
       "status": "stable",
       "audience": [
         "public"
@@ -456,7 +456,7 @@
     },
     {
       "path": "local-seo/website-and-content/aeo-geo-voice-search-and-ai-overview-ranking.md",
-      "sha256": "bb4fa3bcfd1d1aae12845c21c734b2439a890dd8d84fd3b1c93b5f83437e2961",
+      "sha256": "167f85e8179a2ad5a919cfc2adfdbbed686bff7a25b97e65d19000b52275cce7",
       "status": "stable",
       "audience": [
         "public"
@@ -467,7 +467,7 @@
     },
     {
       "path": "local-seo/website-and-content/ai-website-creation-workflow.md",
-      "sha256": "d4dcfb401d3436b9d94e0fcfa178ba93aaf2ffefeac16acda8de37b3859cb8c7",
+      "sha256": "95bfd06d193d011f223845ef396bdde6c27790dd55696a26a015177a863f131a",
       "status": "stable",
       "audience": [
         "public"
@@ -478,7 +478,7 @@
     },
     {
       "path": "local-seo/website-and-content/local-seo-content-writing.md",
-      "sha256": "2f76d36c47e02300b91392be8aa33245d01fc0f6249d2ef2dbc7e76ef09968c1",
+      "sha256": "2974d09cd3ae2a15d7fe7a650ede2fd05467945a00590bbdc9666e6d4ef84529",
       "status": "stable",
       "audience": [
         "public"
@@ -489,7 +489,7 @@
     },
     {
       "path": "local-seo/website-and-content/programmatic-rank-and-rent-seo.md",
-      "sha256": "53bba74ea6819ab8b860765b101c3e8caa6e6ba051ccf496378eef41a1a00a54",
+      "sha256": "530ffb33b8b697babc241a2bf95f19b569f0aaf67e90b8da3a92e9a203f3dbc8",
       "status": "stable",
       "audience": [
         "public"
@@ -500,7 +500,7 @@
     },
     {
       "path": "niche-research/finding-niches/automate-niche-research-ahrefs-mcp.md",
-      "sha256": "805054b0fb975336ac6e160bee1d0b3a9f37ceb269e81c1a0acca119f601d90b",
+      "sha256": "a74f234f5acba52807082bb45e06f081f475f61043b87b1bcb701bbbe0471aa8",
       "status": "stable",
       "audience": [
         "public"
@@ -533,7 +533,7 @@
     },
     {
       "path": "niche-research/finding-niches/finding-niches-backlink-and-ugc-method.md",
-      "sha256": "bffee8ccf29626f259a663dcd1abdf8afa85ac95ea852b9be1ab7c3c9d134d6d",
+      "sha256": "f5d91e382ec17c8d0a11dd279a385f343e72c944cec9a39d42df09481831ed3d",
       "status": "stable",
       "audience": [
         "public"
@@ -544,7 +544,7 @@
     },
     {
       "path": "niche-research/finding-niches/finding-niches-content-explorer-topic-search.md",
-      "sha256": "65ae3b244d81a4cf7506e399876d7a0331767d0d8bf9ff5ef6c8218d6883881e",
+      "sha256": "724449b2ba1539cbbbcadcb1025de89ac635fe515a43b7d077f08dc9d4c98c78",
       "status": "stable",
       "audience": [
         "public"
@@ -566,7 +566,7 @@
     },
     {
       "path": "niche-research/finding-niches/finding-niches-page-replication.md",
-      "sha256": "424836a5165a4aede01e0fb0953a20b0ee373018feb88b55e058ed3f9d6c9b9e",
+      "sha256": "04c00cd3edf3f5548d82276cf4224eaba3276f991290634567c0cb2a094b3c9f",
       "status": "stable",
       "audience": [
         "public"
@@ -577,7 +577,7 @@
     },
     {
       "path": "niche-research/finding-niches/finding-niches-saas-and-ai-tools.md",
-      "sha256": "a9d141bf0a92292da17eeff90b77c3f03b7f1365f76491adcd2e67f6edf67b4d",
+      "sha256": "6593b874f6f378f0f0689ea0d36685fa3a9129aad04da1d58cabe1406032f8c3",
       "status": "stable",
       "audience": [
         "public"
@@ -588,7 +588,7 @@
     },
     {
       "path": "niche-research/niche-types-and-targeting/apk-niche-research.md",
-      "sha256": "b214d0b3b773db75b534167d7b894cbd26684ed5a4e5fcad80865c0cb7008a88",
+      "sha256": "c16a0173ac3cfafcd146cc7f474a01b5f186bbb2c3c95d5f60c6a18f88f063f2",
       "status": "stable",
       "audience": [
         "public"
@@ -610,7 +610,7 @@
     },
     {
       "path": "niche-research/niche-types-and-targeting/easy-niche-categories.md",
-      "sha256": "41b26fa7bbc8cfc285b7eef3fb3ea280533537ffcdb52980f5b11481ceee9d84",
+      "sha256": "d51f6df8093b5d1df154f1d1246f964b04df37f0dd8edbda0a7d4d69c50765c8",
       "status": "stable",
       "audience": [
         "public"
@@ -621,7 +621,7 @@
     },
     {
       "path": "niche-research/niche-types-and-targeting/goldmine-niches-reference-list.md",
-      "sha256": "95c0b38e914d9bf1bb9d9980352120dec740d52a961e1005fa3c4fb8a4c9c190",
+      "sha256": "6c84ff420600e380b9e135d8b229dd934b7416da74fbbb6bea84121c20bc9cef",
       "status": "stable",
       "audience": [
         "public"
@@ -632,7 +632,7 @@
     },
     {
       "path": "niche-research/niche-types-and-targeting/niche-keyword-combination-matrix.md",
-      "sha256": "4bc5f55a92b486971c3e6eb0a3fd3376388b14d12a0d1a29d8c565f0df25078f",
+      "sha256": "1c6ce6942e492a572d93ae616640853220986756730322380a4a018621838752",
       "status": "stable",
       "audience": [
         "public"
@@ -654,7 +654,7 @@
     },
     {
       "path": "niche-research/untapped-niches-and-timing/finding-untapped-niches-google-com-and-google-trends.md",
-      "sha256": "55e53b4400957902875059515f9346c90873a4272ca5df37079186dff6cf171f",
+      "sha256": "4aca95a1bfcb941e574b9fc9bd6b965862ec491e15a11db18887431cf12d6aca",
       "status": "stable",
       "audience": [
         "public"
@@ -665,7 +665,7 @@
     },
     {
       "path": "niche-research/untapped-niches-and-timing/finding-untapped-niches-incognito-and-google-operators.md",
-      "sha256": "ce4744b39dc97399c2fa82404ce1d63de965d93abeb90e4c925f2d4b8868c452",
+      "sha256": "9550785738263743e13cfbc239341927d971d3c60dcb01f30a614adbab5d07e9",
       "status": "stable",
       "audience": [
         "public"
@@ -676,7 +676,7 @@
     },
     {
       "path": "niche-research/untapped-niches-and-timing/timing-and-first-mover-niches.md",
-      "sha256": "f0ae12916ccc696ea24463d7318c07c186fe473af5c2902c5fba0f14b7906f6b",
+      "sha256": "4eb7bbcfd463ddb323efb61f134357dda20ddd3d1741167f9794607fffb059c2",
       "status": "stable",
       "audience": [
         "public"
@@ -698,7 +698,7 @@
     },
     {
       "path": "off-page-seo/backlink-profile/backlink-profile-worked-example.md",
-      "sha256": "8a3905b2e3d67adc3a781385fe15582c51d3d61032802dda57371ffd47f6d26c",
+      "sha256": "51b22f0a41692a48d1ce97df02541e6139c156955428a304f5c4ff91f74c8371",
       "status": "stable",
       "audience": [
         "public"
@@ -709,7 +709,7 @@
     },
     {
       "path": "off-page-seo/backlink-profile/backlinks-from-authority-sites.md",
-      "sha256": "77e241ba0081b443b2d373445d13ae6c54a964d9f7b97669a9ee4e16fda08fc7",
+      "sha256": "c6ad910d0014647ac6f617df22da44e3f994dbe483a5407a4c944d7f10561674",
       "status": "stable",
       "audience": [
         "public"
@@ -720,7 +720,7 @@
     },
     {
       "path": "off-page-seo/backlink-profile/top-authority-sites-by-ahrefs-rank.md",
-      "sha256": "36ed7c2a117885dc64f6914e45dd2a003810d994aecaf0720516cbb8d16cd6c0",
+      "sha256": "50e2acf6ea7f23761c8df59774f7ebd41bcb259bfa89cf1eb9da10df3c48834e",
       "status": "stable",
       "audience": [
         "public"
@@ -742,7 +742,7 @@
     },
     {
       "path": "off-page-seo/link-building-methods/contextual-backlinks-guest-post-niche-edit.md",
-      "sha256": "783aa954aae97efe48c30e262eca90d3cb14cacfb072a5ac66efe2b8c3fd6c7d",
+      "sha256": "6d55bb47896193e15622ad110ccc857e2bab8fe5bae6d0f768215c00f979b492",
       "status": "stable",
       "audience": [
         "public"
@@ -764,7 +764,7 @@
     },
     {
       "path": "off-page-seo/off-page-seo-fundamentals.md",
-      "sha256": "61d1c81ad5a1d1850fd22ce6dd87026634116b001ac82dd89a2c2d7a8b98de5b",
+      "sha256": "44728a61a6eccd1a169b91909ca35dd90794a756e32781a52450d49da0964879",
       "status": "stable",
       "audience": [
         "public"
@@ -775,7 +775,7 @@
     },
     {
       "path": "on-page-and-technical-seo/audits-and-monitoring/content-strategy-honeymoon-period.md",
-      "sha256": "8b7b1cc6a927e20e185cfcb2a2d9502daf2cb1da5d16e4770ef5dd4265f2dd4d",
+      "sha256": "eab17b3be12e4f2e2b7fdd01dfd8bf83d8ec1aaf7adaf50415143fe790001892",
       "status": "stable",
       "audience": [
         "public"
@@ -786,7 +786,7 @@
     },
     {
       "path": "on-page-and-technical-seo/audits-and-monitoring/google-search-console-and-analytics.md",
-      "sha256": "90172e4d5a18c9f2d33143677392ea881ed972d64047d21e74385299bfe2fba4",
+      "sha256": "19b36598216374fffc6e0744aae35a5b57fd6b39ccc17ca79026d3efd1362b2f",
       "status": "stable",
       "audience": [
         "public"
@@ -797,7 +797,7 @@
     },
     {
       "path": "on-page-and-technical-seo/audits-and-monitoring/website-audit-process.md",
-      "sha256": "e7c1baa65c3c2c0743ae7b15e9fcd4e0f6de31709771b64abc5f9a9f8949ce5c",
+      "sha256": "ee9b024428736349066dc67598fa31471318c8d4d8115e8ecff13081fc94f32d",
       "status": "stable",
       "audience": [
         "public"
@@ -808,7 +808,7 @@
     },
     {
       "path": "on-page-and-technical-seo/on-page-seo/on-page-seo-fundamentals.md",
-      "sha256": "e66b53b73ffa8a7a5a147a3ce6db55b2f6f75e24d017b3f354e3402eaa97a17c",
+      "sha256": "d27914748355d070b59d1b8097830ba8e80b441c038d9286308f5f685139c8e1",
       "status": "stable",
       "audience": [
         "public"
@@ -819,7 +819,7 @@
     },
     {
       "path": "on-page-and-technical-seo/on-page-seo/on-page-seo-meta-and-linking.md",
-      "sha256": "85838514ad96ab5b3fa2c9496481a6b2920628f2c6d1a940bf83b3bd7a01c7b2",
+      "sha256": "17e1349e1c233a899132d0a08c89835401d1dd956910a6efac1381f0fa8e79c5",
       "status": "stable",
       "audience": [
         "public"
@@ -830,7 +830,7 @@
     },
     {
       "path": "on-page-and-technical-seo/on-page-seo/on-page-seo-wordpress-basics.md",
-      "sha256": "11d54f54edc9491bb3922c184454c98e11bbb1a715c5d8d1b7dd0d605899b46b",
+      "sha256": "724983744b5fd07788e74265520c4253b527081f766f63288a7db655df8ccacf",
       "status": "stable",
       "audience": [
         "public"
@@ -841,7 +841,7 @@
     },
     {
       "path": "on-page-and-technical-seo/on-page-seo/reverse-engineering-on-page-seo.md",
-      "sha256": "9a62715e81e23f34dec206794482192aa4644a4a40246266d7b28061d8e1a13a",
+      "sha256": "8f24a58c02154c5ed0775eb5ba5275e9fef5e83ec3631a278e69f5caf0e994b4",
       "status": "stable",
       "audience": [
         "public"
@@ -852,7 +852,7 @@
     },
     {
       "path": "on-page-and-technical-seo/on-page-seo/site-design-with-ai-prompts.md",
-      "sha256": "2d332b1e5daf8bf501dcc60f0c96fe8cc2bf5c2da85146d4b0861ca14d8eb804",
+      "sha256": "957166aeb9a6b43a00aa96081345915779a01dbe03108d1a3d2d3f5890277037",
       "status": "stable",
       "audience": [
         "public"
@@ -863,7 +863,7 @@
     },
     {
       "path": "on-page-and-technical-seo/technical-seo/schema-markup.md",
-      "sha256": "8a21d51eeaf3e74c69cc7b0a9e22d769b04509e7183f554527683b760267233e",
+      "sha256": "f3c376253bd99bc89ca14cf5c889e048925464cf206ee92a308fb84111ccac3e",
       "status": "stable",
       "audience": [
         "public"
@@ -874,7 +874,7 @@
     },
     {
       "path": "on-page-and-technical-seo/technical-seo/technical-seo-advanced.md",
-      "sha256": "c8d843e8206afeade34512790da804cf9456db9275acaadb979a89e63865d5a7",
+      "sha256": "6a5ca9c7628b185eca6610cf94ccacb92473b42fb29928d1b69606fde26aed65",
       "status": "stable",
       "audience": [
         "public"
@@ -885,7 +885,7 @@
     },
     {
       "path": "on-page-and-technical-seo/technical-seo/technical-seo-basics.md",
-      "sha256": "c801f115bdcc1d1b6757176fabc4dfc513e26335bcf3ee887c639da810095531",
+      "sha256": "cbba7afc1e6087b065cd79e47fa8dcc0cb9494dc88b412e0d88ad800636ee243",
       "status": "stable",
       "audience": [
         "public"
@@ -896,7 +896,7 @@
     },
     {
       "path": "on-page-and-technical-seo/technical-seo/website-speed-optimization.md",
-      "sha256": "81700f6f40caa8fb10b56bfbdcb02371e1b178af80ba26f419ce2b0435f64201",
+      "sha256": "6e5e645d566af0dd6600394272a5227c58da810156859d40f44b53d58394fcb2",
       "status": "stable",
       "audience": [
         "public"
@@ -907,7 +907,7 @@
     },
     {
       "path": "quick-skills/etsy/getting-started/etsy-account-creation.md",
-      "sha256": "c58d6dd8b5dee5a25de45e2ca10435c5b31ea8bbc38f17792692b9bbe6b0deb1",
+      "sha256": "216c8cef5200ed37be744e82742f42cc705b173250af7b2799a7d74f3957236d",
       "status": "stable",
       "audience": [
         "public"
@@ -918,7 +918,7 @@
     },
     {
       "path": "quick-skills/etsy/getting-started/etsy-account-safety.md",
-      "sha256": "1b3840f01544df8d276497ae6847d4177ce3edf6dddf9ebd286aaeae928f7657",
+      "sha256": "bb0dc91911ec35131d60c24e21146162bb96409c83af23eacb22a2888da4a49f",
       "status": "stable",
       "audience": [
         "public"
@@ -929,7 +929,7 @@
     },
     {
       "path": "quick-skills/etsy/getting-started/etsy-free-listings-referral-link.md",
-      "sha256": "bd8dc7ce0b95294538366ee2fa44e977de4252718c6fe9338c3073aa54cc0ce3",
+      "sha256": "4e84e96dbf80ce8f7d79b380a60343537e4aa33556925caaf0b4b23268b4fef5",
       "status": "stable",
       "audience": [
         "public"
@@ -940,7 +940,7 @@
     },
     {
       "path": "quick-skills/etsy/getting-started/payoneer-account-creation.md",
-      "sha256": "c70443e19ed0797918b8399610308ab0eb203b5a13a5fb4ba9c6bf1921bb29c9",
+      "sha256": "a609fe7939cac02aa9ac3d6530c2f3dabfa6235846d16355260d3a050a5877a0",
       "status": "stable",
       "audience": [
         "public"
@@ -951,7 +951,7 @@
     },
     {
       "path": "quick-skills/etsy/keyword-research/etsy-keyword-research-and-seo-maam-aiman.md",
-      "sha256": "fc40e5991f2463b8c24a155ef86b6bbf96527cead20593d585647dc35b00b7a3",
+      "sha256": "68a55967bfae249faf126ed314570d6336d3eb327587023f05362faf7047d043",
       "status": "stable",
       "audience": [
         "public"
@@ -962,7 +962,7 @@
     },
     {
       "path": "quick-skills/etsy/keyword-research/etsy-keyword-research-clear-all-confusion.md",
-      "sha256": "825a2162ef2cf5f98aeadc3cd721a92a8569370c5c7da28eda5e983f82d4c7bf",
+      "sha256": "8b5c5a7df64b4ab3974a0f5ad865574903535081780f692684cc9e6d64886e7f",
       "status": "stable",
       "audience": [
         "public"
@@ -973,7 +973,7 @@
     },
     {
       "path": "quick-skills/etsy/keyword-research/etsy-keyword-research-in-bulk.md",
-      "sha256": "587f3c78600458541a881be199c065364143b6f72bd1310b34b5549e3f30eb74",
+      "sha256": "7e5787fa53f68c11be41075464e955397220f8ccabd32e4db77b122b284af4c7",
       "status": "stable",
       "audience": [
         "public"
@@ -984,7 +984,7 @@
     },
     {
       "path": "quick-skills/etsy/keyword-research/etsy-keyword-roadmap-for-beginners.md",
-      "sha256": "310925fb893b395f6b63441a8b6c2f8d629536f7800f66918dbbbb9b5d2d334c",
+      "sha256": "0a3ae1e4551262d6b667192598af4ca2133c8e206ac67d46f62b3a06ed85802b",
       "status": "stable",
       "audience": [
         "public"
@@ -995,7 +995,7 @@
     },
     {
       "path": "quick-skills/etsy/keyword-research/etsy-keyword-types.md",
-      "sha256": "c08ef66c0f9eef559bd0005c8f8ea0d4e258b3252682b92cd128b76258a4891a",
+      "sha256": "17e0b93f611a8229e5a7284ff71369022e289910aad0aa900675f483688f1117",
       "status": "stable",
       "audience": [
         "public"
@@ -1006,7 +1006,7 @@
     },
     {
       "path": "quick-skills/etsy/keyword-research/etsy-manual-research-methods-and-shop-assignment.md",
-      "sha256": "57241d38bd8102870ebd4985b0e1fe101a438eec355105d382a778da03b6eb5b",
+      "sha256": "4886f364f0623aaf4c0c40e8656c5e27f69aad11fede41d29ee7d5003c5ea152",
       "status": "stable",
       "audience": [
         "public"
@@ -1017,7 +1017,7 @@
     },
     {
       "path": "quick-skills/etsy/keyword-research/etsy-rankkw-tool-and-listing-criteria.md",
-      "sha256": "3f23cf9e5fe6163f387cc2e3494cc51de49192712dd719e75629337cfdbd7849",
+      "sha256": "44f997f4b2a7d6ee2a690e507c18774da29abad3aadd06f378a39957d194c3c2",
       "status": "stable",
       "audience": [
         "public"
@@ -1028,7 +1028,7 @@
     },
     {
       "path": "quick-skills/etsy/keyword-research/etsy-seo-and-keyword-research.md",
-      "sha256": "64b07dcfe7e6a01f1844981a278da7eeb84f6a1ef649a59c2d2ff3b5c440f1ce",
+      "sha256": "51dad3b45a79122e86a2973b7110040993a30ea03ad0a26042fc8978325ddb4c",
       "status": "stable",
       "audience": [
         "public"
@@ -1039,7 +1039,7 @@
     },
     {
       "path": "quick-skills/etsy/listings-and-images/etsy-listing-and-sales.md",
-      "sha256": "f90ba6e6135829bfd70b25abe52c0c57ce205945762985416a1f97b9b7f123b1",
+      "sha256": "ddde64f16bafb198370d6eac78ba20335e5dc03aa0fc9f3757703b29db55ceef",
       "status": "stable",
       "audience": [
         "public"
@@ -1050,7 +1050,7 @@
     },
     {
       "path": "quick-skills/etsy/listings-and-images/etsy-listing-and-shop-overview.md",
-      "sha256": "c38e057395433035bea8e29be77a8aa1f79db24e0c1b4a9ce5f470bcdaca96bb",
+      "sha256": "24127c4c38b58fe7bab4595acda4e432acbf258a99a5214751406d5eaf0cee64",
       "status": "stable",
       "audience": [
         "public"
@@ -1061,7 +1061,7 @@
     },
     {
       "path": "quick-skills/etsy/listings-and-images/etsy-listing-creation.md",
-      "sha256": "ed96961520e6483e46e05bd58cde895d6a0924ec2ad2279c1a20c604d6759869",
+      "sha256": "bfdb42b0c4fbf12f333504c6948e70973a9f186df59e46fa2e2fd259fa9e689a",
       "status": "stable",
       "audience": [
         "public"
@@ -1072,7 +1072,7 @@
     },
     {
       "path": "quick-skills/etsy/listings-and-images/etsy-listing-image-cropping-safe-zone-orvessira.md",
-      "sha256": "ada27e82a5379d76e9881c18d8a64402b4b50044953f4a3e07019e68dc234c2d",
+      "sha256": "fdb4a5b0913b7dde77e059b51cdb1d21e4d1809ef62709868ae7d2e980bec561",
       "status": "stable",
       "audience": [
         "public"
@@ -1083,7 +1083,7 @@
     },
     {
       "path": "quick-skills/etsy/listings-and-images/etsy-seo-ranking-formula-and-keyword-layering.md",
-      "sha256": "614b464c3fec22e0622a6b215e6f039deb7313e0a033931822e7a1f5f21dd3c5",
+      "sha256": "a23e446b75fcf054994736e3a791d7e4e744a00abb1a221725b609a953e22671",
       "status": "stable",
       "audience": [
         "public"
@@ -1094,7 +1094,7 @@
     },
     {
       "path": "quick-skills/etsy/product-and-niche-research/etsy-keyword-research-erank-and-ehunt.md",
-      "sha256": "7fcda7a17c53b6239c24205343a312a177b8612a13606ebd808e4a5cad0ec7cd",
+      "sha256": "42cafc38f4bfeff538794177345f6fdb6b6e452f18d681356ca69664c91dbe74",
       "status": "stable",
       "audience": [
         "public"
@@ -1105,7 +1105,7 @@
     },
     {
       "path": "quick-skills/etsy/product-and-niche-research/etsy-listing-and-competitor-research.md",
-      "sha256": "675fd28ac4d7556c7c9a8be8858341a89b66f7cc6d53a6bb8a5773e0da615253",
+      "sha256": "8e1778442f7198ac406f00f363856ec5d6c5a37d30a4349cb96565cc41d64bd9",
       "status": "stable",
       "audience": [
         "public"
@@ -1116,7 +1116,7 @@
     },
     {
       "path": "quick-skills/etsy/product-and-niche-research/etsy-niche-and-keyword-research-practical.md",
-      "sha256": "3af9bbd6245765d836e78d433d63ed3cb652c29d6d2e5ceb3631815cef7b33fe",
+      "sha256": "6c2b51718d6a2dee295fa5cf1781c7f72d2b84e8a8e575481c82fda4e3980bef",
       "status": "stable",
       "audience": [
         "public"
@@ -1127,7 +1127,7 @@
     },
     {
       "path": "quick-skills/etsy/product-and-niche-research/etsy-product-research.md",
-      "sha256": "ade39f99cfa2a4ae4eae6bf796778457e4739fa1b39f59406b5d7f0b740ab93a",
+      "sha256": "ab7de907066efcd5895af5dfbc75ffd41d52b70b12d3f18e2cbe9543654d45dc",
       "status": "stable",
       "audience": [
         "public"
@@ -1138,7 +1138,7 @@
     },
     {
       "path": "quick-skills/etsy/products-to-sell/canva-course-invitations-and-planners.md",
-      "sha256": "058acad61c8d54235fe0bfb7ec34445d3fecd00b769af56228b605d2819f4120",
+      "sha256": "606b0de91e9b2879e59c1703566da9832780e597f0d78018ab9fed8aceff11cc",
       "status": "stable",
       "audience": [
         "public"
@@ -1149,7 +1149,7 @@
     },
     {
       "path": "quick-skills/etsy/products-to-sell/etsy-digital-product-creation-and-listing.md",
-      "sha256": "90a2040388e472a4b8e3ef648a06bb260c1d9b7c0be2e920f8687acf580b8201",
+      "sha256": "ada534c36dd2c0ecf988d9100c06546d1811b0675f4f9de9ecf6f2fd8627ae4a",
       "status": "stable",
       "audience": [
         "public"
@@ -1160,7 +1160,7 @@
     },
     {
       "path": "quick-skills/etsy/products-to-sell/etsy-print-on-demand-printify.md",
-      "sha256": "cb5d374957263cf67b4b4317c9ec8a0f739385e3676d0277b43707b8d7866d9d",
+      "sha256": "351e5557b80036b3ade5f48cadaa75d053c87affbac7b98ec51e6a95999e02b3",
       "status": "stable",
       "audience": [
         "public"
@@ -1171,7 +1171,7 @@
     },
     {
       "path": "quick-skills/etsy/products-to-sell/etsy-print-on-demand-printkk.md",
-      "sha256": "08c80738355062d4cbaa57dd3f093d00f60472f4e86428f7cdf4df810930bcb4",
+      "sha256": "16c67c9c0abeed9e9eb068356fce580ec89cc691d8ca9be4571339d89af9f69d",
       "status": "stable",
       "audience": [
         "public"
@@ -1182,7 +1182,7 @@
     },
     {
       "path": "quick-skills/etsy/products-to-sell/etsy-shop-and-products.md",
-      "sha256": "734fad9d03234cbe882c93728e808060ce8ed7b0079423dfeb35f40cfd957d0a",
+      "sha256": "a38191cd51c8133d9f69d7b89b612af47211222433e7d79370fbdd2a8552b1f6",
       "status": "stable",
       "audience": [
         "public"
@@ -1193,7 +1193,7 @@
     },
     {
       "path": "quick-skills/etsy/ranking-and-growth/etsy-pro-strategy-to-grow-fast.md",
-      "sha256": "c2a65936a9c8de928549eb1250a3fd68b5a8715a4304f193c444ebed5c42245b",
+      "sha256": "58e1cd6f563b8d7f751ad37245477d8ce26674081bd20b48e38e5f444743356b",
       "status": "stable",
       "audience": [
         "public"
@@ -1204,7 +1204,7 @@
     },
     {
       "path": "quick-skills/etsy/ranking-and-growth/etsy-ranking-funnel-and-pro-tips.md",
-      "sha256": "db5397ff73f1342845cd012d4cef6b93234d628379c279356fe21452f154e1ae",
+      "sha256": "6c29407703db35c37523226324b95c04772821a5ea1e7af753e764cbd3ea9d2d",
       "status": "stable",
       "audience": [
         "public"
@@ -1215,7 +1215,7 @@
     },
     {
       "path": "site-launch/hosting-domain-and-deployment.md",
-      "sha256": "fd9dff509784a5787c03c6048fe8b59b879ec4ba8bb22b5929ee42af7d4d0e59",
+      "sha256": "b43ba170e42d7b49f000b9f000001a7ab3bbb1d6948e9dd13ff3cb71baa61cc5",
       "status": "stable",
       "audience": [
         "public"
@@ -1237,7 +1237,7 @@
     },
     {
       "path": "wordpress/introduction-to-wordpress.md",
-      "sha256": "1f647ff16ed231c146a30fc2f618db3bc746b82927fbdab551437bc77b838f03",
+      "sha256": "64b5d21641b18d669fd7a8bafc43443b49c40c73eb465b8304abacd36c65d127",
       "status": "stable",
       "audience": [
         "public"
@@ -1248,7 +1248,7 @@
     },
     {
       "path": "wordpress/wordpress-installation-hostinger-and-kadence-setup.md",
-      "sha256": "ee801e3179ed2550beac01fe42ef7e5defd97316f945acd64f588f98d36a07f8",
+      "sha256": "51f2188205c8ee47c6b27ab7824b35bb31abd873d6c7c0d4d599cb54ec383860",
       "status": "stable",
       "audience": [
         "public"
@@ -1259,7 +1259,7 @@
     },
     {
       "path": "wordpress/wordpress-setup-theme-and-design.md",
-      "sha256": "a6daaafae2acfa8f6ae6b94ef3e7d05ba5d4186bb6fe7d13ede10b41292d17d5",
+      "sha256": "eb32b0ad15d1567d17e397e955f7a5b3aeef0d90cd60b5ec7ec98b6764d9b5bc",
       "status": "stable",
       "audience": [
         "public"
@@ -1568,15 +1568,15 @@
   "indexes": [
     {
       "path": "adsense/index.md",
-      "sha256": "9cfb76f6fa4280237560c5f76e14592f4ecb4457e505114a2ae1b495e07b5bfa"
+      "sha256": "ebf587745c549076c7c270b8d790f3669ef88e231fafbe6cb05d49354c3a47a7"
     },
     {
       "path": "ai-agents/index.md",
-      "sha256": "ccb41622ad73fdf765464a1fb98292095d1a723aa1d693c187ff4b6ef5223034"
+      "sha256": "b760d8d8c488268f737394feafb3748d88e6902cf432129c7d792affeabc45ec"
     },
     {
       "path": "apk-websites/index.md",
-      "sha256": "f48edc563c2082eefb81d81ef4f655010f2b0a5e18a751f94260d9b63ff1232f"
+      "sha256": "c5b8b42c6e1b16b703834ac73037ec0305b940a0219aa45629e407f6513cf1b8"
     },
     {
       "path": "content-writing/advanced-content-techniques/index.md",
@@ -1588,19 +1588,19 @@
     },
     {
       "path": "content-writing/writing-fundamentals/index.md",
-      "sha256": "9aacee5a81db53d2a7ed3634a6fb61ee917516f6fe40383c09e037ba56320986"
+      "sha256": "8e3467cfc313122c601614811b3f42e5e8584dd3b22f7e676f7922d12579f2ab"
     },
     {
       "path": "index.md",
-      "sha256": "4151e5ad4e6b10c508f26c0852a1b62ab2d5159b5cd74cfe14739f9c7a5a0479"
+      "sha256": "0f0f7a15af36de33da5570071e811c4c215c5330bfff1a395daa1663fb5b0cea"
     },
     {
       "path": "keyword-research-and-content-planning/content-coverage/index.md",
-      "sha256": "5fc55d032926eebe0c95d84ad1b7605d78bbcd1c3067c3c284510d35a9bc9e65"
+      "sha256": "9b4535a6623f16e82a9046d7e8a1c6f159e08cc503d1f59c8f6cead4dea7043f"
     },
     {
       "path": "keyword-research-and-content-planning/grouping-and-site-structure/index.md",
-      "sha256": "05be08e7599b5b7ee31c33d3b8aff99aadd4902f841738c85a86888e4a94d0fe"
+      "sha256": "36e8a78ed537119550f782fffb5b2619c997f532ef567787639fe0496f9cb824"
     },
     {
       "path": "keyword-research-and-content-planning/index.md",
@@ -1608,23 +1608,23 @@
     },
     {
       "path": "keyword-research-and-content-planning/keyword-research/index.md",
-      "sha256": "701f3537557222b39f279b1bd555a3bbb12ff73c23ced2f81cce1a3a06a8e360"
+      "sha256": "4b152f2b519a3cacaa1ede4095cce5fb8887f41d33408e2525bc732908c9c9ac"
     },
     {
       "path": "local-seo/index.md",
-      "sha256": "71fd89befd9b961ff16a7d52c18ba4a3244d44872aa0dd5716bed4eb42674200"
+      "sha256": "1ba194c3df9440127ea5926fea7747e184d4f7b3080e089cdef0489afe09fd0b"
     },
     {
       "path": "local-seo/off-page-growth-and-clients/index.md",
-      "sha256": "e3f38f6676376dc1eb9c1a87db1d7d75fe0aa485e604df416d6a3f3c6501e553"
+      "sha256": "097bd7585f8a2bc04fe666a306cf1356ea61418070b8eb2450e014ea77027520"
     },
     {
       "path": "local-seo/website-and-content/index.md",
-      "sha256": "da2cf85234777a22efa498d165c91370c59a831cae71c82eddd310f6af3008d6"
+      "sha256": "d59c17b768b249ad9437952b36b59b0560e5793397d8a4db3a37092ad0064d73"
     },
     {
       "path": "niche-research/finding-niches/index.md",
-      "sha256": "425c9d60c827f4f3204849e1619e11446f935f08d3a1cb4d4838491908ecbde9"
+      "sha256": "c4807c3ae53efbe3fdee6e7f880f3d922d02649d9cc352c74bfc1cb6e9745053"
     },
     {
       "path": "niche-research/index.md",
@@ -1632,27 +1632,27 @@
     },
     {
       "path": "niche-research/niche-types-and-targeting/index.md",
-      "sha256": "d90bdf84f2fd7f8d18591bbdefd286ec99d61dd84bfc3812bc1a718999c03b56"
+      "sha256": "5ab7665923f408569df12c96d17edc29c445adfa2a03cdd13c0403c8b3397618"
     },
     {
       "path": "niche-research/untapped-niches-and-timing/index.md",
-      "sha256": "ec975943373c696a8f0eecffdfcb733bbb5cf602c07c8ed3c91ffacf2da6bada"
+      "sha256": "e13b7a8f735a57d0e67a6d4f4fc67d87bf64d58bd0dfa9bf357cbe24f083cd9f"
     },
     {
       "path": "off-page-seo/backlink-profile/index.md",
-      "sha256": "18592f21fb58a243ab6e61fc11004ee5a3846bc850c838771a7670f0496cc23e"
+      "sha256": "c1e6133ad7b9fc3d24c47eca952e467452d2deab430cbb78bdbf387d31a9e24f"
     },
     {
       "path": "off-page-seo/index.md",
-      "sha256": "b0481b2a7907d6820eaf621f7678b72aa9488ef71f306d60b71c4b905b1d9a87"
+      "sha256": "ec0d2f08ff94f2ea033078954f335978cec792db54618c239acaeb21a034602a"
     },
     {
       "path": "off-page-seo/link-building-methods/index.md",
-      "sha256": "099d044bfff84e54c6591ffffcf8683d332b32a456dd48526ec0ba9549464280"
+      "sha256": "cc56b27dea79da775ce7fe8ca5b75ff5e63fc8e639874c9d43ca3a3e569bd735"
     },
     {
       "path": "on-page-and-technical-seo/audits-and-monitoring/index.md",
-      "sha256": "01930e1c4a63624cc01659f7101a4a92944ceb23af60a63239d28ab4394c6d80"
+      "sha256": "a5dfbb6806f0e66b2c379c15cd08f744cce4f600342f9c891efe67ef49ffe4dd"
     },
     {
       "path": "on-page-and-technical-seo/index.md",
@@ -1660,15 +1660,15 @@
     },
     {
       "path": "on-page-and-technical-seo/on-page-seo/index.md",
-      "sha256": "f494410d9bcfc9379c37b7ccb7c901f7b156b97dc1159c20347fb99643636ef6"
+      "sha256": "7660c3365ff5fe1a4d74e8b57085396274121679a14faf803e7f3aa198c257f6"
     },
     {
       "path": "on-page-and-technical-seo/technical-seo/index.md",
-      "sha256": "41c73835d522c9881cf3f12278044dd538459b6564dce8a7c76c001f2bac28bb"
+      "sha256": "3feb89b9809df232d892a253ca9fc02e5e406c6f2f58b732d4c66c375b0eb047"
     },
     {
       "path": "quick-skills/etsy/getting-started/index.md",
-      "sha256": "f133e2ea7fe967b39bcb38a0a3b95424a5e36204c8b4af4b3dbfa264ab3207e9"
+      "sha256": "53dbab9d4d351bde35aa4739cdf7a87964e98556018a85746c9cf61279d0129b"
     },
     {
       "path": "quick-skills/etsy/index.md",
@@ -1676,23 +1676,23 @@
     },
     {
       "path": "quick-skills/etsy/keyword-research/index.md",
-      "sha256": "c204959a3e1f63117f2f3b1de467727e6151bace51845713f72a578e8a52149e"
+      "sha256": "c29f1405ad47e57a739a76e8fba407d1a578b078e74477db47104201de6567b4"
     },
     {
       "path": "quick-skills/etsy/listings-and-images/index.md",
-      "sha256": "5643cb84a5da411638446128f1a40cdc9d3c7f210fe88ae9537cba70c0990846"
+      "sha256": "c9082ba118394bccb0cc81dadc0177c62ef44fc9bdfc263c415b2fd9f1d87ba8"
     },
     {
       "path": "quick-skills/etsy/product-and-niche-research/index.md",
-      "sha256": "4e7d82e18bbca4370b2e3a6cdd6feac8b22381bb332e39af1c95eab2d84fb749"
+      "sha256": "b7fab28807f56654601d021042f9bd7521b7eb929f733ffb7238cc779be25717"
     },
     {
       "path": "quick-skills/etsy/products-to-sell/index.md",
-      "sha256": "86a57fcd6386d28312e5e88f2a9139758cc1c574efe732df213c240f91081be1"
+      "sha256": "dd38a29bb7bb00ff2555d0a1ddd646d911423f5f8a2a5c6a3f56f345004448dc"
     },
     {
       "path": "quick-skills/etsy/ranking-and-growth/index.md",
-      "sha256": "4e34fd11e98961bf7d32d991787ba633b4ba7ff62b13f09089cbf012303d503d"
+      "sha256": "9d90903e212c1b104db11d4e56f10dd07c58cec2cb2848edbfec9ea11394b97e"
     },
     {
       "path": "quick-skills/index.md",
@@ -1700,17 +1700,17 @@
     },
     {
       "path": "site-launch/index.md",
-      "sha256": "9b0b38e5f2a3a706af1ef36c92c50f85a2fa56c549dbc980348153674f80e3e2"
+      "sha256": "b7232e8e099733535f34cbe05715f1b95c1e7bd5159cf057fdab2c60f56261b2"
     },
     {
       "path": "wordpress/index.md",
-      "sha256": "f77787ae9e24c98cf310d80f891f4b9d09e322d53161ca188c693eee72182bd5"
+      "sha256": "d284b083c58aa7a7a9804de62eca9819aa4309562cc2779688a64b376c0e3bb8"
     }
   ],
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "5fb7595e8e5437378f911bf4da09643b3cccc0c9a87fbf85ed27a7dfa0b05980",
+      "sha256": "f6acab8abd10457c0dc832c9cf8bce009fb2a7a7f4bdb37b6905867780ae8588",
       "files": 221
     }
   ]

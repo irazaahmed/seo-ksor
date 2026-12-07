@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy Listing Image Cropping & Safe-Zone Workflow — Orvessira Case Study"
-description: Orvessira's owner-approved Etsy listing image canvas, crop checks, visual identity and production workflow, distinguished from Etsy rules and AskSEO course advice.
+title: "Etsy Listing Image Cropping and Safe-Zone Guide"
+description: "Crop Etsy listing images to the safe zone correctly, keep visual identity consistent, and avoid canvas mistakes that cost views and sales."
 status: stable
 order: 53.5
 added: 2026-10-27T18:17:33Z

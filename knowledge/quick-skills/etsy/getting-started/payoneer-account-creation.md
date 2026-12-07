@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Creating a Payoneer account, step by step from sign-up to document verification"
-description: Sir Zakria Afzal's Create Payoneer Account class, opening the account, the business information to give for an Etsy seller, identity verification with a selfie, and bank and address proof.
+title: "How to Create a Payoneer Account for Etsy Sellers"
+description: "Step-by-step Payoneer account creation for Etsy sellers: business info, identity verification with a selfie, and bank and address proof."
 status: stable
 order: 50.3
 added: 2026-10-22T01:46:00Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "40 free Etsy listings: the referral link that rewards both sides"
-description: Sir Zakria Afzal's Free Etsy Listing class, the Etsy invite link that gives 40 free listings to the person who shares it and 40 to the person who joins through it.
+title: "40 Free Etsy Listings: The Referral Link Trick"
+description: "Get 40 free Etsy listings with one referral link: it rewards both the person who shares it and the new seller who joins through it."
 status: stable
 order: 50.4
 added: 2026-10-21T01:33:00Z

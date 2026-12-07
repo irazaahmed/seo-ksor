@@ -1,7 +1,7 @@
 ---
 type: Document
-title: All class infographics
-description: Every class infographic in the record on one page, grouped by module and chapter, each linked to the chapter it summarises.
+title: "SEO Course Infographics: All Class Visual Summaries"
+description: "Every AskSEO class infographic in one place, grouped by SEO module and chapter, each linked back to the lesson it summarises."
 status: stable
 order: 0.6
 added: 2026-10-18T18:10:29Z

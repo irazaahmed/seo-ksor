@@ -1,7 +1,7 @@
 ---
 type: Document
-title: Etsy listings and competitor research
-description: Why most Etsy sellers fail, what a listing needs to get right for mobile buyers, and how to choose a shop worth reverse-engineering.
+title: "Etsy Listings and Competitor Research: Why Sellers Fail"
+description: "Why most Etsy sellers fail, what a listing must get right for mobile buyers, and how to choose a shop worth reverse-engineering."
 status: stable
 order: 51.1
 added: 2026-09-20T09:37:53Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "AI Agents, Class 6: vibe coding in practice"
-description: "Sir Faheem's Class 6 on vibe coding: running and testing a project on localhost with AI, writing a strong PRD first, how to start a project in Cursor, Next.js and React Native, SVG icons, and selling automation to businesses."
+title: "Vibe Coding in Practice: AI Agents Class 6"
+description: "Learn vibe coding: writing a strong PRD first, starting projects in Cursor, Next.js and React Native, testing on localhost, and selling automation."
 status: stable
 order: 62
 added: 2026-10-17T18:47:00Z

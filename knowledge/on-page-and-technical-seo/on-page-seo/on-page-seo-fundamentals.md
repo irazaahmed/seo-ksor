@@ -1,7 +1,7 @@
 ---
 type: Document
-title: On-page SEO fundamentals
-description: The core components of on-page SEO, meta tags, image optimization, keyword placement, semantic HTML, and applying them practically in WordPress with an SEO plugin.
+title: "On-page SEO fundamentals: meta tags to keywords"
+description: "The core on-page SEO components, meta tags, image optimization, keyword placement and semantic HTML, applied practically in WordPress."
 status: stable
 order: 18
 added: 2026-09-14T15:05:41Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy keyword research, clearing the confusion: copyright, keyword hats, pricing and a strong product"
-description: Why copyright keywords get an Etsy account removed, black, grey and white hat keywords, orders without search volume, telling physical from digital, pricing, the strong product formula, and the Niche Deck tool.
+title: "Etsy Keyword Research: Copyright, Keyword Hats, Pricing"
+description: "Avoid copyright keywords that get Etsy accounts removed, learn black/grey/white hat keywords, and price a strong product with the Niche Deck tool."
 status: stable
 order: 52.7
 added: 2026-10-05T18:09:27Z

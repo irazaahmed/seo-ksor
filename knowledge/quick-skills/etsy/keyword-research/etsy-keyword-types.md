@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy keyword research mastery: the types of keywords"
-description: The kinds of Etsy keywords (short, mid and long tail, focus, secondary, modifier, theme, color, delivery type, audience, occasion, platform) and the rules for choosing between evergreen and seasonal keywords.
+title: "Types of Etsy Keywords: Focus, Modifier, Long-Tail"
+description: "Every Etsy keyword type explained: short/mid/long-tail, focus, secondary, modifier and theme keywords, plus evergreen vs. seasonal selection rules."
 status: stable
 order: 52.4
 added: 2026-10-03T17:03:07Z

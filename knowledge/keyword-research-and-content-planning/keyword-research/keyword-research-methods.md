@@ -1,7 +1,7 @@
 ---
 type: Document
-title: Manual and tool-based keyword research methods
-description: Google Instant, manual keyword tools, and the Ahrefs/SEMrush competitor-export methods for building a keyword list, including topical authority and keyword cannibalization.
+title: "Keyword research methods: manual and tool-based"
+description: "Build a keyword list with Google Instant, manual tools, and Ahrefs/SEMrush competitor exports, avoiding keyword cannibalization."
 status: stable
 order: 10
 added: 2026-09-14T15:05:41Z

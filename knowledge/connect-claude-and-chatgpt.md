@@ -1,7 +1,7 @@
 ---
 type: Document
-title: Connect Claude, ChatGPT, Gemini or Muse AI to this record
-description: Step-by-step setup for adding AskSEO as a custom MCP connector in Claude, ChatGPT, Gemini and Muse AI, so each one answers grounded in this record instead of guessing.
+title: "Connect Claude, ChatGPT and Gemini to AskSEO"
+description: "Step-by-step guide to connect AskSEO as a custom MCP connector in Claude, ChatGPT, Gemini and Muse AI, so each one answers from this SEO course record."
 status: stable
 order: 1.5
 added: 2026-09-17T11:56:10Z

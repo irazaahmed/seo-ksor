@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Off-page SEO for local sites, Part 2: citations and social signals"
-description: Sir Khurram Malik's lecture on social profiles for rank and rent sites, foundational links, why nofollow links and brand mentions still count, local business citations, citation types, and three ways to find citations.
+title: "Local SEO citations and social signals (Part 2)"
+description: "Local business citations, citation types, and three ways to find them, plus why nofollow links and brand mentions still count."
 status: stable
 order: 36.4
 added: 2026-10-15T18:48:19Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: Reverse-engineering on-page SEO from competitors
-description: A workflow for learning what makes competitors rank, starting from your own Search Console data, then analyzing competitor backlinks, anchor text, and on-page factors.
+title: "Reverse-engineer on-page SEO from competitors"
+description: "Learn what makes competitors rank: start from your own Search Console data, then study their backlinks, anchor text and on-page SEO."
 status: stable
 order: 20.5
 added: 2026-09-14T15:05:41Z

@@ -1,5 +1,5 @@
 # Audits and monitoring
 
-* [Website audit process](website-audit-process.md) - Why a site audit is run, the manual-vs-tool-based distinction, and the tools used to crawl a site for technical and on-page issues.
-* [Google Search Console and Analytics](google-search-console-and-analytics.md) - Setting up Search Console to track indexing and search performance, and using Analytics to understand user behaviour and traffic sources.
-* [Content strategy: the honeymoon period](content-strategy-honeymoon-period.md) - A niche-site launch plan built around the temporary ranking boost new sites get, and how to maximize and extend it.
+* [How to run a website SEO audit, manually or by tool](website-audit-process.md) - Why you run a website SEO audit, the manual vs. tool-based approaches, and the crawlers used to scan a site for technical and on-page issues.
+* [Google Search Console and Analytics setup guide](google-search-console-and-analytics.md) - Set up Google Search Console to track indexing and search performance, and Analytics to understand traffic and user behavior.
+* [Content strategy: the honeymoon period](content-strategy-honeymoon-period.md) - Use a new site's Google honeymoon period, its temporary ranking boost, to launch fast with a plan that extends it instead of losing it.

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Etsy niche and keyword research, step by step: a practical walkthrough"
-description: The practical order Sir Zakria Afzal teaches for Etsy research, finding a niche through eRank top sellers, EHunt and Trend Buzz, then spying on its shops to collect tags and sorting them in Niche Deck.
+title: "Etsy Niche and Keyword Research: Step-by-Step"
+description: "Find an Etsy niche through eRank top sellers, EHunt and Trend Buzz, then spy on its shops to collect tags and sort them in Niche Deck."
 status: stable
 order: 51.3
 added: 2026-10-07T08:44:29Z

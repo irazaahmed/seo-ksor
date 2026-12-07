@@ -1,6 +1,6 @@
 ---
 type: Document
-title: Introduction to WordPress
+title: "What Is WordPress? Beginner's CMS Introduction"
 description: What WordPress is, its core components (domain, hosting, themes, plugins), the site types it supports, and setting up a practice site on Pantheon.io.
 status: stable
 order: 16

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: Creating an Etsy shop
-description: "How to set up an Etsy account correctly for a Quick Skills (Etsy) shop: buyer signup, seller conversion, country/currency, shop naming, and account security."
+title: "How to Create an Etsy Shop: Account Setup Guide"
+description: "Learn how to create an Etsy shop the right way: buyer signup, converting to a seller account, country and currency, and shop naming."
 status: stable
 order: 50.2
 added: 2026-09-20T09:11:02Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Finding Etsy keywords in bulk: three methods and the selection formula"
-description: Three ways to collect related Etsy keywords in bulk (manual autocomplete, an AI prompt, and mining the top 10 listings' titles) and the metric combination a keyword has to pass before you use it.
+title: "Find Etsy Keywords in Bulk: 3 Methods That Work"
+description: "Collect Etsy keywords in bulk using autocomplete, an AI prompt, and mining top-10 listing titles, then filter them with the selection formula."
 status: stable
 order: 52.3
 added: 2026-09-24T18:34:25Z

@@ -1,7 +1,7 @@
 ---
 type: Document
 title: "Sales psychology for client hunting: sell results, not SEO"
-description: Sir Khurram Malik's client hunting notes, why you sell business outcomes and emotions instead of SEO features, what local businesses actually want, client language, meeting questions, and selling FOMO and hope honestly.
+description: "Sell business outcomes and emotions, not SEO features: what local businesses actually want, client language, and honest FOMO."
 status: stable
 order: 36.6
 added: 2026-10-15T18:48:19Z

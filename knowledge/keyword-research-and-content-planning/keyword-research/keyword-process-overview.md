@@ -1,7 +1,7 @@
 ---
 type: Document
-title: The keyword-to-content process
-description: The five-step pipeline (grouping, research, planning, gap analysis, mapping) that turns a niche into a content plan, plus content patterns for e-commerce and service sites.
+title: "Keyword-to-content process: 5-step SEO pipeline"
+description: "The 5-step keyword-to-content pipeline: grouping, research, planning, gap analysis and mapping, turning a niche into a content plan."
 status: stable
 order: 9
 added: 2026-09-14T15:05:41Z

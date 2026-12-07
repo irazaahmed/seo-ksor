@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "AEO, GEO, Google voice search and AI Overview ranking: the 13 AI ranking signals"
-description: Sir Khurram Malik's lecture on ranking content in AI platforms and voice assistants, where Google Assistant fetches its answers from, and the 13 AI ranking signals not to miss.
+title: "AEO, GEO and AI Overview ranking: 13 AI ranking signals"
+description: "Rank content for AEO, GEO and AI Overviews: where Google Assistant gets its answers, and the 13 AI ranking signals not to miss."
 status: stable
 order: 36.1
 added: 2026-10-15T18:48:19Z

@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "Local SEO basics: business types, monetization, the PPR pillars and SERP structure"
-description: "Sir Khurram Malik's Local SEO basics overview: local vs traditional SEO, where the clients are, business types and niches, the ingredients of a Local SEO project, monetization models, common issues on client sites, the PPR pillars (Prominence, Proximity, Relevance), typical site structure, and where Local SEO appears in the SERP."
+title: "Local SEO basics: niches, PPR pillars and SERP structure"
+description: "Local SEO basics: business types, monetization models, the PPR pillars (Prominence, Proximity, Relevance), and site structure, taught by Sir Khurram Malik."
 status: stable
 order: 36.02
 added: 2026-12-06T10:00:00Z

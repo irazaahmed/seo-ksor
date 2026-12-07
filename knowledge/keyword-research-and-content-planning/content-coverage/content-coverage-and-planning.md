@@ -1,7 +1,7 @@
 ---
 type: Document
 title: "Content coverage: the 200-volume benchmark method"
-description: How to fully cover a topic's sub-questions, group keywords without stuffing, and decide which of them earn a dedicated article.
+description: "Content coverage method: find every sub-topic, group keywords by intent, and use a 200-search volume benchmark to decide what earns its own article."
 status: stable
 order: 11
 added: 2026-09-14T15:05:41Z

@@ -1,7 +1,7 @@
 ---
 type: Document
 title: Off-page SEO fundamentals
-description: What off-page SEO and backlinks are, why social signals matter, how to read a competitor's backlink profile, and the foundation links every site should build first.
+description: "What off-page SEO and backlinks are, why social signals matter, and the foundation links every site should build first, with a competitor backlink read."
 status: stable
 order: 30
 added: 2026-09-14T15:05:41Z

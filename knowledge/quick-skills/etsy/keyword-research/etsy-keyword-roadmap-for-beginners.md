@@ -1,7 +1,7 @@
 ---
 type: Document
-title: "The exact roadmap to start using keywords on Etsy"
-description: A beginner's roadmap from Sir Zakria Afzal, getting seed keywords from ChatGPT, checking them in eRank against the criteria, confirming they are not copyright or trademark, and building a whole shop on one good keyword.
+title: "Etsy Keyword Roadmap for Beginners: Seed to Shop"
+description: "A beginner's Etsy keyword roadmap: get seed keywords from ChatGPT, vet them in eRank, check for copyright risk, and build your shop on one good keyword."
 status: stable
 order: 52.2
 added: 2026-10-07T08:44:29Z
