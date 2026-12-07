@@ -5,11 +5,11 @@ description: "Learn SEO step by step: AskSEO's full course path from niche and k
 status: stable
 order: 0.5
 added: 2026-10-12T17:45:10Z
-generated: { by: process:claude-code, at: 2026-11-06T18:14:10Z }
+generated: { by: process:claude-code, at: 2026-12-08T09:15:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-11-06T18:14:10Z }
+  approval: { by: human:ahmedraza, at: 2026-12-08T09:15:00Z }
 verified: [{ by: human:ahmedraza, at: 2026-10-27T18:26:57Z }]
 ---
 
@@ -61,7 +61,7 @@ Pick a low-competition, profitable niche before writing anything.
 ## Step 3: Keyword research and content planning
 
 Turn the niche into a keyword list, then into a content plan and a site
-structure.
+structure. [Module overview](keyword-research-and-content-planning/overview.md).
 
 ### Keyword research
 
@@ -85,7 +85,7 @@ structure.
 
 ## Step 4: SEO content writing
 
-Write the articles the plan calls for.
+Write the articles the plan calls for. [Module overview](content-writing/overview.md).
 
 ### Writing fundamentals
 
@@ -107,7 +107,7 @@ Build the site the content will live on.
 
 ## Step 6: On-page and technical SEO
 
-Optimize each page, then the site as a whole.
+Optimize each page, then the site as a whole. [Module overview](on-page-and-technical-seo/overview.md).
 
 ### On-page SEO
 
@@ -163,7 +163,8 @@ Specialised modules that build on the steps above.
   arranged by topic in the order a new seller needs them:
   [getting started](quick-skills/etsy/getting-started/etsy-account-safety.md),
   [product and niche research](quick-skills/etsy/product-and-niche-research/etsy-listing-and-competitor-research.md),
-  [keyword research](quick-skills/etsy/keyword-research/etsy-seo-and-keyword-research.md),
+  [keyword research](quick-skills/etsy/keyword-research/etsy-seo-and-keyword-research.md)
+  (including [clearing up the common keyword-research confusions](quick-skills/etsy/keyword-research/etsy-keyword-research-clear-all-confusion.md)),
   [listings and images](quick-skills/etsy/listings-and-images/etsy-seo-ranking-formula-and-keyword-layering.md),
   [products to sell](quick-skills/etsy/products-to-sell/etsy-digital-product-creation-and-listing.md)
   and [ranking and growth](quick-skills/etsy/ranking-and-growth/etsy-ranking-funnel-and-pro-tips.md).

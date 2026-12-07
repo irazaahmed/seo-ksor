@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:a7581a41ddbb17427992532c815e93f210266b11cd80418e79d64e7fbf0b72c6",
+  "build_id": "sha256:262d8af632cde1f58554cab742b715b02f711cc41e07f4aa4ee704c8e17b1748",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "d1701c441c92ddfaf6a5ccb347fc158b88b1ab0a",
+  "source_commit": "eac57a85237e7fa372bd717f707a036acd463bba",
   "dirty": true,
-  "as_of": "2026-12-07T18:30:43.967Z",
+  "as_of": "2026-12-07T19:12:51.710Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -138,6 +138,17 @@
     {
       "path": "content-writing/advanced-content-techniques/nlp-entity-extraction-for-content.md",
       "sha256": "aac07d28567f4248a1567a68e9c4b6d2f1f97879dbed13742ca86e19d7245c67",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "content-writing/overview.md",
+      "sha256": "d37c5128ea20295903ec4b2ba3f1a44d0b2ce6d8a521f5c2b5614677cc785573",
       "status": "stable",
       "audience": [
         "public"
@@ -356,8 +367,19 @@
       ]
     },
     {
+      "path": "keyword-research-and-content-planning/overview.md",
+      "sha256": "1e5e0e87b083c85bc49c8541ca5aa78642e43bfe8c0a346def666c9a43e216b5",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
       "path": "learn-seo.md",
-      "sha256": "28678a2818889bbca221f689975c1094ad5273fede4ea489ca08aafff817757c",
+      "sha256": "c2befeeac9fd9d44405f6f0af18c5077710f2a0bfc14acf7a14a9a968b982aee",
       "status": "stable",
       "audience": [
         "public"
@@ -853,6 +875,17 @@
     {
       "path": "on-page-and-technical-seo/on-page-seo/site-design-with-ai-prompts.md",
       "sha256": "957166aeb9a6b43a00aa96081345915779a01dbe03108d1a3d2d3f5890277037",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "on-page-and-technical-seo/overview.md",
+      "sha256": "ff672ceff6e0012777cd6639ce0683e417ef1fc99c72f3b240e3a90239e52b5f",
       "status": "stable",
       "audience": [
         "public"
@@ -1584,7 +1617,7 @@
     },
     {
       "path": "content-writing/index.md",
-      "sha256": "c94bf6ce661e762138d731f9b5a59079503f611a604a20949a5571d4624fa9b9"
+      "sha256": "8c140aaad7b61836ba5361e5ef87a3266735d10e17e576816ab669c4abd7e55d"
     },
     {
       "path": "content-writing/writing-fundamentals/index.md",
@@ -1604,7 +1637,7 @@
     },
     {
       "path": "keyword-research-and-content-planning/index.md",
-      "sha256": "3dada23a853e887c6d7f39c9aec86256b38d1d56f89f34cd046514c610ce7f17"
+      "sha256": "99135f45905ffaa2791b8b2b85cf09d5fca2bb2e408bc3a80addda9b645686ff"
     },
     {
       "path": "keyword-research-and-content-planning/keyword-research/index.md",
@@ -1656,7 +1689,7 @@
     },
     {
       "path": "on-page-and-technical-seo/index.md",
-      "sha256": "e6a06186dce7275816bf6d529ec5002d6645044a1553282e0f103645827ac406"
+      "sha256": "cb04ffcb893d5120c45130f525b0997017a25032c08f98af6556ab91ede87513"
     },
     {
       "path": "on-page-and-technical-seo/on-page-seo/index.md",
@@ -1710,8 +1743,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "f6acab8abd10457c0dc832c9cf8bce009fb2a7a7f4bdb37b6905867780ae8588",
-      "files": 221
+      "sha256": "431b12473e556510b3e9c1b674b455598a3316dcf1728e32c6b3e98954b28c4a",
+      "files": 224
     }
   ]
 }
