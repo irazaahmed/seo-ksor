@@ -16,6 +16,7 @@ okf_version: "0.2"
 * [Wordpress](wordpress/)
 * [On page and technical seo](on-page-and-technical-seo/)
 * [Apk websites](apk-websites/)
+* [Adsense](adsense/)
 * [Off page seo](off-page-seo/)
 * [Local seo](local-seo/)
 * [Quick skills](quick-skills/)

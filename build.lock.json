@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:353ca689be4e37ed9d5c91292c7afd8642d3e97ff3764cefd285151fc4e51f1c",
+  "build_id": "sha256:96a9497368c484b3211b09983e0bcfcd0689b2163f2d456d5c9f53f37b5d4295",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "d5922433fff9fc114893b84f53102af948f54462",
+  "source_commit": "d49e732137ef59ca951e005a3d7fbb8267537085",
   "dirty": true,
-  "as_of": "2026-12-07T17:21:43.776Z",
+  "as_of": "2026-12-07T17:57:55.423Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -25,6 +25,17 @@
     }
   },
   "documents": [
+    {
+      "path": "adsense/adsense-application-and-payout-guide.md",
+      "sha256": "b31b4305c8496153acb740c76814697c7b5817c93bcf381486694e78a2b6cb36",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
     {
       "path": "ai-agents/ai-agents-vocabulary.md",
       "sha256": "0cafecbc231c92e35d61d23ad66facb068118f944bd5c1066069df9e3cfcbe18",
@@ -1556,6 +1567,10 @@
   ],
   "indexes": [
     {
+      "path": "adsense/index.md",
+      "sha256": "9cfb76f6fa4280237560c5f76e14592f4ecb4457e505114a2ae1b495e07b5bfa"
+    },
+    {
       "path": "ai-agents/index.md",
       "sha256": "ccb41622ad73fdf765464a1fb98292095d1a723aa1d693c187ff4b6ef5223034"
     },
@@ -1577,7 +1592,7 @@
     },
     {
       "path": "index.md",
-      "sha256": "d9582585eab4df59a862690ab9b1f1e146fcb0f30ba5ada115b7fb093271e36e"
+      "sha256": "4151e5ad4e6b10c508f26c0852a1b62ab2d5159b5cd74cfe14739f9c7a5a0479"
     },
     {
       "path": "keyword-research-and-content-planning/content-coverage/index.md",
@@ -1695,8 +1710,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "2c5e5d217eec4afbe3b1911b846cd0845ddccf686541d05614eee2febf391ae9",
-      "files": 219
+      "sha256": "5fb7595e8e5437378f911bf4da09643b3cccc0c9a87fbf85ed27a7dfa0b05980",
+      "files": 221
     }
   ]
 }
