@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:fedcf96f9d5111bde6c3939bac5112abc0cb0f1764339d8e57573a1c52697d31",
+  "build_id": "sha256:353ca689be4e37ed9d5c91292c7afd8642d3e97ff3764cefd285151fc4e51f1c",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "2a57071769f7d34b826ecf97905b9b6fb5db9454",
+  "source_commit": "d5922433fff9fc114893b84f53102af948f54462",
   "dirty": true,
-  "as_of": "2026-12-07T16:59:01.434Z",
+  "as_of": "2026-12-07T17:21:43.776Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -369,6 +369,17 @@
     {
       "path": "local-seo/local-seo-fundamentals.md",
       "sha256": "5ec4ea00ed54a13bd3b94d7fb3271f567125630e88ddcf5dd44f4a70eba3f34a",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "local-seo/local-seo-keyword-distribution-and-on-page-placement.md",
+      "sha256": "e95e589e13c65ff9caa24833b7be5419338b606956fb2ac3c6b2e83b44ff6f76",
       "status": "stable",
       "audience": [
         "public"
@@ -1586,7 +1597,7 @@
     },
     {
       "path": "local-seo/index.md",
-      "sha256": "5df1f31fbff048c4ee45a113bea699270dff6124cb3f82a9102d8a5741aa2e60"
+      "sha256": "71fd89befd9b961ff16a7d52c18ba4a3244d44872aa0dd5716bed4eb42674200"
     },
     {
       "path": "local-seo/off-page-growth-and-clients/index.md",
@@ -1684,8 +1695,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "99d3c17b9c638efa43dff5b029045cac593ab8cf8f968694289c7df9d8d8800d",
-      "files": 218
+      "sha256": "2c5e5d217eec4afbe3b1911b846cd0845ddccf686541d05614eee2febf391ae9",
+      "files": 219
     }
   ]
 }
