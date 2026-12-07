@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:1bc5b46b6891e127d6350198663d362528aca9293698aaacd05071bd2a4a3141",
+  "build_id": "sha256:fedcf96f9d5111bde6c3939bac5112abc0cb0f1764339d8e57573a1c52697d31",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "9126fee2c109df1de59864d3b0b3b61360ec5f2b",
+  "source_commit": "2a57071769f7d34b826ecf97905b9b6fb5db9454",
   "dirty": true,
-  "as_of": "2026-12-06T15:19:10.766Z",
+  "as_of": "2026-12-07T16:59:01.434Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -1225,6 +1225,17 @@
       ]
     },
     {
+      "path": "wordpress/wordpress-installation-hostinger-and-kadence-setup.md",
+      "sha256": "ee801e3179ed2550beac01fe42ef7e5defd97316f945acd64f588f98d36a07f8",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
       "path": "wordpress/wordpress-setup-theme-and-design.md",
       "sha256": "a6daaafae2acfa8f6ae6b94ef3e7d05ba5d4186bb6fe7d13ede10b41292d17d5",
       "status": "stable",
@@ -1667,14 +1678,14 @@
     },
     {
       "path": "wordpress/index.md",
-      "sha256": "f7838f935a6e3aa2f75de8c962041f062e05400115ee7b4c49ac9fa7f7858091"
+      "sha256": "f77787ae9e24c98cf310d80f891f4b9d09e322d53161ca188c693eee72182bd5"
     }
   ],
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "f6903328b8b7281f7b2549c2afbad6e6fab297587cce122e0360f141bb473acc",
-      "files": 217
+      "sha256": "99d3c17b9c638efa43dff5b029045cac593ab8cf8f968694289c7df9d8d8800d",
+      "files": 218
     }
   ]
 }
