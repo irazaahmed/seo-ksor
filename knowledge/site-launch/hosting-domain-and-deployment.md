@@ -5,11 +5,11 @@ description: "How to choose a domain (.com, EMD, PMD) and hosting, then deploy y
 status: stable
 order: 15.5
 added: 2026-11-29T19:02:19Z
-generated: { by: human:ahmedraza, at: 2026-11-29T19:02:19Z }
+generated: { by: human:ahmedraza, at: 2026-12-08T11:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-11-29T19:02:19Z }
+  approval: { by: human:ahmedraza, at: 2026-12-08T11:00:00Z }
 sources:
   - id: seo-hosting-domain-tanveer
     title: "SEO module: Hosting, Content Writing, Domain"
@@ -18,7 +18,7 @@ sources:
 
 *This chapter records an SEO module class on hosting, content writing,
 domains and site deployment, taught by Sir Tanveer Nandla. It follows
-[Content and site planning, Class 3](../keyword-research-and-content-planning/grouping-and-site-structure/content-and-site-planning-class-3.md),
+[Content and site planning, Class 3](../keyword-research-and-content-planning/content-and-site-planning-class-3.md),
 where the hosting offer and the staging-first launch were first
 introduced.*
 
@@ -61,7 +61,7 @@ given in class**, and take the offer from there.[^seo-hosting-domain-tanveer]
   name.[^seo-hosting-domain-tanveer]
 - Never an IDN domain: take the domain in English or Roman letters, as
   taught in
-  [Content coverage and grouping, Class 4](../keyword-research-and-content-planning/grouping-and-site-structure/content-coverage-and-grouping-class-4.md).
+  [Content coverage and grouping, Class 4](../keyword-research-and-content-planning/content-coverage-and-grouping-class-4.md).
 
 ### Three kinds of domain
 
@@ -94,7 +94,7 @@ those. If you search, you will find them all.[^seo-hosting-domain-tanveer]
 **Deploy to a staging site first and check it. Then finalise it and make it
 live.**[^seo-hosting-domain-tanveer] This is the same staging-first rule
 taught in
-[Class 3](../keyword-research-and-content-planning/grouping-and-site-structure/content-and-site-planning-class-3.md).
+[Class 3](../keyword-research-and-content-planning/content-and-site-planning-class-3.md).
 
 ## Content writing: four pro tips
 
@@ -112,7 +112,7 @@ summary**.[^seo-hosting-domain-tanveer]
 The content should carry **stats, facts and
 figures**.[^seo-hosting-domain-tanveer] This matches the "answer backed by
 facts" intro from
-[Content Writing, Session 1](../content-writing/writing-fundamentals/content-writing-session-1-intent-intro-and-structure.md).
+[Content Writing, Session 1](../content-writing/content-writing-session-1-intent-intro-and-structure.md).
 
 ### 3. Content freshness
 
@@ -125,7 +125,7 @@ freshness.[^seo-hosting-domain-tanveer]
 Google has a tool, **Natural Language AI**. Put whatever content you have
 into its **Try the API** box and analyse it.[^seo-hosting-domain-tanveer]
 For building entity-rich content from competitors, see
-[NLP entity extraction for content strategy](../content-writing/advanced-content-techniques/nlp-entity-extraction-for-content.md).
+[NLP entity extraction for content strategy](../content-writing/nlp-entity-extraction-for-content.md).
 
 ## Class infographics
 

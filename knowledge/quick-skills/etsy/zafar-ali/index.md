@@ -1,0 +1,17 @@
+# Zafar ali
+
+* [How to Keep a New Etsy Account from Getting Suspended](etsy-account-safety.md) - Avoid Etsy account suspension: connection checks, a browsing-in period, and the one person, one laptop, one ID rule before you apply as a seller.
+* [How to Create an Etsy Shop: Account Setup Guide](etsy-account-creation.md) - Learn how to create an Etsy shop the right way: buyer signup, converting to a seller account, country and currency, and shop naming.
+* [Etsy Listings and Competitor Research: Why Sellers Fail](etsy-listing-and-competitor-research.md) - Why most Etsy sellers fail, what a listing must get right for mobile buyers, and how to choose a shop worth reverse-engineering.
+* [Etsy Product Research with ChatGPT: Find Winners](etsy-product-research.md) - Find Etsy product ideas with ChatGPT: spotting newer shops with digital sales, studying planner and tracker competitors, and AI-assisted creation.
+* [Etsy SEO and Keyword Research: Where to Start](etsy-seo-and-keyword-research.md) - What an Etsy listing is made of, why keyword research drives most of Etsy SEO, and why a dedicated tool like RankKW exists for it.
+* [Find Etsy Keywords in Bulk: 3 Methods That Work](etsy-keyword-research-in-bulk.md) - Collect Etsy keywords in bulk using autocomplete, an AI prompt, and mining top-10 listing titles, then filter them with the selection formula.
+* [Types of Etsy Keywords: Focus, Modifier, Long-Tail](etsy-keyword-types.md) - Every Etsy keyword type explained: short/mid/long-tail, focus, secondary, modifier and theme keywords, plus evergreen vs. seasonal selection rules.
+* [Etsy Manual Keyword Research: 7+ Proven Methods](etsy-manual-research-methods-and-shop-assignment.md) - Manual Etsy keyword research methods: autocomplete, alphabet soup, Google, competitor titles and tags, word frequency, and keyword gap analysis.
+* [RankKW for Etsy SEO: Workflow and Shop Criteria](etsy-rankkw-tool-and-listing-criteria.md) - RankKW compared to its competitors for Etsy SEO: the browser extension workflow and the criteria a shop needs to meet, with a worked assignment.
+* [Etsy Shop Overview: Brand Identity & Listing Health](etsy-listing-and-shop-overview.md) - Etsy brand identity, banner and logo tips, why a listing gets no views, search-term pillars, and the shop rating benchmarks that drive real growth.
+* [Etsy Listing Optimization: Fix Views With No Sales](etsy-listing-and-sales.md) - Turn Etsy listing views into real sales: improve images and copy, build Canva templates, pick the right category, and publish with a clear checklist.
+* [Etsy Digital Product Creation: AI Planners & Videos](etsy-digital-product-creation-and-listing.md) - Build Etsy digital products with AI: Gemini and Claude planners, AI social templates, a listing video, and publishing ten listings fast.
+* [Etsy Shop and Products: Listing Images & Coloring Books](etsy-shop-and-products.md) - Run one Etsy shop across product types, use five listing image prompts and a listing video, and create a coloring book with ChatGPT.
+* [Print on Demand on Etsy with Printify: No Stock](etsy-print-on-demand-printify.md) - Start Etsy print on demand with Printify: link your shop, see how orders and money flow, pick a product and provider, and price for 25 to 30% profit.
+* [Print on Demand with PrintKK: Etsy POD Guide](etsy-print-on-demand-printkk.md) - Find POD keywords with AI, check them in eRank or RankKW, get Pinterest design ideas, and publish PrintKK products straight to an Etsy draft.

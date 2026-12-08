@@ -1,6 +1,13 @@
 # Keyword research and content planning
 
 * [Keyword research and content planning overview](overview.md) - From a niche to a content plan: the 5-step keyword pipeline, content vs keyword coverage, competitor keyword grouping, and turning keywords into site structure.
-* [Keyword research](keyword-research/)
-* [Content coverage](content-coverage/)
-* [Grouping and site structure](grouping-and-site-structure/)
+* [Keyword-to-content process: 5-step SEO pipeline](keyword-process-overview.md) - The 5-step keyword-to-content pipeline: grouping, research, planning, gap analysis and mapping, turning a niche into a content plan.
+* [Keyword research methods: manual and tool-based](keyword-research-methods.md) - Build a keyword list with Google Instant, manual tools, and Ahrefs/SEMrush competitor exports, avoiding keyword cannibalization.
+* [NicheSpark: Autocomplete keyword research extension](nichespark-autocomplete-keyword-tool.md) - NicheSpark: install this Chrome extension for A-Z, prefix, suffix and template keyword research, with export and privacy notes.
+* [Content coverage: the 200-volume benchmark method](content-coverage-and-planning.md) - Content coverage method: find every sub-topic, group keywords by intent, and use a 200-search volume benchmark to decide what earns its own article.
+* [Related keywords & programmatic SEO with Autocomplete](content-coverage-related-keywords-and-programmatic-seo.md) - Turn one niche keyword into Google Autocomplete-sourced related keywords, entity combinations and programmatic SEO page templates.
+* [Content coverage vs keyword coverage: ideas vs words](content-coverage-vs-keyword-coverage.md) - Content coverage vs keyword coverage: answer every reader question while also using the exact phrases people search, with NicheSpark examples.
+* [Content coverage via Ahrefs: competitor keywords & grouping](content-coverage-competitors-and-keyword-grouping.md) - Find competitor keywords via Ahrefs, group them into article topics, and avoid thin or cannibalized content with Google Alerts tracking.
+* [Content & site planning: niche to launch (Class 3)](content-and-site-planning-class-3.md) - Go from an approved niche to launch: group keywords, write ten articles, set up staging and hosting, and pick WordPress or custom.
+* [Keyword grouping: from keyword list to site structure](content-coverage-and-grouping-class-4.md) - Collect keywords three ways, group them by search intent, and decide which groups earn their own post to shape your site structure.
+* [Multilingual keyword research: non-English keyword grouping](keyword-coverage-other-languages-class-5.md) - Choose your niche's region and language, build a multilingual site, and group non-English keywords with GOOGLETRANSLATE and volume checks.

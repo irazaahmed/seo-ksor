@@ -5,11 +5,11 @@ description: "Build SEO-ready niche tools like calculators and word unscramblers
 status: stable
 order: 63
 added: 2026-11-08T20:03:07Z
-generated: { by: human:ahmedraza, at: 2026-11-08T20:03:07Z }
+generated: { by: human:ahmedraza, at: 2026-12-08T11:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-11-08T20:03:07Z }
+  approval: { by: human:ahmedraza, at: 2026-12-08T11:00:00Z }
 sources:
   - id: ai-agents-class-10
     title: "AI Agents module, Class 10: Small Web Based Project with use cases"
@@ -29,7 +29,7 @@ Whatever niche you are working on, **programmatic SEO** will be part of
 it.[^ai-agents-class-10] A tool page is a natural fit for that: one tool
 template can serve many keyword variations. For how programmatic SEO
 templates work, see
-[Content coverage, Class 1](../keyword-research-and-content-planning/content-coverage/content-coverage-related-keywords-and-programmatic-seo.md).
+[Content coverage, Class 1](../keyword-research-and-content-planning/content-coverage-related-keywords-and-programmatic-seo.md).
 
 ## Discuss with the AI before you build
 
@@ -62,7 +62,7 @@ The above the fold rule is the same one taught for content: fulfil the
 page's main intent on the first screen. A tool keyword such as "image
 resizer online" is fulfilled by a working tool the visitor can use right
 away; see
-[Starting content writing, Class 5](../content-writing/writing-fundamentals/content-writing-above-the-fold-class-5.md).
+[Starting content writing, Class 5](../content-writing/content-writing-above-the-fold-class-5.md).
 
 ### Putting it into one prompt
 

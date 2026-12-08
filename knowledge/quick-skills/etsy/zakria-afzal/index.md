@@ -1,0 +1,14 @@
+# Zakria afzal
+
+* [How to Create a Payoneer Account for Etsy Sellers](payoneer-account-creation.md) - Step-by-step Payoneer account creation for Etsy sellers: business info, identity verification with a selfie, and bank and address proof.
+* [40 Free Etsy Listings: The Referral Link Trick](etsy-free-listings-referral-link.md) - Get 40 free Etsy listings with one referral link: it rewards both the person who shares it and the new seller who joins through it.
+* [Etsy Niche and Keyword Research: Step-by-Step](etsy-niche-and-keyword-research-practical.md) - Find an Etsy niche through eRank top sellers, EHunt and Trend Buzz, then spy on its shops to collect tags and sort them in Niche Deck.
+* [Etsy Keyword and Product Research with eRank, EHunt](etsy-keyword-research-erank-and-ehunt.md) - Etsy research from seed keyword to autocomplete: spying on top listings, filtering results, and using eRank for keywords and EHunt for products.
+* [Etsy Keyword Roadmap for Beginners: Seed to Shop](etsy-keyword-roadmap-for-beginners.md) - A beginner's Etsy keyword roadmap: get seed keywords from ChatGPT, vet them in eRank, check for copyright risk, and build your shop on one good keyword.
+* [Etsy Keyword Research: Copyright, Keyword Hats, Pricing](etsy-keyword-research-clear-all-confusion.md) - Avoid copyright keywords that get Etsy accounts removed, learn black/grey/white hat keywords, and price a strong product with the Niche Deck tool.
+* [Etsy SEO: Ranking Formula and Keyword Layering](etsy-seo-ranking-formula-and-keyword-layering.md) - Etsy's SEO ranking formula (visibility, clicks, sales) and how to layer low, mid and high competition keywords into your title, tags and description.
+* [Etsy Listing Creation: From SEO Title to Publish](etsy-listing-creation.md) - Finalize your Etsy listing's title, description and tags in the right order, and build it step by step from photos and price to shop sections.
+* [Etsy Listing Image Cropping and Safe-Zone Guide](etsy-listing-image-cropping-safe-zone-orvessira.md) - Crop Etsy listing images to the safe zone correctly, keep visual identity consistent, and avoid canvas mistakes that cost views and sales.
+* [Canva Templates for Etsy: Invitations and Planners](canva-course-invitations-and-planners.md) - Design editable Etsy invitation and planner templates in Canva, with custom sizes, AI-assisted layouts, mockups and ready-to-deliver files.
+* [Etsy Ranking Funnel: Thumbnails and Listing Fixes](etsy-ranking-funnel-and-pro-tips.md) - The Etsy ranking funnel from impression to review: strong thumbnails, fixing a weak listing, customer service, and the 30-listing checkpoint.
+* [Etsy Growth Strategy: eHunt, Ads and Expansion](etsy-pro-strategy-to-grow-fast.md) - Grow Etsy sales fast: diagnose weak listings, research products with eHunt, test Etsy Ads, and expand with the right policy checks for multiple shops.

@@ -5,11 +5,11 @@ description: "Where to start writing SEO content: intent-first page structure, h
 status: stable
 order: 11.98
 added: 2026-12-08T09:00:00Z
-generated: { by: human:ahmedraza, at: 2026-12-08T09:00:00Z }
+generated: { by: human:ahmedraza, at: 2026-12-08T11:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-08T09:00:00Z }
+  approval: { by: human:ahmedraza, at: 2026-12-08T11:00:00Z }
 ---
 
 This module covers writing the content itself, once niche and keyword
@@ -19,19 +19,22 @@ search intent and ranks.
 ## Writing fundamentals
 
 Start here, in order: an answer-first intro built from one keyword group
-(Session 1), choosing SERP competitors and building a full heading
-hierarchy (Session 2), ranking signals and word count (Session 3), and
-meta titles, internal linking and FAQs (Session 4). Two companion guides
-round this out: structuring an article's HTML headings around competitor
-heading analysis, and a complete walkthrough of SEO content structure,
-formatting and copywriting.
-
-See [Writing fundamentals](writing-fundamentals/) for all of it.
+([Session 1](content-writing-session-1-intent-intro-and-structure.md)),
+choosing SERP competitors and building a full heading hierarchy
+([Session 2](content-writing-session-2-expand-and-summarize.md)), ranking
+signals and word count
+([Session 3](content-writing-session-3-ranking-signals-and-keyword-placement.md)),
+and meta titles, internal linking and FAQs
+([Session 4](content-writing-session-4-meta-links-faqs-and-ai.md)). Two
+companion guides round this out:
+[structuring an article's HTML headings](article-writing-and-seo-structure.md)
+around competitor heading analysis, and a
+[complete walkthrough of SEO content structure, formatting and copywriting](seo-content-writing-guide.md).
 
 ## Advanced content techniques
 
-Once the fundamentals are in place: extracting NLP entities from
-competitor articles to weave into your own writing, and the workflow for
-researching and grouping non-English keywords correctly.
-
-See [Advanced content techniques](advanced-content-techniques/).
+Once the fundamentals are in place:
+[extracting NLP entities from competitor articles](nlp-entity-extraction-for-content.md)
+to weave into your own writing, and the
+[workflow for researching and grouping non-English keywords](multilingual-keyword-and-content-workflow.md)
+correctly.

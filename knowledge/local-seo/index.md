@@ -5,5 +5,11 @@
 * [Local SEO keyword research: variations and gap analysis](local-seo-keyword-research-and-gap-analysis.md) - Local SEO keyword research: build keyword variations, mine competitor SERPs, and run a Semrush Keyword Gap Analysis for untapped keywords.
 * [Local SEO keyword distribution: avoiding cannibalization](local-seo-keyword-distribution-and-on-page-placement.md) - Local SEO keyword distribution: avoid cannibalization, use HARPA AI to extract keywords, and place primary/secondary/tertiary keywords on-page.
 * [Local SEO on-page: entities, NAP and site structure](local-seo-on-page-entities-nap-and-site-structure.md) - Sir Khurram Malik's Local SEO on-page class: keyword placement, semantic entities, NAP consistency, authority pages, internal linking and location pages.
-* [Website and content](website-and-content/)
-* [Off page growth and clients](off-page-growth-and-clients/)
+* [AEO, GEO and AI Overview ranking: 13 AI ranking signals](aeo-geo-voice-search-and-ai-overview-ranking.md) - Rank content for AEO, GEO and AI Overviews: where Google Assistant gets its answers, and the 13 AI ranking signals not to miss.
+* [Programmatic rank and rent SEO: the full workflow](programmatic-rank-and-rent-seo.md) - Programmatic rank and rent SEO: city and payout criteria, why micro niches beat broad ones, and the 20-step workflow.
+* [AI website creation: the 16-step workflow (Claude Code)](ai-website-creation-workflow.md) - Build a hyper-local rank and rent website in 16 steps with WordPress, Kadence, Rank Math and Claude Code, prompts included.
+* [Local SEO content writing: entities, EEAT and AI words](local-seo-content-writing.md) - Write Local SEO content: avoid AI-sounding words, extract semantic entities, and build EEAT the YouTube way, with AEO/GEO questions.
+* [Local SEO citations and social signals (Part 2)](off-page-citations-and-social-signals.md) - Local business citations, citation types, and three ways to find them, plus why nofollow links and brand mentions still count.
+* [Off-page SEO basics: the 9 link-building precautions](off-page-basics-and-link-building-precautions.md) - The 9 link-building precautions for safe off-page SEO: spam score, bad neighborhoods, link farms, OBL and anchor text shares.
+* [Sales psychology for client hunting: sell results, not SEO](sales-psychology-client-hunting.md) - Sell business outcomes and emotions, not SEO features: what local businesses actually want, client language, and honest FOMO.
+* [AI for Local SEO: GMB reviews, GSC data, keyword gaps](ai-enhancement-competitor-and-gsc-optimization.md) - Use AI (ChatGPT, Claude) to analyze competitor GMB reviews, Google Search Console data, and SEMrush keyword gaps, with exact prompts.
