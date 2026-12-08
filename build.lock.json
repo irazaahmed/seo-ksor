@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:4c7f42590ce308a1a83badddfa92b9446ff31ee3918ff01ae318548e2ef1861c",
+  "build_id": "sha256:fbf3906b64885385802cf1c68367ce2a803f379318d47778f943274afad61ab1",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "9ebbaaeba5e9953efbe329114cc4d30bedcc4330",
+  "source_commit": "c9a3d116973b04d57b6ae7468becb392f8604962",
   "dirty": true,
-  "as_of": "2026-12-08T06:22:43.045Z",
+  "as_of": "2026-12-08T07:03:28.579Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -479,6 +479,17 @@
     {
       "path": "local-seo/local-seo-on-page-entities-nap-and-site-structure.md",
       "sha256": "6a69d8739c3d024c4fb49c57847dbe6ba7abbc40bccc7a3307e4cd8db5eb4e7d",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "local-seo/local-seo-on-page-multilocation-geo-tagging-and-design.md",
+      "sha256": "2e5a8eeac6a8b82f58ee9639a00bb3fa2852ea249d896204fe9c5ea81746324d",
       "status": "stable",
       "audience": [
         "public"
@@ -1636,7 +1647,7 @@
     },
     {
       "path": "local-seo/index.md",
-      "sha256": "025f846b4a52c27cc80dff2f5f83208cf5a04e4db5fb229f4f4330abd0f63b96"
+      "sha256": "0870d29cc728ff7d32c96dd87483bdc9285f4cfb10e0eb80c9973d17a44303af"
     },
     {
       "path": "niche-research/index.md",
@@ -1678,8 +1689,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "c56afe96f3779adb97eb894a49d0ba1a1a127c3a6d7cf325b46591d414d05a61",
-      "files": 206
+      "sha256": "218655721dec7b2e2e709b2b0c0bbee7fb89086a70741d8badd2d34d5c68562e",
+      "files": 207
     }
   ]
 }
