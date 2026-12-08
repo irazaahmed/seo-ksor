@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:262d8af632cde1f58554cab742b715b02f711cc41e07f4aa4ee704c8e17b1748",
+  "build_id": "sha256:bf738b5ae019fe51bcfb290a054ab9998b2612fac8b670204af1e737d3f7a94a",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "eac57a85237e7fa372bd717f707a036acd463bba",
+  "source_commit": "48176bc0b1731883dc47e6dbf60e67ac725aeddf",
   "dirty": true,
-  "as_of": "2026-12-07T19:12:51.710Z",
+  "as_of": "2026-12-08T02:11:21.964Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -424,6 +424,17 @@
     {
       "path": "local-seo/local-seo-keyword-research-and-gap-analysis.md",
       "sha256": "3d5809b014d608faadb7f4bb8c0facc086b6bf0c590209079d9a876571d99213",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "local-seo/local-seo-on-page-entities-nap-and-site-structure.md",
+      "sha256": "6a69d8739c3d024c4fb49c57847dbe6ba7abbc40bccc7a3307e4cd8db5eb4e7d",
       "status": "stable",
       "audience": [
         "public"
@@ -1645,7 +1656,7 @@
     },
     {
       "path": "local-seo/index.md",
-      "sha256": "1ba194c3df9440127ea5926fea7747e184d4f7b3080e089cdef0489afe09fd0b"
+      "sha256": "c9830e3807883dcf22492c8f5adb054002efb75756af84a081348effdac24ac6"
     },
     {
       "path": "local-seo/off-page-growth-and-clients/index.md",
@@ -1743,8 +1754,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "431b12473e556510b3e9c1b674b455598a3316dcf1728e32c6b3e98954b28c4a",
-      "files": 224
+      "sha256": "2f72e8d70ac926ef1488e5cb4b515aa59bfe17aa3400ab703ea5a64ef4dc9059",
+      "files": 225
     }
   ]
 }
