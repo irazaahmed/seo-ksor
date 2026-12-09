@@ -5,11 +5,11 @@ description: "Step-by-step guide to install WordPress on Hostinger, activate the
 status: stable
 order: 17.1
 added: 2026-12-07T10:00:00Z
-generated: { by: human:ahmedraza, at: 2026-12-07T10:00:00Z }
+generated: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-07T10:00:00Z }
+  approval: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 sources:
   - id: wordpress-hostinger-abid
     title: "WordPress module: Installation and theme setup"
@@ -83,3 +83,7 @@ offers.[^wordpress-hostinger-abid]
 [^wordpress-hostinger-abid]: WordPress module: Installation and theme
     setup, taught by Sir Abid Rehman Banga, supplied by the record's owner
     on 2026-12-07.
+
+## Class infographic
+
+![Infographic: Installing WordPress on Hostinger and setting up the Kadence theme](wordpress-installation-hostinger-and-kadence-setup-infographic.webp)

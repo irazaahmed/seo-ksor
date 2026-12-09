@@ -1,0 +1,36 @@
+[
+{"out":"knowledge/wordpress/wordpress-installation-hostinger-and-kadence-setup-infographic.webp","kicker":"WordPress · Sir Abid Rehman Banga","title":"Install Clean, Theme Clean","subtitle":"Hostinger to Kadence, before you touch a single page",
+"sections":[
+{"type":"stats","items":[{"value":"30 to 40%","label":"of websites still run on WordPress"}]},
+{"type":"steps","heading":"Installing on Hostinger","cols":2,"items":[{"title":"hPanel → Websites → WordPress"},{"title":"Select country, Build from scratch"},{"title":"Open WordPress Admin"},{"title":"Delete all temporary data"}]},
+{"type":"cards","heading":"Theme setup","cols":3,"items":[
+{"icon":"layout","title":"Kadence theme","text":"Works in every niche"},
+{"icon":"key","title":"Premium API key","text":"Unlocks all Pro features"},
+{"icon":"grid","title":"Kadence Blocks Pro","text":"The page builder"}]},
+{"type":"note","text":"All layout works on rows and columns. Every block splits into General (layout) and Design (colors) settings. Set the width; the height adjusts on its own."}
+]},
+
+{"out":"knowledge/adsense/adsense-application-and-payout-guide-infographic.webp","kicker":"AdSense Guide","title":"Apply Clean, Get Paid On Schedule","subtitle":"One email, one matching country, one PIN",
+"sections":[
+{"type":"stats","items":[{"value":"68%","label":"of ad revenue goes to the publisher"}]},
+{"type":"steps","heading":"Before you apply","cols":2,"items":[{"title":"Use a dedicated email","text":"Never your personal one"},{"title":"Wait for 100 days + 100 users/day"},{"title":"Match the country to your ID, address, bank"},{"title":"Use your real name and address"}]},
+{"type":"compare","heading":"Two separate approvals","columns":[
+{"title":"Account approval","icon":"user-check","tone":"sage","text":"Can be rejected before the site is even checked"},
+{"title":"Website approval","icon":"globe","tone":"blue","text":"Only reached once the account is approved"}]},
+{"type":"table","heading":"Payouts","columns":["Item","Detail"],"rows":[["Minimum payout","$100"],["Schedule","21st of the following month"],["PIN step","$10 verification before payments release"],["Freelancer account","Dollars, lower tax deduction"]]}
+]},
+
+{"out":"knowledge/rank-n-rent/rank-n-rent-overview-infographic.webp","kicker":"Rank n Rent · Overview · Sir Khurram Malik","title":"One Service, One Location, Rent the Calls","subtitle":"Build the site, rank it, sell what it generates",
+"sections":[
+{"type":"callout","icon":"phone-call","quote":"Rank n Rent.","text":"Rank a niche site, then sell its calls to a real competitor in that niche."},
+{"type":"stats","items":[{"value":"$200 to $300","label":"a realistic monthly target, to start"}]},
+{"type":"cards","heading":"The basics","cols":3,"items":[
+{"icon":"search","title":"OfferVault","text":"Where niches are researched"},
+{"icon":"video-off","title":"No GMB","text":"Its verification needs a video"},
+{"icon":"map-pin","title":"1 service = 1 location","text":"The starting target"}]},
+{"type":"cards","heading":"Call tracking and NAP","cols":2,"items":[
+{"icon":"phone","title":"SignalWire or Twilio","text":"For call tracking"},
+{"icon":"alert-triangle","title":"NAP still matters","text":"A foreign number won't rank locally"}]},
+{"type":"chips","heading":"PPC networks","items":["LeadSmart","DoPPCall","Call forwarding to the buyer"]}
+]}
+]

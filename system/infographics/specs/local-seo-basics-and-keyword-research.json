@@ -1,0 +1,25 @@
+[
+{"out":"knowledge/local-seo/local-seo-basics-pillars-site-structure-and-serp-infographic.webp","kicker":"Local SEO · Basics Overview · Sir Khurram Malik","title":"Brand One Location, For One Audience","subtitle":"The PPR formula behind every Local SEO win",
+"sections":[
+{"type":"cards","heading":"Business types","cols":3,"items":[
+{"icon":"wrench","title":"Service based","text":"Plumber, electrician, towing, cleaning"},
+{"icon":"store","title":"Product based","text":"Gift stores, pharmacies, cosmetics"},
+{"icon":"building","title":"Hybrid","text":"Doctors, restaurants, dentists"}]},
+{"type":"cards","heading":"Monetization models","cols":3,"items":[
+{"icon":"users","title":"Client services","text":"Easy to get, well paid"},
+{"icon":"phone-call","title":"Pay per call / lead gen","text":"Sell calls to a real provider"},
+{"icon":"repeat","title":"Rank and Rent","text":"Build, rank, rent to a competitor"}]},
+{"type":"callout","icon":"crosshair","quote":"Prominence, Proximity, Relevance.","text":"Brand the business at a specific location, for its targeted audience."},
+{"type":"chips","heading":"Typical site structure","items":["Home","Services","Locations","About Us","Contact Us","More: privacy, terms, disclaimer"]},
+{"type":"steps","heading":"Where Local SEO shows up in the SERP","cols":2,"items":[{"title":"1. Google Guaranteed"},{"title":"2. Sponsored"},{"title":"3. Local Pack (GMB)"},{"title":"4. Organic"}]}
+]},
+
+{"out":"knowledge/local-seo/local-seo-keyword-research-and-gap-analysis-infographic.webp","kicker":"Local SEO · Keyword Research · Sir Khurram Malik","title":"Rank the City First","subtitle":"Build keyword variations before you touch a tool",
+"sections":[
+{"type":"flow","heading":"The five steps","items":[{"icon":"shuffle","title":"Variation"},{"icon":"file-text","title":"Content"},{"icon":"search","title":"SERP"},{"icon":"wrench","title":"Tools"},{"icon":"layers","title":"Gap analysis"}]},
+{"type":"chips","heading":"Variations of one keyword","items":["Dentist Las Vegas","Dentist in Las Vegas","Las Vegas Dentist","Best Dentist in Las Vegas","Top Dentist in Las Vegas"]},
+{"type":"callout","icon":"crosshair","quote":"Same volume, same intent, same SERP.","text":"Google treats that whole set of variations as a single keyword."},
+{"type":"steps","heading":"Keyword Gap Analysis in Semrush","cols":2,"items":[{"title":"Domain Overview","text":"Enter the client's site"},{"title":"Keyword Gap","text":"Add top competitors"},{"title":"Compare","text":"Use exact URLs for ranking pages"},{"title":"Target the untapped","text":"Easy wins nobody is chasing"}]},
+{"type":"note","text":"Never pull keywords site to site: a competitor's service the client does not offer is not the client's keyword."}
+]}
+]

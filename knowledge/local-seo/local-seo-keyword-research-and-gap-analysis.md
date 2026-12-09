@@ -5,11 +5,11 @@ description: "Local SEO keyword research: build keyword variations, mine competi
 status: stable
 order: 36.04
 added: 2026-12-06T10:05:00Z
-generated: { by: human:ahmedraza, at: 2026-12-06T10:05:00Z }
+generated: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-06T10:05:00Z }
+  approval: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 sources:
   - id: local-seo-keyword-research-khurram
     title: "Local SEO module: Local SEO Keywords Research"
@@ -108,3 +108,7 @@ keywords, go into off-page SEO.[^local-seo-keyword-research-khurram]
 [^local-seo-keyword-research-khurram]: Local SEO module: Local SEO Keyword
     Research, taught by Sir Khurram Malik, supplied by the record's owner
     on 2026-12-06.
+
+## Class infographic
+
+![Infographic: Local SEO keyword research, the five-step process and Semrush keyword gap analysis](local-seo-keyword-research-and-gap-analysis-infographic.webp)

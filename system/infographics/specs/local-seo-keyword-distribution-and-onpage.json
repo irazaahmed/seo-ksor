@@ -1,0 +1,15 @@
+[
+{"out":"knowledge/local-seo/local-seo-keyword-distribution-and-on-page-placement-infographic.webp","kicker":"Local SEO · Keyword Distribution · Sir Khurram Malik","title":"One Keyword Per Page, Or They Fight Each Other","subtitle":"Keyword cannibalization, solved with HARPA AI and placement rules",
+"sections":[
+{"type":"callout","icon":"alert-triangle","quote":"Keyword cannibalization.","text":"Reuse a page's main keyword on another page, and Google can't tell which one to rank."},
+{"type":"steps","heading":"Extracting keywords with HARPA AI","cols":2,"items":[{"title":"Search your keyword"},{"title":"Run HARPA AI on competitor pages"},{"title":"Run it on competitor sitemaps too"},{"title":"Check volume in KWseverywhere"}]},
+{"type":"table","heading":"The four keyword tiers","columns":["Tier","Defined by"],"rows":[["Primary","Highest search volume"],["Secondary","Next highest"],["Tertiary","Next after that"],["Related","Used in off-page SEO, not content"]]},
+{"type":"rows","heading":"Where each tier goes","columns":["Element","Keyword used"],"items":[
+{"icon":"type","title":"SEO title","cells":["Top 2 keywords, for CTR"]},
+{"icon":"file-text","title":"Meta description","cells":["Variation of Primary + Secondary"]},
+{"icon":"heading-1","title":"H1","cells":["3rd variation of Primary"]},
+{"icon":"heading-2","title":"H2","cells":["Secondary, once"]},
+{"icon":"heading-3","title":"H3","cells":["Tertiary, in the heading only"]}]},
+{"type":"stats","heading":"Inside the content body","items":[{"value":"3x","label":"Primary keyword"},{"value":"2x","label":"Secondary keyword"},{"value":"0.5%","label":"Maximum keyword density"}]}
+]}
+]

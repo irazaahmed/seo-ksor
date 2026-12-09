@@ -5,11 +5,11 @@ description: "Sir Khurram Malik's Local SEO on-page class: keyword placement, se
 status: stable
 order: 36.08
 added: 2026-12-08T10:00:00Z
-generated: { by: human:ahmedraza, at: 2026-12-08T10:00:00Z }
+generated: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-08T10:00:00Z }
+  approval: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 sources:
   - id: local-seo-onpage-khurram
     title: "Local SEO module: Local SEO On-page"
@@ -127,3 +127,7 @@ page.[^local-seo-onpage-khurram]
 
 [^local-seo-onpage-khurram]: Local SEO module: Local SEO On-page, taught
     by Sir Khurram Malik, supplied by the record's owner on 2026-12-08.
+
+## Class infographic
+
+![Infographic: Local SEO on-page, semantic entities, NAP consistency and the site structure a local business needs](local-seo-on-page-entities-nap-and-site-structure-infographic.webp)

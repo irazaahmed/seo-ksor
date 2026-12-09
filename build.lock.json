@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:bd28045b78f7e4b0b48c3676be5c54c9e8451a8d13cffcd7ec7ef515f8c3a085",
+  "build_id": "sha256:d1e03ec93eb8e291eda85bad0ba040d35216be4ef0dca03131f335e8dbb4a398",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "df136ac72e825e887c9cfa559eb33da971c16543",
+  "source_commit": "eb036358d74599ab7b994da5fce2b80cd7b55839",
   "dirty": true,
-  "as_of": "2026-12-09T14:03:13.958Z",
+  "as_of": "2026-12-09T14:27:01.357Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -27,7 +27,7 @@
   "documents": [
     {
       "path": "adsense/adsense-application-and-payout-guide.md",
-      "sha256": "38ddbfb8df03acf7c391d39a361dfeeb6cce73e377a93b1a155512d41132c16e",
+      "sha256": "ecc125717874eff6536906cd185b609a035e91beff7828f7a8362c7b499a8132",
       "status": "stable",
       "audience": [
         "public"
@@ -247,7 +247,7 @@
     },
     {
       "path": "infographics.md",
-      "sha256": "a805d7c5ea3fdb90a64fcd792048564663ccf5c22010fd9daf3d780674862419",
+      "sha256": "147fc77a0fb4203e18cc321b207253bb603fb0d54cf7e934b1c76ca70d5d08ef",
       "status": "stable",
       "audience": [
         "public"
@@ -423,7 +423,7 @@
     },
     {
       "path": "local-seo/local-seo-basics-pillars-site-structure-and-serp.md",
-      "sha256": "f50c33c64cf6dba653b7c0e5fad2de19978baf9fd392e39cdd8354dc071bc987",
+      "sha256": "5453e1956c3cd258aa3f3095585e82f2675ca793ee7ee994db5126e3698a2a6f",
       "status": "stable",
       "audience": [
         "public"
@@ -434,7 +434,7 @@
     },
     {
       "path": "local-seo/local-seo-content-planning-competitor-outline-and-ai.md",
-      "sha256": "1b674513dbfd3d22e12994c159dadcd64d463f68779cefc82fb1458d19dc2005",
+      "sha256": "a9c5b8fd9feae0f6a2c353b8607077944b737adac3c99d7ebb2b4140921b2384",
       "status": "stable",
       "audience": [
         "public"
@@ -456,7 +456,7 @@
     },
     {
       "path": "local-seo/local-seo-content-writing-ai-outline-workflow.md",
-      "sha256": "a914e8de99391d3b70cf9bdc475313019bb223a4fa7d2df10a10fdb5c7fab28d",
+      "sha256": "1ed6fcf1d447c874710112dbd72535a5499bd539123fbe9a75f7ab633a196b02",
       "status": "stable",
       "audience": [
         "public"
@@ -478,7 +478,7 @@
     },
     {
       "path": "local-seo/local-seo-keyword-distribution-and-on-page-placement.md",
-      "sha256": "654ec5876054418e3f1e14375bb6458175e4b141791305a7eab065bce55dd0d5",
+      "sha256": "81de29c3e0bd4be97e3bc35202097024602aa54742abd8f59a563650634dccc8",
       "status": "stable",
       "audience": [
         "public"
@@ -489,7 +489,7 @@
     },
     {
       "path": "local-seo/local-seo-keyword-research-and-gap-analysis.md",
-      "sha256": "3d5809b014d608faadb7f4bb8c0facc086b6bf0c590209079d9a876571d99213",
+      "sha256": "05476322fe9cbbaf965e21f4cc6a769986a7d9179894a82664bb3422425dc26e",
       "status": "stable",
       "audience": [
         "public"
@@ -500,7 +500,7 @@
     },
     {
       "path": "local-seo/local-seo-on-page-entities-nap-and-site-structure.md",
-      "sha256": "6a69d8739c3d024c4fb49c57847dbe6ba7abbc40bccc7a3307e4cd8db5eb4e7d",
+      "sha256": "7c06d591770655259730206cd488bd47ecd00cd432b1a30f5c28c3895a8e654a",
       "status": "stable",
       "audience": [
         "public"
@@ -511,7 +511,7 @@
     },
     {
       "path": "local-seo/local-seo-on-page-multilocation-geo-tagging-and-design.md",
-      "sha256": "2e5a8eeac6a8b82f58ee9639a00bb3fa2852ea249d896204fe9c5ea81746324d",
+      "sha256": "453d8bd782845521afa4cc7c6bf5022d615047ea166ae8c9ef545738d7696ee7",
       "status": "stable",
       "audience": [
         "public"
@@ -522,7 +522,7 @@
     },
     {
       "path": "local-seo/local-seo-schema-local-business-markup.md",
-      "sha256": "e54b1865726d19ea11a5bab2b843a9a6eb1c81e5692d5683b198e5babf95a492",
+      "sha256": "11a8bcfb06b01562c844555c9ff768ef63455c0b669a1b83c6a42771157546b4",
       "status": "stable",
       "audience": [
         "public"
@@ -1303,7 +1303,7 @@
     },
     {
       "path": "rank-n-rent/rank-n-rent-overview.md",
-      "sha256": "3933ac6048f928ec0f5636e67cf567fb484586571521e51d4ae74543405e77b0",
+      "sha256": "5a09687d3f787094d2e6950e796778ba46e909a08b3d09b580f6af53d313c174",
       "status": "stable",
       "audience": [
         "public"
@@ -1347,7 +1347,7 @@
     },
     {
       "path": "wordpress/wordpress-installation-hostinger-and-kadence-setup.md",
-      "sha256": "51f2188205c8ee47c6b27ab7824b35bb31abd873d6c7c0d4d599cb54ec383860",
+      "sha256": "2a4c4a201e43c9b29b2156a72bb7a19105d902f78c980ea20b34951eebc5074b",
       "status": "stable",
       "audience": [
         "public"
@@ -1375,6 +1375,10 @@
     }
   ],
   "assets": [
+    {
+      "path": "adsense/adsense-application-and-payout-guide-infographic.webp",
+      "sha256": "7c118ca69fb7afce29b77ea83a02b7d5dbc90556f01781624187a64f8cfd6927"
+    },
     {
       "path": "ai-agents/ai-agents-vocabulary-infographic.webp",
       "sha256": "69a0538de5d3381fd425e3d63689775c8f6c77a8ff3caaa4fd6289363dde07e4"
@@ -1478,6 +1482,38 @@
     {
       "path": "keyword-research-and-content-planning/keyword-coverage-other-languages-class-5-infographic.webp",
       "sha256": "3370b7995973c69b7206cfb4d437ab46dbe3b575a0bc4c5ebe4ecfd272a41935"
+    },
+    {
+      "path": "local-seo/local-seo-basics-pillars-site-structure-and-serp-infographic.webp",
+      "sha256": "285c12d067a2e19bc19bb241edf8bdf00876c8fccac853d5965e7a90a157de81"
+    },
+    {
+      "path": "local-seo/local-seo-content-planning-competitor-outline-and-ai-infographic.webp",
+      "sha256": "05f7dd84f46f84770181fd3f7087b83cefe73ee69d7818dc15f8d9de434b44dd"
+    },
+    {
+      "path": "local-seo/local-seo-content-writing-ai-outline-workflow-infographic.webp",
+      "sha256": "6693f72684f9e228a3832d963188934b6f6570ef186ab6d8f328dfcbf42b5060"
+    },
+    {
+      "path": "local-seo/local-seo-keyword-distribution-and-on-page-placement-infographic.webp",
+      "sha256": "4dd39a2896302e02c48f10b3db6bf7f851387d3c7484654b2ac2fae867e80294"
+    },
+    {
+      "path": "local-seo/local-seo-keyword-research-and-gap-analysis-infographic.webp",
+      "sha256": "fffcb3c9101f3a40f033066012210fb25b6cff7745fe6638389e0f6934d1023d"
+    },
+    {
+      "path": "local-seo/local-seo-on-page-entities-nap-and-site-structure-infographic.webp",
+      "sha256": "c915cc38dd68d94075fe0c13092c350fb29dffe24241bd684c5c775284f98b42"
+    },
+    {
+      "path": "local-seo/local-seo-on-page-multilocation-geo-tagging-and-design-infographic.webp",
+      "sha256": "8001a802a8388ff5a6e8c8523c77a16d3afb200266fa3f1b7356088cbc24e751"
+    },
+    {
+      "path": "local-seo/local-seo-schema-local-business-markup-infographic.webp",
+      "sha256": "e6b932eec0758ba4403c292178f7f75d9aa303273fcc32a03cc9be013d23ea49"
     },
     {
       "path": "niche-research/apk-niche-research-infographic.webp",
@@ -1656,12 +1692,20 @@
       "sha256": "711f3106f5dbe0376053421795235b41bb099625bd29faa5c50ce8cec0c383f9"
     },
     {
+      "path": "rank-n-rent/rank-n-rent-overview-infographic.webp",
+      "sha256": "a54a084de4cef4eb2a1cf6661cb54cddc23612d16bbd8b109fc79be9ee5cd4dc"
+    },
+    {
       "path": "site-launch/hosting-domain-and-deployment-part-1-infographic.webp",
       "sha256": "ffd6928514dd2b237bf7f022d0ab1a214a3bb8dca0b5837585da20e6358286fb"
     },
     {
       "path": "site-launch/hosting-domain-and-deployment-part-2-infographic.webp",
       "sha256": "00bf6e6f2b688a7578b86ca35a03142e54b738e3d30036f815a2db07e06c50c1"
+    },
+    {
+      "path": "wordpress/wordpress-installation-hostinger-and-kadence-setup-infographic.webp",
+      "sha256": "ba23f922cd26891decafd6458cc6179ea1b3b4cb42ca8fb65d91ec26a3f40a85"
     }
   ],
   "indexes": [
@@ -1683,7 +1727,7 @@
     },
     {
       "path": "index.md",
-      "sha256": "90a00cf8f87d1b3226b4a8d731a62503d60636a7153abfd1fbf4d3ea52bba50e"
+      "sha256": "7f885c90b0073f1e3daef3341cf81c5f8ef575999b8f1ffb1256f61524c316b7"
     },
     {
       "path": "keyword-research-and-content-planning/index.md",
@@ -1737,8 +1781,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "eda0b9cf3f95334fa99314a8d8f67ad341b79f151c24b42fa4f7dd85f79a64e4",
-      "files": 212
+      "sha256": "4c22431eb8cdc8eb4b341dcf9c56f53cec9f8f5459ce10b7d746d535cb968549",
+      "files": 223
     }
   ]
 }

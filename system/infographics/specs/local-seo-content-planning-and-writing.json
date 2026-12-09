@@ -1,0 +1,26 @@
+[
+{"out":"knowledge/local-seo/local-seo-content-planning-competitor-outline-and-ai-infographic.webp","kicker":"Local SEO · Content Planning · Sir Khurram Malik","title":"Build an Outline Better Than Theirs","subtitle":"The cost of retrieval is why Google wants one answer, not ten searches",
+"sections":[
+{"type":"callout","icon":"dollar-sign","quote":"Cost of retrieval.","text":"Every repeat search costs Google again, so it rewards the site that answers everything in one visit."},
+{"type":"steps","heading":"Building the outline","cols":2,"items":[{"title":"Pull keywords from the SERP"},{"title":"Pull top 5 to 7 competitor headings"},{"title":"Combine and build better than all of them"}]},
+{"type":"chips","heading":"Headings a strong page includes","items":["Main value proposition","Areas we serve","Case studies","Awards","Testimonials","FAQs","Our process","Pricing","Comparison with competitors"]},
+{"type":"cards","heading":"Train the AI first","cols":3,"items":[
+{"icon":"crosshair","title":"Primary keyword"},
+{"icon":"users","title":"Target audience"},
+{"icon":"message-square","title":"Local tone"}]}
+]},
+
+{"out":"knowledge/local-seo/local-seo-content-writing-ai-outline-workflow-infographic.webp","kicker":"Local SEO · Content Writing · Sir Khurram Malik","title":"Train the AI Before It Writes a Word","subtitle":"Banned AI words, competitor weaknesses, then section by section",
+"sections":[
+{"type":"steps","heading":"The workflow","cols":2,"items":[{"title":"Pull competitor headings"},{"title":"Collect the AI's own giveaway words"},{"title":"Give keyword, audience, tone, competitors"},{"title":"Build the outline, then check it yourself"},{"title":"Write section by section"},{"title":"Never the whole outline at once"}]},
+{"type":"chips","heading":"Where to pull FAQs from","items":["Google SERP","Answer the Public","Answer Socrates","Quora","Reddit"]},
+{"type":"cards","heading":"Writing rules","cols":3,"items":[
+{"icon":"crosshair","title":"User intent first"},
+{"icon":"percent","title":"Density under 0.4%"},
+{"icon":"ruler","title":"Sentences under 20 words"},
+{"icon":"book-open","title":"8th-grade reading level"},
+{"icon":"ban","title":"No fluff, dashes, emojis"},
+{"icon":"user-check","title":"100% human-first"}]},
+{"type":"callout","icon":"target","quote":"Rank #1, win AI Overviews, stay human.","text":"Beat every organic competitor, rank in AI Overview/GEO/AEO, and keep it zero-AI-voice."}
+]}
+]

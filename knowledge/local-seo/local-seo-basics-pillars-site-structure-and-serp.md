@@ -5,11 +5,11 @@ description: "Local SEO basics: business types, monetization models, the PPR pil
 status: stable
 order: 36.02
 added: 2026-12-06T10:00:00Z
-generated: { by: human:ahmedraza, at: 2026-12-06T10:00:00Z }
+generated: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-06T10:00:00Z }
+  approval: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 sources:
   - id: local-seo-basics-khurram
     title: "Local SEO module: Basics Overview"
@@ -153,3 +153,7 @@ From top to bottom:[^local-seo-basics-khurram]
 
 [^local-seo-basics-khurram]: Local SEO module: Basics Overview, taught by
     Sir Khurram Malik, supplied by the record's owner on 2026-12-06.
+
+## Class infographic
+
+![Infographic: Local SEO basics, the PPR pillars, site structure and where Local SEO appears in the SERP](local-seo-basics-pillars-site-structure-and-serp-infographic.webp)

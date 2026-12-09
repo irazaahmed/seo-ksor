@@ -1,0 +1,25 @@
+[
+{"out":"knowledge/local-seo/local-seo-on-page-entities-nap-and-site-structure-infographic.webp","kicker":"Local SEO · On-page · Sir Khurram Malik","title":"NAP Is Your Strongest Relevance Signal","subtitle":"Entities, consistency and the pages every site needs",
+"sections":[
+{"type":"callout","icon":"brain","quote":"Semantic entities.","text":"What tells Google whether \"Apple\" means the company or the fruit."},
+{"type":"cards","heading":"NAP: Name, Address, Phone","cols":3,"items":[
+{"icon":"badge-check","title":"Name","text":"Identical everywhere: GMB, citations"},
+{"icon":"map-pin","title":"Address","text":"One format, used consistently"},
+{"icon":"phone","title":"Phone","text":"Correct area code, every time"}]},
+{"type":"chips","heading":"Authority pages every site needs","items":["About Us","Contact Us","Team","Privacy Policy","Terms of Use","Disclaimer","Feedback","FAQs","Testimonials","Guarantee page"]},
+{"type":"cards","heading":"Structure signals","cols":3,"items":[
+{"icon":"link","title":"Internal links","text":"Never reuse another page's main keyword as anchor"},
+{"icon":"network","title":"Click depth","text":"Closer to home ranks faster"},
+{"icon":"map","title":"Location pages","text":"One per non-primary location"}]}
+]},
+
+{"out":"knowledge/local-seo/local-seo-on-page-multilocation-geo-tagging-and-design-infographic.webp","kicker":"Local SEO · Multi-location & Design · Sir Khurram Malik","title":"One Page Per Location, Not Per Service","subtitle":"6 services x 6 locations is 6 pages, never 36",
+"sections":[
+{"type":"compare","heading":"Structuring multi-location pages","columns":[
+{"title":"Wrong","icon":"x","tone":"terra","items":["36 separate service x location pages","Thin, duplicated content"]},
+{"title":"Right","icon":"check","tone":"sage","items":["6 location pages, one per city","Every service covered on each"]}]},
+{"type":"steps","heading":"Ordering services on a location page","cols":2,"items":[{"title":"H1: highest-volume service","text":"250 to 300 words"},{"title":"H2: next service","text":"About 200 words each"},{"title":"SEO title","text":"Combine the top 2 services"},{"title":"Keep every page's content different"}]},
+{"type":"table","heading":"Keyword modifier types","columns":["Type","Example"],"rows":[["Location","Dentist Las Vegas"],["Service","Dental implants Las Vegas"],["Intent","Best, trusted, affordable"],["Urgency","24/7, same day, emergency"],["Problem","Toothache, bleeding gums"],["Audience","Kids, seniors, veterans"]]},
+{"type":"note","text":"Geo-tag every GMB image with the business's own coordinates. Longitude is always negative."}
+]}
+]

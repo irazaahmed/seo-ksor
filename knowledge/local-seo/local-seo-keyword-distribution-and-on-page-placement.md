@@ -5,11 +5,11 @@ description: "Local SEO keyword distribution: avoid cannibalization, use HARPA A
 status: stable
 order: 36.06
 added: 2026-12-07T11:00:00Z
-generated: { by: human:ahmedraza, at: 2026-12-07T11:00:00Z }
+generated: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-07T11:00:00Z }
+  approval: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 sources:
   - id: local-seo-keyword-distribution-khurram
     title: "Local SEO module: Keyword Distribution"
@@ -126,3 +126,7 @@ of 10**.[^local-seo-keyword-distribution-khurram]
 [^local-seo-keyword-distribution-khurram]: Local SEO module: Keyword
     Distribution, taught by Sir Khurram Malik, supplied by the record's
     owner on 2026-12-07.
+
+## Class infographic
+
+![Infographic: Local SEO keyword distribution, keyword cannibalization and on-page keyword placement](local-seo-keyword-distribution-and-on-page-placement-infographic.webp)

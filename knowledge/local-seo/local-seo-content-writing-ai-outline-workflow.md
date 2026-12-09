@@ -5,11 +5,11 @@ description: "Sir Khurram Malik's Local SEO class: training AI on banned AI-word
 status: stable
 order: 36.097
 added: 2026-12-09T10:30:00Z
-generated: { by: human:ahmedraza, at: 2026-12-09T10:30:00Z }
+generated: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-09T10:30:00Z }
+  approval: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 sources:
   - id: local-seo-content-writing-ai-khurram
     title: "Local SEO module: Local SEO Content Writing"
@@ -152,3 +152,7 @@ research behind it.[^local-seo-content-writing-ai-khurram]
 [^local-seo-content-writing-ai-khurram]: Local SEO module: Local SEO
     Content Writing, taught by Sir Khurram Malik, supplied by the
     record's owner on 2026-12-09.
+
+## Class infographic
+
+![Infographic: Local SEO content writing, training AI on banned words and tone, and the human-first writing rules](local-seo-content-writing-ai-outline-workflow-infographic.webp)

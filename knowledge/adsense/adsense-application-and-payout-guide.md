@@ -5,11 +5,11 @@ description: "How to apply for Google AdSense correctly, verify your PIN, and ge
 status: stable
 order: 29.5
 added: 2026-12-07T12:00:00Z
-generated: { by: human:ahmedraza, at: 2026-12-07T12:00:00Z }
+generated: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-07T12:00:00Z }
+  approval: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 ---
 
 *This chapter records the AdSense Guide module.*
@@ -73,3 +73,7 @@ start releasing once this verification is complete.
 A single AdSense account can technically hold multiple sites, but the
 recommendation is to create a **separate AdSense account for each
 different website**.
+
+## Class infographic
+
+![Infographic: AdSense application requirements, account vs website approval, and the payout schedule](adsense-application-and-payout-guide-infographic.webp)

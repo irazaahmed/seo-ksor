@@ -5,11 +5,11 @@ description: "Sir Khurram Malik's Local SEO class: multi-location service pages,
 status: stable
 order: 36.09
 added: 2026-12-08T12:00:00Z
-generated: { by: human:ahmedraza, at: 2026-12-08T12:00:00Z }
+generated: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-08T12:00:00Z }
+  approval: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 sources:
   - id: local-seo-onpage-pt2-khurram
     title: "Local SEO module: Local SEO On-page, Part 2"
@@ -116,3 +116,7 @@ bottom:[^local-seo-onpage-pt2-khurram]
 [^local-seo-onpage-pt2-khurram]: Local SEO module: Local SEO On-page, Part
     2, taught by Sir Khurram Malik, supplied by the record's owner on
     2026-12-08.
+
+## Class infographic
+
+![Infographic: Local SEO multi-location pages, keyword modifier types, geo-tagging and the homepage design layout](local-seo-on-page-multilocation-geo-tagging-and-design-infographic.webp)

@@ -5,11 +5,11 @@ description: "Sir Khurram Malik's Local SEO class: the cost of retrieval, buildi
 status: stable
 order: 36.095
 added: 2026-12-09T10:00:00Z
-generated: { by: human:ahmedraza, at: 2026-12-09T10:00:00Z }
+generated: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-09T10:00:00Z }
+  approval: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 sources:
   - id: local-seo-content-planning-khurram
     title: "Local SEO module: Content Planning"
@@ -107,3 +107,7 @@ and AEO**.[^local-seo-content-planning-khurram]
 [^local-seo-content-planning-khurram]: Local SEO module: Content Planning,
     taught by Sir Khurram Malik, supplied by the record's owner on
     2026-12-09.
+
+## Class infographic
+
+![Infographic: Local SEO content planning, the cost of retrieval and building an outline from competitor headings](local-seo-content-planning-competitor-outline-and-ai-infographic.webp)

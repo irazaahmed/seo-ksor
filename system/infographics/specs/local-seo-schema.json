@@ -1,0 +1,16 @@
+[
+{"out":"knowledge/local-seo/local-seo-schema-local-business-markup-infographic.webp","kicker":"Local SEO · Schema · Sir Khurram Malik","title":"Schema Only For What's Really There","subtitle":"Local business markup, read field by field",
+"sections":[
+{"type":"cards","heading":"Local business schema types","cols":3,"items":[
+{"icon":"building","title":"Organization","text":"This is the operating business"},
+{"icon":"map-pin","title":"Local Business"},
+{"icon":"globe","title":"Website / Webpage"},
+{"icon":"list","title":"HowTo","text":"Only if the page describes a process"},
+{"icon":"help-circle","title":"FAQ","text":"Optional"},
+{"icon":"star","title":"Review / Aggregate","text":"Optional, only with real reviews"}]},
+{"type":"table","heading":"Reading the fields","columns":["Field","Means"],"rows":[["@type","What entity this is: Organization, Business"],["@id","Identifiers: coordinates, postal code, name"]]},
+{"type":"callout","icon":"alert-triangle","quote":"Never misuse schema.","text":"Only add schema for what the site actually has, matching the real content exactly."},
+{"type":"steps","heading":"Generating it with AI","cols":2,"items":[{"title":"Copy the full page content"},{"title":"Add SEO title, description, logo URL"},{"title":"Add services, GMB URL, reviews"},{"title":"Fill the template, add sameAs links"}]},
+{"type":"note","text":"Schema is written in JSON-LD. Check it in Google's Rich Results Test before adding the script to the site."}
+]}
+]

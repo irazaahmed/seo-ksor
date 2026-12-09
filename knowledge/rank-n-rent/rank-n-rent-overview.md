@@ -5,11 +5,11 @@ description: "Sir Khurram Malik's Rank and Rent overview: the business model, Of
 status: stable
 order: 37
 added: 2026-12-09T12:00:00Z
-generated: { by: human:ahmedraza, at: 2026-12-09T12:00:00Z }
+generated: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-09T12:00:00Z }
+  approval: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 sources:
   - id: rank-n-rent-overview-khurram
     title: "Rank n Rent module: Overview"
@@ -71,3 +71,7 @@ buying them.[^rank-n-rent-overview-khurram]
 
 [^rank-n-rent-overview-khurram]: Rank n Rent module: Overview, taught by
     Sir Khurram Malik, supplied by the record's owner on 2026-12-09.
+
+## Class infographic
+
+![Infographic: Rank n Rent overview, the business model, PPC networks and call tracking](rank-n-rent-overview-infographic.webp)

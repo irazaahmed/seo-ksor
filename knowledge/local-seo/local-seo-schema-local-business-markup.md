@@ -5,11 +5,11 @@ description: "Sir Khurram Malik's Local SEO class: which schema types a local bu
 status: stable
 order: 36.098
 added: 2026-12-09T11:00:00Z
-generated: { by: human:ahmedraza, at: 2026-12-09T11:00:00Z }
+generated: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-09T11:00:00Z }
+  approval: { by: human:ahmedraza, at: 2026-12-09T13:00:00Z }
 sources:
   - id: local-seo-schema-khurram
     title: "Local SEO module: Local SEO Schema"
@@ -93,3 +93,7 @@ passes, add the script to the website.[^local-seo-schema-khurram]
 
 [^local-seo-schema-khurram]: Local SEO module: Local SEO Schema, taught by
     Sir Khurram Malik, supplied by the record's owner on 2026-12-09.
+
+## Class infographic
+
+![Infographic: Local SEO schema, the local business schema types, @type and @id, and generating JSON-LD with AI](local-seo-schema-local-business-markup-infographic.webp)

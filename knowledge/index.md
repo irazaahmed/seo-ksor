@@ -5,7 +5,7 @@ okf_version: "0.2"
 # AskSEO
 
 * [Learn SEO: the complete SEO training path](learn-seo.md) - Learn SEO step by step: AskSEO's full course path from niche and keyword research to content writing, WordPress, on-page, technical and local SEO.
-* [SEO Course Infographics: All Class Visual Summaries](infographics.md) - Every AskSEO class infographic in one place, grouped by SEO module and chapter, each linked back to the lesson it summarises.
+* [All class infographics](infographics.md) - Every class infographic in the record on one page, grouped by module and chapter, each linked to the chapter it summarises.
 * [SEO Glossary: Niche, Keyword, SERP and KD Explained](glossary.md) - SEO glossary: plain-English definitions of niche, keyword, SERP, keyword difficulty (KD), search intent and how search engines work.
 * [Connect Claude, ChatGPT and Gemini to AskSEO](connect-claude-and-chatgpt.md) - Step-by-step guide to connect AskSEO as a custom MCP connector in Claude, ChatGPT, Gemini and Muse AI, so each one answers from this SEO course record.
 * [Why SEO matters, and what ranks a page](why-seo-matters.md) - Why SEO is treated as a standalone skill in this course, and the balance of factors (authority, content, backlinks, niche difficulty) that decide a ranking.
