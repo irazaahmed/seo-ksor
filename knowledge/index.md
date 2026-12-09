@@ -19,5 +19,6 @@ okf_version: "0.2"
 * [Adsense](adsense/)
 * [Off page seo](off-page-seo/)
 * [Local seo](local-seo/)
+* [Rank n rent](rank-n-rent/)
 * [Quick skills](quick-skills/)
 * [Ai agents](ai-agents/)

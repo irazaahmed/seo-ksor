@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:b6200e5b9186476972147d6a67a6789fa8e932e354340be0d4bc6a419f4c5462",
+  "build_id": "sha256:bd28045b78f7e4b0b48c3676be5c54c9e8451a8d13cffcd7ec7ef515f8c3a085",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "99c16c0cc0037196e285f267397b7f2be6417a6c",
+  "source_commit": "df136ac72e825e887c9cfa559eb33da971c16543",
   "dirty": true,
-  "as_of": "2026-12-09T06:29:18.700Z",
+  "as_of": "2026-12-09T14:03:13.958Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -1302,6 +1302,17 @@
       ]
     },
     {
+      "path": "rank-n-rent/rank-n-rent-overview.md",
+      "sha256": "3933ac6048f928ec0f5636e67cf567fb484586571521e51d4ae74543405e77b0",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
       "path": "site-launch/hosting-domain-and-deployment.md",
       "sha256": "d9d459f2de1b08b8217ed608e08171deeb9b12df24af6177b3b84ae824fa94a3",
       "status": "stable",
@@ -1672,7 +1683,7 @@
     },
     {
       "path": "index.md",
-      "sha256": "0f0f7a15af36de33da5570071e811c4c215c5330bfff1a395daa1663fb5b0cea"
+      "sha256": "90a00cf8f87d1b3226b4a8d731a62503d60636a7153abfd1fbf4d3ea52bba50e"
     },
     {
       "path": "keyword-research-and-content-planning/index.md",
@@ -1711,6 +1722,10 @@
       "sha256": "9339159185baedeedd38681f1111eafdab6236dd553d11faf8005e118c0e42b7"
     },
     {
+      "path": "rank-n-rent/index.md",
+      "sha256": "22ba8e5729d5e31180114b3b8a16f22cacad613f9ef06b1835b94fd8b7d5f349"
+    },
+    {
       "path": "site-launch/index.md",
       "sha256": "b7232e8e099733535f34cbe05715f1b95c1e7bd5159cf057fdab2c60f56261b2"
     },
@@ -1722,8 +1737,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "64bde10d9ec91040b7ea31d566918754d6a7fbabc243dec13c58f2174cb430da",
-      "files": 210
+      "sha256": "eda0b9cf3f95334fa99314a8d8f67ad341b79f151c24b42fa4f7dd85f79a64e4",
+      "files": 212
     }
   ]
 }
