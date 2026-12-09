@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:fbf3906b64885385802cf1c68367ce2a803f379318d47778f943274afad61ab1",
+  "build_id": "sha256:b4fc02dbe1ad741f4f6b34021a9ddaa908f1b70f615f651b6afe759bc98c40e7",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "c9a3d116973b04d57b6ae7468becb392f8604962",
+  "source_commit": "1e45ce20048581989155b697369ff0526222fc1e",
   "dirty": true,
-  "as_of": "2026-12-08T07:03:28.579Z",
+  "as_of": "2026-12-09T04:15:05.653Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -424,6 +424,17 @@
     {
       "path": "local-seo/local-seo-basics-pillars-site-structure-and-serp.md",
       "sha256": "f50c33c64cf6dba653b7c0e5fad2de19978baf9fd392e39cdd8354dc071bc987",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "local-seo/local-seo-content-planning-competitor-outline-and-ai.md",
+      "sha256": "1b674513dbfd3d22e12994c159dadcd64d463f68779cefc82fb1458d19dc2005",
       "status": "stable",
       "audience": [
         "public"
@@ -1647,7 +1658,7 @@
     },
     {
       "path": "local-seo/index.md",
-      "sha256": "0870d29cc728ff7d32c96dd87483bdc9285f4cfb10e0eb80c9973d17a44303af"
+      "sha256": "240f12b7cffcc660d0721124ca7138ec62c9d7c446314b662f7581738aecfe6f"
     },
     {
       "path": "niche-research/index.md",
@@ -1689,8 +1700,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "218655721dec7b2e2e709b2b0c0bbee7fb89086a70741d8badd2d34d5c68562e",
-      "files": 207
+      "sha256": "1660bc183802dc8c624c1837e3159336d7ef12a530286c251b418ed423bd382e",
+      "files": 208
     }
   ]
 }
