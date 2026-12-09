@@ -1,0 +1,15 @@
+[
+{"out":"knowledge/local-seo/local-seo-gmb-setup-and-profile-types-infographic.webp","kicker":"Local SEO · GMB Setup · Sir Khurram Malik","title":"Set Up Once, Don't Touch It Again","subtitle":"Four profile types, one setup flow, and the mistakes that get a GMB suspended",
+"sections":[
+{"type":"stats","heading":"Where local SERP traffic actually goes","items":[{"value":"42 to 45%","label":"of traffic still goes to organic, below Guaranteed, Ads and the Local Pack"}]},
+{"type":"cards","heading":"The four GMB profile types","cols":2,"items":[
+{"icon":"map-pin","title":"Signal location, address shown","text":"Address can be hidden or shown"},
+{"icon":"map","title":"Multi-location, address hidden","text":"Service areas shown (SABs)"},
+{"icon":"globe","title":"Online only","text":"No physical location; still made for relevance"},
+{"icon":"navigation","title":"Service areas + location shown"}]},
+{"type":"steps","heading":"Setup flow","cols":2,"items":[{"title":"Search \"add my business\""},{"title":"Name matches site, brand, documents"},{"title":"Pick primary + secondary category"},{"title":"Address, pin, phone, website, hours"},{"title":"Natural description, photos"},{"title":"Services, attributes, Q&A, social"}]},
+{"type":"compare","heading":"Never do this","columns":[
+{"title":"Avoid","icon":"x","tone":"terra","items":["Keywords in the GMB name","Editing a client's existing GMB","Uploading a photo before geo-tagging it","Leaving services empty"]}]},
+{"type":"callout","icon":"alert-triangle","quote":"A keyword in the name gets a GMB suspended.","text":"Editing a client's own GMB risks getting stuck in re-verification."}
+]}
+]

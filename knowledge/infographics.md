@@ -5,11 +5,11 @@ description: Every class infographic in the record on one page, grouped by modul
 status: stable
 order: 0.6
 added: 2026-10-18T18:10:29Z
-generated: { by: human:ahmedraza, at: 2026-12-09T14:26:31Z }
+generated: { by: human:ahmedraza, at: 2026-12-09T15:12:18Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-09T14:26:31Z }
+  approval: { by: human:ahmedraza, at: 2026-12-09T15:12:18Z }
 ---
 
 *Every class infographic in this record, gathered in one place by module
@@ -189,6 +189,10 @@ chapter's title to read the full lesson behind it.*
 ### [Local SEO schema: local business markup](local-seo/local-seo-schema-local-business-markup.md)
 
 ![Infographic: Local SEO schema, the local business schema types, @type and @id, and generating JSON-LD with AI](local-seo/local-seo-schema-local-business-markup-infographic.webp)
+
+### [Local SEO GMB setup: profile types and steps](local-seo/local-seo-gmb-setup-and-profile-types.md)
+
+![Infographic: Local SEO GMB setup, the four profile types, the setup flow and what never to touch](local-seo/local-seo-gmb-setup-and-profile-types-infographic.webp)
 
 ## Rank n rent
 
