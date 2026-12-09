@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:b4fc02dbe1ad741f4f6b34021a9ddaa908f1b70f615f651b6afe759bc98c40e7",
+  "build_id": "sha256:29fca2c05afc6ef44f57d130bbe7094dc5d6d93afcf76665ac87bbd280e7c252",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "1e45ce20048581989155b697369ff0526222fc1e",
+  "source_commit": "5adc01b5e7a54be24e952a0c1a7886fdb0cb9bc0",
   "dirty": true,
-  "as_of": "2026-12-09T04:15:05.653Z",
+  "as_of": "2026-12-09T05:33:09.424Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -446,6 +446,17 @@
     {
       "path": "local-seo/local-seo-content-writing.md",
       "sha256": "2974d09cd3ae2a15d7fe7a650ede2fd05467945a00590bbdc9666e6d4ef84529",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "local-seo/local-seo-content-writing-ai-outline-workflow.md",
+      "sha256": "a914e8de99391d3b70cf9bdc475313019bb223a4fa7d2df10a10fdb5c7fab28d",
       "status": "stable",
       "audience": [
         "public"
@@ -1658,7 +1669,7 @@
     },
     {
       "path": "local-seo/index.md",
-      "sha256": "240f12b7cffcc660d0721124ca7138ec62c9d7c446314b662f7581738aecfe6f"
+      "sha256": "f418dd976fea917ec0d82bf3d425c0049c4cca2ae21239180febcfe7c834c00d"
     },
     {
       "path": "niche-research/index.md",
@@ -1700,8 +1711,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "1660bc183802dc8c624c1837e3159336d7ef12a530286c251b418ed423bd382e",
-      "files": 208
+      "sha256": "ecce0a960654575988dca86857b4886fed6540899c13ffbbfbd5a33d0e6a0f38",
+      "files": 209
     }
   ]
 }
