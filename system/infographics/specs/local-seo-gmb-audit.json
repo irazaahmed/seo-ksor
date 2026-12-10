@@ -1,0 +1,16 @@
+[
+{"out":"knowledge/local-seo/local-seo-gmb-audit-checklist-infographic.webp","kicker":"Local SEO · GMB Audit · Sir Khurram Malik","title":"Audit the GMB Before You Touch It","subtitle":"The first job on any new client, factor by factor",
+"sections":[
+{"type":"callout","icon":"clipboard-check","quote":"Run this before anything else.","text":"A GMB audit is the first thing done when taking on a new client."},
+{"type":"cards","heading":"What the checklist covers","cols":3,"items":[
+{"icon":"badge-check","title":"Listing basics","text":"Verified, name, description, address, phone, links"},
+{"icon":"tag","title":"Category & hours","text":"Primary, secondary, opening date, hours"},
+{"icon":"list","title":"Conversion features","text":"Payments, services, service areas, products"},
+{"icon":"shield","title":"NAP & attributes","text":"Consistency and extra facilities"},
+{"icon":"phone","title":"Engagement","text":"Call history, messaging"},
+{"icon":"image","title":"Photos","text":"Cover, profile, general, real, geo-tagged"}]},
+{"type":"table","heading":"Worked example: what a completed audit looks like","columns":["Factor","Status"],"rows":[["Business Name","Yes, but wrong"],["Phone Number","No, needs a real one"],["Services Added","No"],["NAP Complete","No"],["Real Photos","No"]],"highlight":[0]},
+{"type":"stats","heading":"Other numbers the audit tracks","items":[{"value":"56","label":"total reviews"},{"value":"20%","label":"response rate"},{"value":"0","label":"posts made"}]},
+{"type":"note","text":"Read the file factor by factor, fold the findings into the client's report, and hand over the checklist itself as a separate deliverable."}
+]}
+]
