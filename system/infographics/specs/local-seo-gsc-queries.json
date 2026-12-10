@@ -1,0 +1,10 @@
+[
+{"out":"knowledge/local-seo/local-seo-gsc-queries-and-keywords-infographic.webp","kicker":"Local SEO · GSC Queries & Keywords · Sir Khurram Malik","title":"Let Search Console Show You the Questions","subtitle":"One regex filter, and the quiet keywords sitting at position 15 to 50",
+"sections":[
+{"type":"callout","icon":"terminal","quote":"^(who|what|when|where|why|how|can|does|do|is|are|should|will|would|could)\\b","text":"Paste this as a custom regex query filter in Search Console Performance."},
+{"type":"steps","heading":"Running the query","cols":2,"items":[{"title":"Performance → Add filter"},{"title":"Query → Custom (regex)"},{"title":"Paste the query"},{"title":"Apply, and read the questions"}]},
+{"type":"callout","icon":"message-square","quote":"These are real questions people searched.","text":"Use each one on the website page it's actually related to."},
+{"type":"stats","heading":"Where the quick wins hide","items":[{"value":"15 to 50","label":"ranking position worth targeting for improvement"}]},
+{"type":"note","text":"These keywords are already on the site, just not ranking well yet: low-hanging fruit that ranks faster than chasing a brand-new keyword."}
+]}
+]

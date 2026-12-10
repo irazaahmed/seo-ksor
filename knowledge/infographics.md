@@ -5,11 +5,11 @@ description: Every class infographic in the record on one page, grouped by modul
 status: stable
 order: 0.6
 added: 2026-10-18T18:10:29Z
-generated: { by: human:ahmedraza, at: 2026-12-10T04:41:58Z }
+generated: { by: human:ahmedraza, at: 2026-12-10T10:50:18Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-10T04:41:58Z }
+  approval: { by: human:ahmedraza, at: 2026-12-10T10:50:18Z }
 ---
 
 *Every class infographic in this record, gathered in one place by module
@@ -201,6 +201,10 @@ chapter's title to read the full lesson behind it.*
 ### [Local SEO GMB audit: the full checklist](local-seo/local-seo-gmb-audit-checklist.md)
 
 ![Infographic: Local SEO GMB audit, the checklist's six factor groups and a worked example](local-seo/local-seo-gmb-audit-checklist-infographic.webp)
+
+### [Local SEO GSC queries: find questions and keywords](local-seo/local-seo-gsc-queries-and-keywords.md)
+
+![Infographic: Local SEO GSC queries, the question-word regex filter and position 15 to 50 quick wins](local-seo/local-seo-gsc-queries-and-keywords-infographic.webp)
 
 ## Rank n rent
 

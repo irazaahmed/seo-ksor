@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:8da350f4abe9cbcc79f74c739292dfb53ffa2f3b729727c9bd2988ff5c29829e",
+  "build_id": "sha256:e73bcd63b4b340c9bf89ad2a8645f6afbc7b91afde3f0ee5f17e51205a42a5aa",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "769f4838b04907d39b2f3a1a000754cf2c38c81f",
+  "source_commit": "49f6e23ffa374f1f6484be108a0314b236272918",
   "dirty": true,
-  "as_of": "2026-12-10T04:42:17.433Z",
+  "as_of": "2026-12-10T10:50:36.852Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -247,7 +247,7 @@
     },
     {
       "path": "infographics.md",
-      "sha256": "d5265a5e764d4a6cdf11902c400be80869bbcb402f051464235d9b37864d729c",
+      "sha256": "253d9cfae29dfd8b1e5338738fa0b712b5e7368fecb7eea5b9608a8349e4052c",
       "status": "stable",
       "audience": [
         "public"
@@ -501,6 +501,17 @@
     {
       "path": "local-seo/local-seo-gmb-setup-and-profile-types.md",
       "sha256": "604464bceff1e623da958ed8ca1ba4d9c62a44145159be9718fb92083f9d5ca6",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "local-seo/local-seo-gsc-queries-and-keywords.md",
+      "sha256": "fb7c01ddebce569d0d1dde594536ef7b68d1209ccf5438794a322d832200fe29",
       "status": "stable",
       "audience": [
         "public"
@@ -1541,6 +1552,10 @@
       "sha256": "5de6a818a4d40db818bbcabcced070c179c36c4cf0a12902b4ed9ac4d632413f"
     },
     {
+      "path": "local-seo/local-seo-gsc-queries-and-keywords-infographic.webp",
+      "sha256": "d263113aa3262f2caef4eeb1afaa89565254df46fadbbc7c2a57ae82c3ed1c10"
+    },
+    {
       "path": "local-seo/local-seo-keyword-distribution-and-on-page-placement-infographic.webp",
       "sha256": "4dd39a2896302e02c48f10b3db6bf7f851387d3c7484654b2ac2fae867e80294"
     },
@@ -1780,7 +1795,7 @@
     },
     {
       "path": "local-seo/index.md",
-      "sha256": "5d1ad599250789b82797f44b851bccde0ea53516c9edc1cec36aec5990f36586"
+      "sha256": "0adb75b6f127ec6618a3032850abd4ac9699f6c611e079567c3e059c4171fcc5"
     },
     {
       "path": "niche-research/index.md",
@@ -1826,8 +1841,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "94da703dc810f926fe51de879a3bac99f942313e6794d764d9c54aa4f5806ebf",
-      "files": 229
+      "sha256": "06e7d5626c354fcdadebebc8b7d40b7398cbdcca1b0c41707fb03c0fe93eb9cb",
+      "files": 231
     }
   ]
 }
