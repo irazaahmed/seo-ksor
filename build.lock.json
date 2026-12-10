@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "build_id": "sha256:e5adc4da0881196d28a4d47ad5bcad9721979cfa92be63b1ca49d583f92333ea",
+  "build_id": "sha256:d7d1f8479e2fe8b46d0b0411d9609875520e2d0b7c24123c161c1a63f5956772",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
     "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
-  "source_commit": "07d32375c44f8b74ff3618c80e96b9bd57ba753d",
+  "source_commit": "53a718edac12ebf41941ce79fbf51b20f4c50422",
   "dirty": true,
-  "as_of": "2026-12-09T15:12:29.683Z",
+  "as_of": "2026-12-10T03:38:25.326Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -247,7 +247,7 @@
     },
     {
       "path": "infographics.md",
-      "sha256": "25712cc3f40daf2fdae86907777e87bae6a76833dac8ac12326d8793c00762ee",
+      "sha256": "a578db3b12747f198690d3952c5520da8565c466d0590452874de46a636d663d",
       "status": "stable",
       "audience": [
         "public"
@@ -468,6 +468,17 @@
     {
       "path": "local-seo/local-seo-fundamentals.md",
       "sha256": "5ec4ea00ed54a13bd3b94d7fb3271f567125630e88ddcf5dd44f4a70eba3f34a",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "local-seo/local-seo-gmb-optimization.md",
+      "sha256": "e50da394911e17dba368521abe293476c65f47794bc0382a74b1f4badf628e29",
       "status": "stable",
       "audience": [
         "public"
@@ -1507,6 +1518,10 @@
       "sha256": "6693f72684f9e228a3832d963188934b6f6570ef186ab6d8f328dfcbf42b5060"
     },
     {
+      "path": "local-seo/local-seo-gmb-optimization-infographic.webp",
+      "sha256": "5d8d82110c218349d0d7e6e1f3fd38ccb10403fc1d0efe021759e5d224d5eb73"
+    },
+    {
       "path": "local-seo/local-seo-gmb-setup-and-profile-types-infographic.webp",
       "sha256": "5de6a818a4d40db818bbcabcced070c179c36c4cf0a12902b4ed9ac4d632413f"
     },
@@ -1750,7 +1765,7 @@
     },
     {
       "path": "local-seo/index.md",
-      "sha256": "d135fcfbfe49eddfa165e7944689811e0414a1a43ce9d375943ccaf81a8e783c"
+      "sha256": "84170cc053ec99508ac6abce88a663de87e115c45cdce493b3920fc4da32d5f9"
     },
     {
       "path": "niche-research/index.md",
@@ -1796,8 +1811,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "49345f8108cb90162e4792e85b4117ec075e1b30ebeff2a86ac4db0798324fb9",
-      "files": 225
+      "sha256": "1ed00267c00fcf28133c065f5b85f6060cb41c912aa5a49edf440c959ede365f",
+      "files": 227
     }
   ]
 }

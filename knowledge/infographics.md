@@ -5,11 +5,11 @@ description: Every class infographic in the record on one page, grouped by modul
 status: stable
 order: 0.6
 added: 2026-10-18T18:10:29Z
-generated: { by: human:ahmedraza, at: 2026-12-09T15:12:18Z }
+generated: { by: human:ahmedraza, at: 2026-12-10T03:38:09Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-09T15:12:18Z }
+  approval: { by: human:ahmedraza, at: 2026-12-10T03:38:09Z }
 ---
 
 *Every class infographic in this record, gathered in one place by module
@@ -193,6 +193,10 @@ chapter's title to read the full lesson behind it.*
 ### [Local SEO GMB setup: profile types and steps](local-seo/local-seo-gmb-setup-and-profile-types.md)
 
 ![Infographic: Local SEO GMB setup, the four profile types, the setup flow and what never to touch](local-seo/local-seo-gmb-setup-and-profile-types-infographic.webp)
+
+### [Local SEO GMB optimization: what ranks it](local-seo/local-seo-gmb-optimization.md)
+
+![Infographic: Local SEO GMB optimization, what actually ranks a profile, geo-tagging, reviews and what gets a GMB suspended](local-seo/local-seo-gmb-optimization-infographic.webp)
 
 ## Rank n rent
 

@@ -1,0 +1,19 @@
+[
+{"out":"knowledge/local-seo/local-seo-gmb-optimization-infographic.webp","kicker":"Local SEO · GMB Optimization · Sir Khurram Malik","title":"The Name Boosts It, Or Suspends It","subtitle":"Category, services, reviews and geo-tags, done the careful way",
+"sections":[
+{"type":"callout","icon":"alert-triangle","quote":"Never add a keyword or a location to the business name.","text":"The same name that can boost a GMB is what gets it suspended."},
+{"type":"cards","heading":"What actually ranks it","cols":3,"items":[
+{"icon":"tag","title":"Category","text":"The main ranking factor; check competitors via GMB Everywhere"},
+{"icon":"list","title":"Services","text":"Every one, with description and price, never forced keywords"},
+{"icon":"map-pin","title":"Service areas","text":"Every area actually served"}]},
+{"type":"cards","heading":"Photos and geo-tagging","cols":3,"items":[
+{"icon":"camera","title":"Real photos only","text":"2 to 5 a week, minimal stock, never a competitor's"},
+{"icon":"navigation","title":"Match the location","text":"Business photos: original coordinates. Service photos: the service site's"},
+{"icon":"shuffle","title":"Don't repeat one tag","text":"Spread geo-tags across the city, not one point"}]},
+{"type":"compare","heading":"Reviews","columns":[
+{"title":"Do","icon":"check","tone":"sage","items":["Real customers only","Reply to every review"]},
+{"title":"Never","icon":"x","tone":"terra","items":["Fake or bought reviews","Ignoring a reply"]}]},
+{"type":"chips","heading":"Also fill in","items":["FAQs","Bookings","Attributes","Business hours","Posts with a CTA","Videos"]},
+{"type":"callout","icon":"ban","quote":"What gets a GMB suspended.","text":"Keyword stuffing, renaming it, editing everything at once, fake reviews, and overly aggressive geo-tagging."}
+]}
+]
