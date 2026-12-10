@@ -4,6 +4,7 @@ import { defineCollections, defineConfig, defineDocs } from "fumadocs-mdx/config
 import { rehypeCodeDefaultOptions } from "fumadocs-core/mdx-plugins";
 import { remarkCodeTab } from "fumadocs-core/mdx-plugins/remark-code-tab";
 import { rehypeGithubAlerts } from "./lib/alert-rule";
+import { rehypeFaqAccordion } from "./lib/faq-rule";
 import { rehypeEmbeds } from "./lib/embed-rule";
 import { metaSchema, pageSchema } from "fumadocs-core/source/schema";
 import { z } from "zod";
@@ -200,6 +201,17 @@ export default defineConfig({
        * publishes this site's React component to the agent surface.
        */
       rehypeGithubAlerts,
+      /**
+       * A "## FAQs" section's bold-question-then-paragraph pairs, as a
+       * click-to-expand ACCORDION.
+       *
+       * Both lines are already CommonMark an author would write for
+       * emphasis, so every other reader sees a bold question followed by its
+       * answer. REHYPE, for the same reason as the alert rule above: `/md/`
+       * and `llms-full.txt` keep the author's plain paragraphs rather than
+       * this site's `<Accordions>` component. See lib/faq-rule.ts.
+       */
+      rehypeFaqAccordion,
       /**
        * An interactive page the document points at, as a click-to-load
        * frame. Authored as an ordinary link titled `embed`, so the record

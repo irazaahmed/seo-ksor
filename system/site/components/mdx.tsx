@@ -4,6 +4,7 @@ import { WrappableCodeBlock } from "@/components/code-block";
 import { Embed } from "@/components/embed";
 import { Infographic } from "@/components/infographic";
 import { CodeBlockTabsTrigger } from "fumadocs-ui/components/codeblock";
+import { Accordion, Accordions } from "fumadocs-ui/components/accordion";
 import { Tab, Tabs } from "fumadocs-ui/components/tabs";
 import type { MDXComponents } from "mdx/types";
 import type * as React from "react";
@@ -65,6 +66,10 @@ export function getMDXComponents(components?: MDXComponents) {
     Tabs,
     Tab,
     CodeBlockTabsTrigger: BrandedTabsTrigger,
+    // `rehypeFaqAccordion` (source.config.ts) rewrites a "## FAQs" section's
+    // bold-question/paragraph-answer pairs into these. See lib/faq-rule.ts.
+    Accordion,
+    Accordions,
     ...components,
   } satisfies MDXComponents;
 }

@@ -415,6 +415,81 @@ html > body[data-scroll-locked] {
   background-color: color-mix(in oklab, var(--muted) 88%, #000);
 }
 
+/* FAQ accordions (`.faq-accordions`, set by `rehypeFaqAccordion` —
+   lib/faq-rule.ts), scoped so this never touches a plain fumadocs Accordion
+   used any other way. Selectors are keyed on the real Radix output (an `h3`
+   header carrying `data-state` directly, wrapping one native `button`, and
+   a `role="region"` content pane) rather than guessed class names, verified
+   against node_modules/@radix-ui/react-accordion and react-collapsible.
+
+   The one request this answers: the QUESTION sits centered, not pinned left
+   the way fumadocs' own trigger reads, and the whole row is the click target
+   that opens the answer. The chevron becomes a centered round toggle instead
+   of a leading glyph, since a leading icon fights a centered line for the
+   eye. Spacing is generous — a few FAQs filling a whole card reads as a
+   reference, not a wall of collapsed text. */
+.faq-accordions {
+  margin-top: 1.5rem;
+  border-radius: 0.75rem;
+  border-color: color-mix(in oklab, var(--primary) 22%, var(--border));
+}
+
+.faq-accordions h3:hover {
+  background-color: color-mix(in oklab, var(--primary) 6%, transparent);
+}
+
+.faq-accordions h3[data-state="open"] {
+  background-color: color-mix(in oklab, var(--primary) 5%, transparent);
+  border-bottom: 1px solid color-mix(in oklab, var(--primary) 18%, var(--border));
+}
+
+.faq-accordions h3 > button {
+  flex-direction: row-reverse;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 1.1rem 3rem;
+  text-align: center;
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--card-foreground);
+}
+
+/* The chevron fumadocs renders first in the trigger: flipped to the end by
+   `row-reverse` above, then redrawn as a round toggle so it reads as a
+   control, not a stray arrow beside the question. */
+.faq-accordions h3 > button > svg:first-child {
+  width: 1.6rem;
+  height: 1.6rem;
+  padding: 0.3rem;
+  border-radius: 999px;
+  background-color: color-mix(in oklab, var(--primary) 12%, transparent);
+  color: var(--primary);
+  transform: none;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.faq-accordions h3[data-state="open"] > button > svg:first-child {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  transform: rotate(90deg);
+}
+
+/* The answer: centered too, and narrower than the full card, so a short
+   paragraph reads as a considered answer instead of stretching edge to
+   edge. */
+.faq-accordions [role="region"] > div {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.faq-accordions [role="region"] > div > * {
+  max-width: 38rem;
+}
+
 /* The slide STAGE.
 
    A slide is a projected surface, and reading as one at a glance is most of
