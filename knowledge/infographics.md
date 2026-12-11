@@ -5,11 +5,11 @@ description: Every class infographic in the record on one page, grouped by modul
 status: stable
 order: 0.6
 added: 2026-10-18T18:10:29Z
-generated: { by: human:ahmedraza, at: 2026-12-11T17:49:31Z }
+generated: { by: human:ahmedraza, at: 2026-12-11T19:03:42Z }
 ksor:
   audience: [public]
   owner: human:ahmedraza
-  approval: { by: human:ahmedraza, at: 2026-12-11T17:49:31Z }
+  approval: { by: human:ahmedraza, at: 2026-12-11T19:03:42Z }
 ---
 
 *Every class infographic in this record, gathered in one place by module
@@ -219,6 +219,10 @@ chapter's title to read the full lesson behind it.*
 ### [Rank and Rent niche research: KWSE, Ahrefs filters and OfferVault](rank-n-rent/rank-n-rent-niche-research-tools-and-methods.md)
 
 ![Infographic: Rank and Rent niche research tools, KWSE, directories, Ahrefs filters and OfferVault](rank-n-rent/rank-n-rent-niche-research-tools-and-methods-infographic.webp)
+
+### [Rank and Rent with expired domains: Spamzilla, Majestic and buying](rank-n-rent/rank-n-rent-expired-domains.md)
+
+![Infographic: Rank and Rent with expired domains, Spamzilla, Majestic SEO and the buying workflow](rank-n-rent/rank-n-rent-expired-domains-infographic.webp)
 
 ## Quick Skills: Etsy: Zafar ali
 

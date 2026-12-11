@@ -1,0 +1,71 @@
+[
+  {
+    "out": "knowledge/rank-n-rent/rank-n-rent-expired-domains-infographic.webp",
+    "kicker": "Rank n Rent · Expired Domains · Sir Khurram Malik",
+    "title": "Buy the History, Skip the Sandbox",
+    "subtitle": "What makes an expired domain worth buying, and how to vet one before you do",
+    "sections": [
+      {
+        "type": "cards",
+        "heading": "Why a domain expires",
+        "cols": 2,
+        "items": [
+          { "icon": "store", "title": "Business closed", "text": "The company behind it shut down" },
+          { "icon": "credit-card", "title": "Payment lapsed", "text": "Owner never updated the payment method" },
+          { "icon": "move-right", "title": "Left unused", "text": "Redirect it instead of letting it sit idle" },
+          { "icon": "repeat", "title": "Domain flipping", "text": "Bought, then resold after a while" }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "alert-triangle",
+        "quote": "Avoid the spammed-out ones.",
+        "text": "A domain abandoned after Google penalized it for spam is the one kind to stay away from."
+      },
+      {
+        "type": "cards",
+        "heading": "Why it is worth buying",
+        "cols": 3,
+        "items": [
+          { "icon": "history", "title": "History", "text": "Google already knows this domain" },
+          { "icon": "clock", "title": "Age", "text": "Skips the new-domain sandbox period" },
+          { "icon": "link", "title": "Backlink profile", "text": "Existing backlinks already carry trust" }
+        ]
+      },
+      {
+        "type": "compare",
+        "heading": "Where to buy",
+        "columns": [
+          {
+            "title": "Spamzilla",
+            "icon": "check-circle",
+            "tone": "sage",
+            "text": "1200 via a ToolsZen group buy",
+            "items": ["Use this one"]
+          },
+          {
+            "title": "ExpiredDomains.net",
+            "icon": "x-circle",
+            "tone": "terra",
+            "text": "Carries spammed domains",
+            "items": ["Not recommended"]
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "heading": "Majestic SEO check",
+        "items": [
+          { "value": "CF : TF = 1", "label": "the ideal Citation Flow to Trust Flow ratio" },
+          { "value": "2 to 2.5", "label": "an acceptable ratio in practice" }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "ban",
+        "quote": "Never click Make Offer.",
+        "text": "Someone may already own it: you lose the brokerage fee and still get no domain."
+      }
+    ]
+  }
+]
