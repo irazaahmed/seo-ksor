@@ -1,0 +1,88 @@
+[
+  {
+    "out": "knowledge/rank-n-rent/rank-n-rent-niche-research-criteria-infographic.webp",
+    "kicker": "Rank n Rent · Niche Research · Sir Khurram Malik",
+    "title": "High Ticket, Low Competition, Right-Sized City",
+    "subtitle": "The two filters every niche has to pass",
+    "sections": [
+      {
+        "type": "compare",
+        "heading": "Pick the ticket size",
+        "columns": [
+          {
+            "title": "Low ticket",
+            "icon": "thumbs-down",
+            "tone": "terra",
+            "text": "$150 to $300 a job",
+            "items": ["Avoid this tier"],
+            "foot": "Needs 400+ search volume"
+          },
+          {
+            "title": "High ticket",
+            "icon": "thumbs-up",
+            "tone": "sage",
+            "text": "$500+ a job",
+            "items": ["The real target"],
+            "foot": "Needs 250+ search volume"
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "heading": "Easy to rank signals",
+        "cols": 3,
+        "items": [
+          { "icon": "star", "title": "Under 100 reviews", "text": "On competing GMBs" },
+          { "icon": "gauge", "title": "DA below 10 / DR below 5", "text": "Moz or Ahrefs" },
+          { "icon": "file-x", "title": "Few ranking pages", "text": "And few backlinks or RDs" },
+          { "icon": "trending-up", "title": "Real traffic", "text": "Traffic already flows to the niche" },
+          { "icon": "layout-dashboard", "title": "Bad UI/UX", "text": "Messy competitor sites" },
+          { "icon": "clock", "title": "Lower business ages", "text": "Younger competitors" }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "map-pin",
+        "quote": "Population decides the location.",
+        "text": "15,000 to 60,000, or up to 50,000 to 150,000 for a slightly bigger city."
+      }
+    ]
+  },
+  {
+    "out": "knowledge/rank-n-rent/rank-n-rent-niche-research-tools-and-methods-infographic.webp",
+    "kicker": "Rank n Rent · Niche Research pt 2 · Sir Khurram Malik",
+    "title": "Three Ways to Find a Niche Worth Ranking",
+    "subtitle": "Directories, Ahrefs filters, or OfferVault, then check it in KWSE",
+    "sections": [
+      {
+        "type": "steps",
+        "heading": "Three methods",
+        "cols": 1,
+        "items": [
+          { "title": "Lead directories and PPC networks", "text": "Yelp, Yellow Pages, HomeAdvisor, Thumbtack, BBB, and networks like LeadSmart", "tag": "1" },
+          { "title": "Ahrefs filters", "text": "US, local and non-branded intent, volume from 50, lowest DR up to 5, include services, exclude near me", "tag": "2" },
+          { "title": "OfferVault", "text": "Browse Pay Per Call offers with payout and network, then check results in Keywords Everywhere", "tag": "3" }
+        ]
+      },
+      {
+        "type": "cards",
+        "heading": "Rules of thumb",
+        "cols": 2,
+        "items": [
+          { "icon": "layers", "title": "Micro beats macro", "text": "A sub-niche site always beats the parent niche site" },
+          { "icon": "shield", "title": "Use a VPN", "text": "Set your location to the US before researching" }
+        ]
+      },
+      {
+        "type": "table",
+        "heading": "Where to start",
+        "columns": ["Setting", "Start here"],
+        "rows": [
+          ["Targeting", "Nationwide (not Geo Targeted yet)"],
+          ["Country", "USA, excluding Alaska and Hawaii"],
+          ["Payout", "$10 to $20 per call"]
+        ]
+      }
+    ]
+  }
+]

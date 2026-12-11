@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "build_id": "sha256:e73bcd63b4b340c9bf89ad2a8645f6afbc7b91afde3f0ee5f17e51205a42a5aa",
+  "build_id": "sha256:08fcab47d35ef37829e64937bde29b46634440254882fd20c5260620cbced970",
   "ksor_version": "0.0.60",
   "okf": {
     "version": "0.2",
@@ -8,8 +8,8 @@
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
   "source_commit": "64b534792c9906edb5a3d34c824017b3169eee7d",
-  "dirty": false,
-  "as_of": "2026-12-10T11:20:29.684Z",
+  "dirty": true,
+  "as_of": "2026-12-11T17:53:15.869Z",
   "drafts": "hidden",
   "instance_sha256": "9bdd2d283c06caf14400415311dd968361c93ae236b1fcf534c7efd73dc921cd",
   "policy_sha256": "947bca5937af5eaa43acdabc1717ff0631b604e078bdbb6a65c206f51b930991",
@@ -247,7 +247,7 @@
     },
     {
       "path": "infographics.md",
-      "sha256": "253d9cfae29dfd8b1e5338738fa0b712b5e7368fecb7eea5b9608a8349e4052c",
+      "sha256": "2841ea9f5a6101ce4721ba5334f92b856904a11407b41e5c6c68f37dce0820b4",
       "status": "stable",
       "audience": [
         "public"
@@ -1346,6 +1346,28 @@
       ]
     },
     {
+      "path": "rank-n-rent/rank-n-rent-niche-research-criteria.md",
+      "sha256": "b3ec24b22b2a0b11f7dbf1ad6c1696d44c9ca6f2dd3bc47f570534bf7f51a90b",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
+      "path": "rank-n-rent/rank-n-rent-niche-research-tools-and-methods.md",
+      "sha256": "0d36c11451822e4c6028a9af0eeaa263468728c1d256ff30380064a9889508a9",
+      "status": "stable",
+      "audience": [
+        "public"
+      ],
+      "admitted": [
+        "public"
+      ]
+    },
+    {
       "path": "rank-n-rent/rank-n-rent-overview.md",
       "sha256": "5a09687d3f787094d2e6950e796778ba46e909a08b3d09b580f6af53d313c174",
       "status": "stable",
@@ -1752,6 +1774,14 @@
       "sha256": "711f3106f5dbe0376053421795235b41bb099625bd29faa5c50ce8cec0c383f9"
     },
     {
+      "path": "rank-n-rent/rank-n-rent-niche-research-criteria-infographic.webp",
+      "sha256": "e6e3dfd2b2c218ecd8cccf7d2ab18dc864f55f4d7f7271075c24fd28407c9e66"
+    },
+    {
+      "path": "rank-n-rent/rank-n-rent-niche-research-tools-and-methods-infographic.webp",
+      "sha256": "e8300f9416ff4eb4c7d0c36ff92e82bc565f11b2da946e7767f244f4195d12a2"
+    },
+    {
       "path": "rank-n-rent/rank-n-rent-overview-infographic.webp",
       "sha256": "a54a084de4cef4eb2a1cf6661cb54cddc23612d16bbd8b109fc79be9ee5cd4dc"
     },
@@ -1827,7 +1857,7 @@
     },
     {
       "path": "rank-n-rent/index.md",
-      "sha256": "22ba8e5729d5e31180114b3b8a16f22cacad613f9ef06b1835b94fd8b7d5f349"
+      "sha256": "20c4b724d60c05406c378805a54b88449f2039a63825d9dfc14600ef810f3029"
     },
     {
       "path": "site-launch/index.md",
@@ -1841,8 +1871,8 @@
   "bundles": [
     {
       "viewer": "public",
-      "sha256": "06e7d5626c354fcdadebebc8b7d40b7398cbdcca1b0c41707fb03c0fe93eb9cb",
-      "files": 231
+      "sha256": "fb1bf07916eaccc9c3d4c6295ffbc00e10ca683bc9a01104fdb98982c933241d",
+      "files": 235
     }
   ]
 }
